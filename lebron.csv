@@ -8732,488 +8732,491 @@ Season,Player,team,Minutes,Pos,Offensive Archetype,WAR,LEBRON,O-LEBRON,D-LEBRON,
 2025-26,tre johnson,WAS,1442.6666666666667,SG,Secondary Ball Handler,-1.4550955050475187,-4.127531270633723,-1.9042897356704007,-2.223241534963322,2026,Chaser,1642848.0,johnstr03,59.0,20.0
 2025-26,drake powell,BRK,1319.4,SG,Movement Shooter,-1.6234524387335083,-4.5037542375453565,-3.335851201085983,-1.1679030364593737,2026,Chaser,1642962.0,poweldr01,63.0,20.0
 2025-26,bub carrington,WAS,2270.45,PG,Primary Ball Handler,-3.542681845430636,-5.07189591349135,-2.1215632082207105,-2.950332705270639,2026,Point of Attack,1642267.0,carrica01,81.0,20.0
-2026-27,victor wembanyama,SAS,615.0,C,Shot Creator,4.3,9.33,5.89,3.44,2027,Anchor Big,1641705.0,wembavi01,20.0,23.0
-2026-27,giannis antetokounmpo,MIA,614.0,PF,Shot Creator,3.0,5.55,3.97,1.58,2027,Low Activity,203507.0,antetgi01,19.0,32.0
-2026-27,luka dončić,LAL,691.0,PG,Shot Creator,3.1,4.81,5.01,-0.21,2027,Helper,1629029.0,doncilu01,19.0,27.0
-2026-27,nikola jokić,DEN,701.0,C,Post Scorer,2.9,4.16,3.47,0.68,2027,Anchor Big,203999.0,jokicni01,19.0,31.0
-2026-27,jayson tatum,BOS,655.0,SF,Shot Creator,2.6,3.8,3.12,0.68,2027,Helper,1628369.0,tatumja01,19.0,28.0
-2026-27,karl-anthony towns,NYK,653.0,C,Stretch Big,2.5,3.76,2.59,1.17,2027,Anchor Big,1626157.0,townska01,20.0,31.0
-2026-27,dyson daniels,ATL,638.0,SF,Athletic Finisher,2.4,3.5,0.45,3.06,2027,Point of Attack,1630700.0,daniedy01,20.0,23.0
-2026-27,cooper flagg,DAL,639.0,SF,Shot Creator,2.3,3.41,2.97,0.43,2027,Helper,1642843.0,flaggco01,19.0,20.0
-2026-27,bam adebayo,MIA,669.0,C,Post Scorer,2.4,3.38,2.05,1.34,2027,Mobile Big,1628389.0,adebaba01,20.0,29.0
-2026-27,stephen curry,GSW,263.0,PG,Shot Creator,1.0,3.32,3.26,0.06,2027,Low Activity,201939.0,curryst01,10.0,38.0
-2026-27,alperen sengun,HOU,663.0,C,Shot Creator,2.4,3.2,3.08,0.12,2027,Anchor Big,1630578.0,sengual01,20.0,24.0
-2026-27,donovan clingan,POR,569.0,C,Stretch Big,1.9,2.8,0.51,2.29,2027,Anchor Big,1642270.0,clingdo01,21.0,22.0
-2026-27,jamal murray,DEN,661.0,PG,Primary Ball Handler,2.0,2.46,2.82,-0.36,2027,Chaser,1627750.0,murraja01,18.0,29.0
-2026-27,cade cunningham,DET,522.0,PG,Shot Creator,1.6,2.45,2.9,-0.44,2027,Helper,1630595.0,cunnica01,15.0,25.0
-2026-27,paul george,BOS,510.0,PF,Shot Creator,1.6,2.39,1.34,1.05,2027,Wing Stopper,202331.0,georgpa01,17.0,36.0
-2026-27,stephon castle,SAS,677.0,SG,Shot Creator,2.0,2.34,2.06,0.29,2027,Point of Attack,1642264.0,castlst01,22.0,22.0
-2026-27,alex caruso,OKC,307.0,SG,Stationary Shooter,0.9,2.22,0.6,1.62,2027,Point of Attack,1627936.0,carusal01,15.0,32.0
-2026-27,franz wagner,ORL,688.0,SF,Shot Creator,2.0,2.21,1.0,1.22,2027,Helper,1630532.0,wagnefr01,19.0,25.0
-2026-27,deni avdija,POR,610.0,SF,Shot Creator,1.8,2.14,2.27,-0.13,2027,Helper,1630166.0,avdijde01,19.0,26.0
+2026-27,victor wembanyama,SAS,650.0,C,Shot Creator,4.5,9.32,6.03,3.29,2027,Anchor Big,1641705.0,wembavi01,21.0,23.0
+2026-27,giannis antetokounmpo,MIA,614.0,PF,Shot Creator,3.0,5.54,3.96,1.58,2027,Low Activity,203507.0,antetgi01,19.0,32.0
+2026-27,luka dončić,LAL,729.0,PG,Shot Creator,3.3,4.89,5.2,-0.31,2027,Helper,1629029.0,doncilu01,20.0,27.0
+2026-27,nikola jokić,DEN,740.0,C,Post Scorer,2.9,3.82,3.21,0.61,2027,Anchor Big,203999.0,jokicni01,20.0,31.0
+2026-27,jayson tatum,BOS,693.0,SF,Shot Creator,2.7,3.7,3.12,0.57,2027,Helper,1628369.0,tatumja01,20.0,28.0
+2026-27,cooper flagg,DAL,679.0,SF,Shot Creator,2.6,3.56,2.96,0.6,2027,Helper,1642843.0,flaggco01,20.0,20.0
+2026-27,karl-anthony towns,NYK,653.0,C,Stretch Big,2.4,3.51,2.46,1.05,2027,Anchor Big,1626157.0,townska01,20.0,31.0
+2026-27,dyson daniels,ATL,675.0,SF,Athletic Finisher,2.5,3.47,0.55,2.92,2027,Point of Attack,1630700.0,daniedy01,21.0,23.0
+2026-27,bam adebayo,MIA,669.0,C,Post Scorer,2.4,3.38,2.03,1.35,2027,Mobile Big,1628389.0,adebaba01,20.0,29.0
+2026-27,stephen curry,GSW,263.0,PG,Shot Creator,1.0,3.33,3.28,0.05,2027,Low Activity,201939.0,curryst01,10.0,38.0
+2026-27,alperen sengun,HOU,663.0,C,Shot Creator,2.4,3.2,3.09,0.11,2027,Anchor Big,1630578.0,sengual01,20.0,24.0
+2026-27,donovan clingan,POR,569.0,C,Stretch Big,1.9,2.77,0.49,2.28,2027,Anchor Big,1642270.0,clingdo01,21.0,22.0
+2026-27,stephon castle,SAS,677.0,SG,Shot Creator,2.1,2.4,2.18,0.22,2027,Point of Attack,1642264.0,castlst01,22.0,22.0
+2026-27,cade cunningham,DET,522.0,PG,Shot Creator,1.6,2.33,2.81,-0.48,2027,Wing Stopper,1630595.0,cunnica01,15.0,25.0
+2026-27,coby white,CHA,307.0,PG,Shot Creator,0.9,2.32,2.49,-0.17,2027,Chaser,1629632.0,whiteco01,13.0,26.0
+2026-27,paul george,BOS,542.0,PF,Shot Creator,1.6,2.27,1.37,0.9,2027,Wing Stopper,202331.0,georgpa01,18.0,36.0
+2026-27,alex caruso,OKC,335.0,SG,Stationary Shooter,1.0,2.2,0.78,1.42,2027,Point of Attack,1627936.0,carusal01,16.0,32.0
+2026-27,franz wagner,ORL,725.0,SF,Shot Creator,2.1,2.16,0.93,1.24,2027,Helper,1630532.0,wagnefr01,20.0,25.0
+2026-27,deni avdija,POR,610.0,SF,Shot Creator,1.8,2.15,2.28,-0.13,2027,Helper,1630166.0,avdijde01,19.0,26.0
 2026-27,tre jones,CHI,407.0,PG,Slasher,1.2,2.11,3.0,-0.89,2027,Point of Attack,1630200.0,jonestr01,20.0,27.0
-2026-27,walker kessler,LAL,631.0,C,Athletic Finisher,1.8,2.1,0.17,1.93,2027,Anchor Big,1631117.0,kesslwa01,20.0,25.0
-2026-27,coby white,CHA,277.0,PG,Shot Creator,0.8,2.1,2.16,-0.06,2027,Chaser,1629632.0,whiteco01,12.0,26.0
-2026-27,dylan harper,SAS,529.0,SG,Shot Creator,1.5,2.06,1.81,0.25,2027,Chaser,1642844.0,harpedy01,17.0,20.0
-2026-27,devin vassell,SAS,616.0,SG,Off Screen Shooter,1.7,1.98,0.67,1.32,2027,Helper,1630170.0,vassede01,20.0,26.0
-2026-27,joel embiid,PHI,512.0,C,Post Scorer,1.4,1.95,1.57,0.39,2027,Anchor Big,203954.0,embiijo01,16.0,32.0
-2026-27,cedric coward,MEM,605.0,SG,Shot Creator,1.7,1.9,1.62,0.28,2027,Helper,1642907.0,cowarce01,21.0,23.0
-2026-27,fred vanvleet,HOU,538.0,PG,Primary Ball Handler,1.5,1.89,1.71,0.18,2027,Chaser,1627832.0,vanvlfr01,18.0,32.0
-2026-27,ausar thompson,DET,561.0,SF,Roll + Cut Big,1.5,1.83,-0.17,2.0,2027,Point of Attack,1641709.0,thompau01,19.0,24.0
-2026-27,ty jerome,MEM,499.0,PG,Shot Creator,1.3,1.79,2.53,-0.75,2027,Low Activity,1629660.0,jeromty01,17.0,29.0
-2026-27,davion mitchell,MIA,717.0,PG,Primary Ball Handler,1.9,1.77,1.5,0.27,2027,Point of Attack,1630558.0,mitchda01,20.0,28.0
-2026-27,tyrese haliburton,IND,148.0,PG,Shot Creator,0.4,1.76,1.39,0.36,2027,Wing Stopper,1630169.0,halibty01,5.0,26.0
-2026-27,de'aaron fox,SAS,554.0,PG,Shot Creator,1.5,1.75,0.94,0.81,2027,Point of Attack,1628368.0,foxde01,19.0,29.0
-2026-27,jordan goodwin,PHX,326.0,PG,Movement Shooter,0.9,1.73,1.68,0.05,2027,Point of Attack,1630692.0,goodwjo01,16.0,28.0
-2026-27,derrick white,BOS,596.0,PG,Primary Ball Handler,1.6,1.69,0.54,1.15,2027,Chaser,1628401.0,whitede01,20.0,32.0
-2026-27,shai gilgeous-alexander,OKC,681.0,PG,Shot Creator,1.8,1.64,4.02,-2.39,2027,Helper,1628983.0,gilgesh01,20.0,28.0
-2026-27,damian lillard,POR,538.0,PG,Shot Creator,1.4,1.61,2.3,-0.69,2027,Low Activity,203081.0,lillada01,18.0,36.0
-2026-27,cam spencer,MEM,516.0,SG,Primary Ball Handler,1.3,1.57,2.07,-0.5,2027,Chaser,1642285.0,spencca01,22.0,26.0
-2026-27,kevin durant,HOU,731.0,SF,Shot Creator,1.8,1.56,1.23,0.33,2027,Helper,201142.0,duranke01,22.0,38.0
-2026-27,t.j. mcconnell,IND,127.0,PG,Slasher,0.3,1.47,0.77,0.69,2027,Chaser,204456.0,mccontj01,9.0,34.0
-2026-27,pj hall,CHA,11.0,C,Low Minute,0.0,1.46,0.29,1.16,2027,Helper,1641790.0,hallpj01,2.0,24.0
-2026-27,christian braun,DEN,602.0,SG,Stationary Shooter,1.5,1.46,0.68,0.78,2027,Point of Attack,1631128.0,braunch01,18.0,25.0
-2026-27,al horford,GSW,303.0,C,Versatile Big,0.7,1.42,-1.12,2.55,2027,Anchor Big,201143.0,horfoal01,18.0,40.0
-2026-27,kon knueppel,CHA,6.0,SF,Low Minute,0.0,1.4,0.24,1.16,2027,Helper,1642851.0,knuepko01,1.0,21.0
-2026-27,jalen johnson,ATL,580.0,PF,Shot Creator,1.4,1.39,0.77,0.62,2027,Helper,1630552.0,johnsja05,17.0,25.0
-2026-27,jonathan mogbo,SAC,72.0,PF,Low Minute,0.2,1.27,-0.25,1.52,2027,Wing Stopper,1642367.0,mogbojo01,5.0,25.0
-2026-27,pascal siakam,IND,638.0,PF,Shot Creator,1.5,1.23,1.24,-0.0,2027,Helper,1627783.0,siakapa01,20.0,32.0
-2026-27,mason plumlee,SAC,9.0,C,Low Minute,0.0,1.23,-0.0,1.23,2027,Point of Attack,203486.0,plumlma01,2.0,36.0
-2026-27,tidjane salaun,CHA,226.0,PF,Stationary Shooter,0.5,1.18,-0.32,1.49,2027,Helper,1642275.0,salauti01,17.0,21.0
-2026-27,onyeka okongwu,ATL,620.0,C,Stationary Shooter,1.4,1.15,-0.3,1.45,2027,Mobile Big,1630168.0,okongon01,20.0,26.0
-2026-27,isaiah hartenstein,OKC,552.0,C,Roll + Cut Big,1.3,1.15,-0.36,1.51,2027,Anchor Big,1628392.0,harteis01,21.0,28.0
-2026-27,miles bridges,PHX,586.0,PF,Stationary Shooter,1.3,1.12,0.6,0.52,2027,Helper,1628970.0,bridgmi02,20.0,28.0
-2026-27,kyrie irving,DAL,493.0,PG,Shot Creator,1.1,1.12,2.27,-1.15,2027,Chaser,202681.0,irvinky01,16.0,34.0
-2026-27,tyrese maxey,PHI,742.0,PG,Shot Creator,1.7,1.09,2.93,-1.85,2027,Chaser,1630178.0,maxeyty01,21.0,26.0
-2026-27,lauri markkanen,UTA,247.0,PF,Off Screen Shooter,0.6,1.08,1.24,-0.16,2027,Wing Stopper,1628374.0,markkla01,8.0,29.0
-2026-27,og anunoby,NYK,577.0,PF,Movement Shooter,1.3,1.08,0.34,0.74,2027,Wing Stopper,1628384.0,anunoog01,17.0,29.0
-2026-27,day'ron sharpe,BKN,491.0,C,Roll + Cut Big,1.1,1.08,1.02,0.06,2027,Mobile Big,1630549.0,sharpda01,20.0,25.0
-2026-27,nickeil alexander-walker,ATL,629.0,SG,Off Screen Shooter,1.4,1.07,1.35,-0.28,2027,Chaser,1629638.0,alexani01,20.0,28.0
-2026-27,bones hyland,MIN,345.0,PG,Shot Creator,0.8,1.04,2.37,-1.33,2027,Chaser,1630538.0,hylanbo01,22.0,26.0
-2026-27,brandon williams,GSW,218.0,PG,Primary Ball Handler,0.5,1.02,0.58,0.44,2027,Chaser,1630314.0,willibr03,14.0,27.0
-2026-27,jalen slawson,IND,265.0,SF,Movement Shooter,0.6,1.01,-0.79,1.8,2027,Helper,1641771.0,slawsja01,18.0,27.0
-2026-27,neemias queta,BOS,473.0,C,Roll + Cut Big,1.0,1.0,-0.84,1.85,2027,Anchor Big,1629674.0,quetane01,20.0,27.0
-2026-27,tyler kolek,NYK,233.0,PG,Primary Ball Handler,0.5,0.97,1.21,-0.24,2027,Chaser,1642278.0,kolekty01,19.0,25.0
-2026-27,ayo dosunmu,MIN,716.0,SG,Secondary Ball Handler,1.5,0.96,0.28,0.68,2027,Point of Attack,1630245.0,dosunay01,22.0,27.0
-2026-27,liam mcneeley,CHA,80.0,SF,Low Minute,0.2,0.95,0.06,0.89,2027,Chaser,1642862.0,mcneeli01,10.0,21.0
-2026-27,tari eason,HOU,523.0,PF,Stationary Shooter,1.1,0.94,-0.25,1.19,2027,Wing Stopper,1631106.0,easonta01,22.0,25.0
-2026-27,zach edey,MEM,316.0,C,Post Scorer,0.7,0.93,-0.91,1.84,2027,Anchor Big,1641744.0,edeyza01,16.0,24.0
-2026-27,jalen smith,CHI,440.0,C,Stretch Big,0.9,0.91,1.59,-0.68,2027,Anchor Big,1630188.0,smithja04,17.0,26.0
-2026-27,joan beringer,MIN,373.0,C,Roll + Cut Big,0.8,0.9,-1.32,2.22,2027,Anchor Big,1642866.0,berinjo01,22.0,20.0
-2026-27,gabe vincent,SAC,30.0,PG,Low Minute,0.1,0.89,0.04,0.86,2027,Chaser,1629216.0,vincega01,3.0,30.0
-2026-27,robert williams iii,POR,266.0,C,Roll + Cut Big,0.6,0.89,-0.38,1.27,2027,Anchor Big,1629057.0,williro04,16.0,29.0
-2026-27,jusuf nurkić,UTA,60.0,C,Low Minute,0.1,0.89,0.18,0.71,2027,Helper,203994.0,nurkiju01,3.0,32.0
-2026-27,grant williams,CHA,126.0,PF,Movement Shooter,0.3,0.89,-0.04,0.94,2027,Helper,1629684.0,willigr01,6.0,28.0
-2026-27,jrue holiday,POR,590.0,PG,Primary Ball Handler,1.2,0.89,1.39,-0.5,2027,Point of Attack,201950.0,holidjr01,21.0,36.0
-2026-27,donovan mitchell,CLE,672.0,SG,Shot Creator,1.4,0.87,2.76,-1.89,2027,Chaser,1628378.0,mitchdo01,20.0,30.0
-2026-27,isaiah joe,DET,224.0,SG,Movement Shooter,0.5,0.85,1.5,-0.66,2027,Chaser,1630198.0,joeis01,10.0,27.0
-2026-27,klay thompson,MIA,471.0,SF,Off Screen Shooter,1.0,0.84,1.37,-0.53,2027,Low Activity,202691.0,thompkl01,19.0,36.0
-2026-27,de'anthony melton,GSW,488.0,SG,Movement Shooter,1.0,0.84,-0.7,1.54,2027,Point of Attack,1629001.0,meltode01,21.0,28.0
-2026-27,lebron james,PHI,555.0,PF,Shot Creator,1.2,0.84,1.28,-0.44,2027,Helper,2544.0,jamesle01,17.0,42.0
+2026-27,ausar thompson,DET,594.0,SF,Roll + Cut Big,1.7,2.09,-0.1,2.19,2027,Point of Attack,1641709.0,thompau01,20.0,24.0
+2026-27,dylan harper,SAS,559.0,SG,Shot Creator,1.6,2.04,2.11,-0.07,2027,Chaser,1642844.0,harpedy01,18.0,20.0
+2026-27,joel embiid,PHI,512.0,C,Post Scorer,1.4,2.0,1.54,0.46,2027,Anchor Big,203954.0,embiijo01,16.0,32.0
+2026-27,jamal murray,DEN,696.0,PG,Primary Ball Handler,2.0,2.0,2.62,-0.62,2027,Chaser,1627750.0,murraja01,19.0,29.0
+2026-27,devin vassell,SAS,647.0,SG,Off Screen Shooter,1.8,1.94,0.89,1.06,2027,Helper,1630170.0,vassede01,21.0,26.0
+2026-27,shai gilgeous-alexander,OKC,717.0,PG,Shot Creator,2.0,1.91,4.26,-2.34,2027,Helper,1628983.0,gilgesh01,21.0,28.0
+2026-27,walker kessler,LAL,663.0,C,Athletic Finisher,1.8,1.91,0.15,1.76,2027,Anchor Big,1631117.0,kesslwa01,21.0,25.0
+2026-27,tyrese maxey,PHI,775.0,PG,Shot Creator,2.1,1.9,3.35,-1.45,2027,Chaser,1630178.0,maxeyty01,22.0,26.0
+2026-27,fred vanvleet,HOU,538.0,PG,Primary Ball Handler,1.5,1.83,1.66,0.17,2027,Wing Stopper,1627832.0,vanvlfr01,18.0,32.0
+2026-27,davion mitchell,MIA,717.0,PG,Shot Creator,1.9,1.82,1.57,0.25,2027,Point of Attack,1630558.0,mitchda01,20.0,28.0
+2026-27,tyrese haliburton,IND,148.0,PG,Shot Creator,0.4,1.79,1.46,0.33,2027,Low Activity,1630169.0,halibty01,5.0,26.0
+2026-27,jordan goodwin,PHX,353.0,PG,Movement Shooter,0.9,1.76,1.55,0.21,2027,Point of Attack,1630692.0,goodwjo01,17.0,28.0
+2026-27,damian lillard,POR,538.0,PG,Shot Creator,1.4,1.62,2.32,-0.7,2027,Low Activity,203081.0,lillada01,18.0,36.0
+2026-27,derrick white,BOS,625.0,PG,Primary Ball Handler,1.6,1.6,0.54,1.06,2027,Chaser,1628401.0,whitede01,21.0,32.0
+2026-27,kevin durant,HOU,731.0,SF,Shot Creator,1.9,1.57,1.24,0.33,2027,Helper,201142.0,duranke01,22.0,38.0
+2026-27,de'aaron fox,SAS,587.0,PG,Shot Creator,1.5,1.55,0.96,0.59,2027,Point of Attack,1628368.0,foxde01,20.0,29.0
+2026-27,pj hall,CHA,11.0,C,Low Minute,0.0,1.54,0.32,1.22,2027,Helper,1641790.0,hallpj01,2.0,24.0
+2026-27,cam spencer,MEM,544.0,SG,Primary Ball Handler,1.4,1.54,1.96,-0.43,2027,Chaser,1642285.0,spencca01,23.0,26.0
+2026-27,ty jerome,MEM,527.0,PG,Shot Creator,1.3,1.52,2.23,-0.71,2027,Chaser,1629660.0,jeromty01,18.0,29.0
+2026-27,t.j. mcconnell,IND,127.0,PG,Slasher,0.3,1.48,0.84,0.64,2027,Chaser,204456.0,mccontj01,9.0,34.0
+2026-27,kon knueppel,CHA,6.0,SF,Low Minute,0.0,1.48,0.26,1.22,2027,Helper,1642851.0,knuepko01,1.0,21.0
+2026-27,cedric coward,MEM,637.0,SG,Shot Creator,1.6,1.43,1.21,0.21,2027,Helper,1642907.0,cowarce01,22.0,23.0
+2026-27,al horford,GSW,303.0,C,Versatile Big,0.7,1.42,-1.12,2.54,2027,Anchor Big,201143.0,horfoal01,18.0,40.0
+2026-27,day'ron sharpe,BKN,519.0,C,Roll + Cut Big,1.3,1.38,1.2,0.18,2027,Mobile Big,1630549.0,sharpda01,21.0,25.0
+2026-27,pascal siakam,IND,671.0,PF,Shot Creator,1.6,1.33,1.47,-0.14,2027,Helper,1627783.0,siakapa01,21.0,32.0
+2026-27,tidjane salaun,CHA,237.0,PF,Stationary Shooter,0.6,1.33,-0.33,1.66,2027,Helper,1642275.0,salauti01,18.0,21.0
+2026-27,kel'el ware,MIL,474.0,C,Stretch Big,1.1,1.31,0.81,0.5,2027,Anchor Big,1642276.0,wareke01,23.0,22.0
+2026-27,jonathan mogbo,SAC,72.0,PF,Low Minute,0.2,1.25,-0.23,1.48,2027,Wing Stopper,1642367.0,mogbojo01,5.0,25.0
+2026-27,mason plumlee,SAC,9.0,C,Low Minute,0.0,1.22,0.02,1.2,2027,Point of Attack,203486.0,plumlma01,2.0,36.0
+2026-27,og anunoby,NYK,614.0,PF,Movement Shooter,1.4,1.18,0.34,0.85,2027,Wing Stopper,1628384.0,anunoog01,18.0,29.0
+2026-27,bones hyland,MIN,370.0,PG,Shot Creator,0.8,1.18,2.49,-1.31,2027,Chaser,1630538.0,hylanbo01,23.0,26.0
+2026-27,miles bridges,PHX,613.0,PF,Stationary Shooter,1.4,1.15,0.53,0.62,2027,Helper,1628970.0,bridgmi02,21.0,28.0
+2026-27,jalen johnson,ATL,614.0,PF,Shot Creator,1.4,1.13,0.8,0.32,2027,Helper,1630552.0,johnsja05,18.0,25.0
+2026-27,kyrie irving,DAL,531.0,PG,Shot Creator,1.2,1.12,2.14,-1.02,2027,Chaser,202681.0,irvinky01,17.0,34.0
+2026-27,lauri markkanen,UTA,247.0,PF,Off Screen Shooter,0.6,1.1,1.25,-0.15,2027,Wing Stopper,1628374.0,markkla01,8.0,29.0
+2026-27,grant williams,CHA,148.0,PF,Movement Shooter,0.3,1.1,0.12,0.98,2027,Helper,1629684.0,willigr01,7.0,28.0
+2026-27,maxime raynaud,SAC,11.0,C,Low Minute,0.0,1.05,-0.02,1.07,2027,,1642875.0,raynama01,1.0,23.0
+2026-27,isaiah joe,DET,259.0,SG,Movement Shooter,0.6,1.03,1.54,-0.51,2027,Chaser,1630198.0,joeis01,11.0,27.0
+2026-27,jalen slawson,IND,277.0,SF,Movement Shooter,0.6,1.03,-0.72,1.75,2027,Helper,1641771.0,slawsja01,19.0,27.0
+2026-27,joan beringer,MIN,413.0,C,Roll + Cut Big,0.9,1.03,-1.11,2.14,2027,Anchor Big,1642866.0,berinjo01,23.0,20.0
+2026-27,liam mcneeley,CHA,80.0,SF,Low Minute,0.2,1.02,0.07,0.95,2027,Chaser,1642862.0,mcneeli01,10.0,21.0
+2026-27,onyeka okongwu,ATL,651.0,C,Stationary Shooter,1.4,1.02,-0.31,1.33,2027,Mobile Big,1630168.0,okongon01,21.0,26.0
+2026-27,tari eason,HOU,523.0,PF,Stationary Shooter,1.1,0.97,-0.22,1.19,2027,Wing Stopper,1631106.0,easonta01,22.0,25.0
+2026-27,brandon williams,GSW,218.0,PG,Primary Ball Handler,0.5,0.97,0.55,0.42,2027,Chaser,1630314.0,willibr03,14.0,27.0
+2026-27,isaiah hartenstein,OKC,578.0,C,Roll + Cut Big,1.2,0.93,-0.54,1.47,2027,Anchor Big,1628392.0,harteis01,22.0,28.0
+2026-27,nickeil alexander-walker,ATL,661.0,SG,Off Screen Shooter,1.4,0.91,1.34,-0.43,2027,Chaser,1629638.0,alexani01,21.0,28.0
+2026-27,zach edey,MEM,338.0,C,Post Scorer,0.7,0.91,-1.14,2.05,2027,Anchor Big,1641744.0,edeyza01,17.0,24.0
+2026-27,jalen smith,CHI,440.0,C,Stretch Big,0.9,0.91,1.6,-0.69,2027,Anchor Big,1630188.0,smithja04,17.0,26.0
+2026-27,lebron james,PHI,555.0,PF,Shot Creator,1.2,0.9,1.26,-0.36,2027,Helper,2544.0,jamesle01,17.0,42.0
+2026-27,donovan mitchell,CLE,672.0,SG,Shot Creator,1.4,0.9,2.79,-1.89,2027,Chaser,1628378.0,mitchdo01,20.0,30.0
+2026-27,hannes steinbach,CHA,93.0,PF,Low Minute,0.2,0.89,-0.18,1.07,2027,Anchor Big,1643419.0,steinha02,8.0,20.0
+2026-27,robert williams iii,POR,266.0,C,Roll + Cut Big,0.6,0.89,-0.38,1.26,2027,Anchor Big,1629057.0,williro04,16.0,29.0
+2026-27,jusuf nurkić,UTA,60.0,C,Low Minute,0.1,0.88,0.18,0.7,2027,Anchor Big,203994.0,nurkiju01,3.0,32.0
+2026-27,brandon ingram,LAC,150.0,SF,Shot Creator,0.3,0.86,0.38,0.48,2027,Helper,1627742.0,ingrabr01,5.0,29.0
+2026-27,christian braun,DEN,635.0,SG,Stationary Shooter,1.3,0.86,0.33,0.53,2027,Point of Attack,1631128.0,braunch01,19.0,25.0
+2026-27,tyler kolek,NYK,233.0,PG,Primary Ball Handler,0.5,0.85,1.09,-0.24,2027,Chaser,1642278.0,kolekty01,19.0,25.0
 2026-27,justin champagnie,WAS,73.0,SF,Low Minute,0.2,0.84,-0.03,0.87,2027,Helper,1630551.0,champju01,4.0,25.0
-2026-27,hannes steinbach,CHA,93.0,PF,Low Minute,0.2,0.81,-0.19,1.01,2027,Anchor Big,1643419.0,steinha02,8.0,20.0
-2026-27,jaren jackson jr.,UTA,104.0,C,Shot Creator,0.2,0.81,0.21,0.6,2027,Helper,1628991.0,jacksja02,4.0,27.0
-2026-27,kel'el ware,MIL,444.0,C,Stretch Big,0.9,0.81,0.59,0.22,2027,Anchor Big,1642276.0,wareke01,22.0,22.0
-2026-27,brandon ingram,LAC,150.0,SF,Shot Creator,0.3,0.8,0.32,0.48,2027,Helper,1627742.0,ingrabr01,5.0,29.0
-2026-27,lamelo ball,MIN,539.0,PG,Primary Ball Handler,1.1,0.8,0.51,0.29,2027,Chaser,1630163.0,ballla01,19.0,25.0
-2026-27,javon small,MEM,282.0,PG,Primary Ball Handler,0.6,0.79,1.9,-1.12,2027,Point of Attack,1642914.0,smallja01,14.0,24.0
-2026-27,jalen brunson,NYK,727.0,PG,Shot Creator,1.5,0.78,2.68,-1.9,2027,Chaser,1628973.0,brunsja01,21.0,30.0
-2026-27,austin reaves,LAL,536.0,SG,Shot Creator,1.1,0.75,1.1,-0.36,2027,Chaser,1630559.0,reaveau01,15.0,28.0
-2026-27,felix okpara,WAS,5.0,C,Low Minute,0.0,0.74,0.09,0.64,2027,Helper,1643590.0,okparfe01,3.0,22.0
-2026-27,thomas bryant,CLE,216.0,C,Stretch Big,0.4,0.74,0.93,-0.19,2027,Anchor Big,1628418.0,bryanth01,15.0,29.0
-2026-27,tre mann,WAS,51.0,PG,Low Minute,0.1,0.73,-0.21,0.94,2027,Chaser,1630544.0,manntr01,11.0,25.0
-2026-27,cameron boozer,MEM,494.0,PF,Shot Creator,1.0,0.72,0.79,-0.07,2027,Helper,1643409.0,boozeca02,16.0,19.0
-2026-27,ben saraf,BKN,12.0,SG,Low Minute,0.0,0.72,0.23,0.49,2027,Helper,1642879.0,sarafbe01,2.0,20.0
-2026-27,graham ike,GSW,123.0,C,Stretch Big,0.2,0.72,0.07,0.64,2027,Anchor Big,1643633.0,ikegr01,13.0,24.0
-2026-27,colin castleton,ORL,13.0,C,Low Minute,0.0,0.71,0.0,0.71,2027,Helper,1630658.0,castlco01,4.0,26.0
-2026-27,anthony gill,WAS,27.0,PF,Low Minute,0.1,0.71,-0.09,0.8,2027,Helper,1630264.0,gillan01,8.0,34.0
-2026-27,amen thompson,HOU,689.0,SF,Roll + Cut Big,1.4,0.7,0.82,-0.12,2027,Point of Attack,1641708.0,thompam01,21.0,24.0
-2026-27,joshua jefferson,BKN,4.0,PF,Low Minute,0.0,0.68,0.22,0.46,2027,Low Activity,1643538.0,jeffejo01,1.0,23.0
+2026-27,jrue holiday,POR,590.0,PG,Primary Ball Handler,1.2,0.83,1.34,-0.51,2027,Point of Attack,201950.0,holidjr01,21.0,36.0
+2026-27,klay thompson,MIA,471.0,SF,Off Screen Shooter,1.0,0.83,1.36,-0.53,2027,Low Activity,202691.0,thompkl01,19.0,36.0
+2026-27,jaren jackson jr.,UTA,104.0,C,Shot Creator,0.2,0.82,0.22,0.61,2027,Helper,1628991.0,jacksja02,4.0,27.0
+2026-27,isaiah jackson,LAC,331.0,C,Roll + Cut Big,0.7,0.81,-0.55,1.37,2027,Mobile Big,1630543.0,jacksis01,20.0,25.0
+2026-27,de'anthony melton,GSW,488.0,SG,Movement Shooter,1.0,0.81,-0.72,1.53,2027,Point of Attack,1629001.0,meltode01,21.0,28.0
+2026-27,neemias queta,BOS,497.0,C,Roll + Cut Big,1.0,0.79,-0.89,1.67,2027,Anchor Big,1629674.0,quetane01,21.0,27.0
+2026-27,kelly oubre jr.,IND,503.0,SF,Shot Creator,1.0,0.78,0.02,0.76,2027,Wing Stopper,1626162.0,oubreke01,20.0,31.0
+2026-27,javon small,MEM,298.0,PG,Primary Ball Handler,0.6,0.76,1.72,-0.97,2027,Point of Attack,1642914.0,smallja01,15.0,24.0
+2026-27,gabe vincent,SAC,44.0,PG,Low Minute,0.1,0.75,-0.02,0.78,2027,Chaser,1629216.0,vincega01,4.0,30.0
+2026-27,felix okpara,WAS,5.0,C,Low Minute,0.0,0.75,0.11,0.64,2027,Helper,1643590.0,okparfe01,3.0,22.0
+2026-27,ryan kalkbrenner,CHA,340.0,C,Roll + Cut Big,0.7,0.74,-1.16,1.9,2027,Anchor Big,1641750.0,kalkbry01,19.0,25.0
+2026-27,tre mann,WAS,51.0,PG,Low Minute,0.1,0.73,-0.2,0.94,2027,Chaser,1630544.0,manntr01,11.0,25.0
+2026-27,thomas bryant,CLE,216.0,C,Stretch Big,0.4,0.73,0.93,-0.2,2027,Anchor Big,1628418.0,bryanth01,15.0,29.0
+2026-27,ayo dosunmu,MIN,744.0,SG,Shot Creator,1.5,0.73,0.17,0.55,2027,Chaser,1630245.0,dosunay01,23.0,27.0
+2026-27,lamelo ball,MIN,539.0,PG,Primary Ball Handler,1.1,0.73,0.49,0.23,2027,Chaser,1630163.0,ballla01,19.0,25.0
+2026-27,ryan dunn,PHX,312.0,SF,Stationary Shooter,0.6,0.72,-0.55,1.27,2027,Helper,1642346.0,dunnry01,21.0,24.0
+2026-27,anthony gill,WAS,27.0,PF,Low Minute,0.1,0.71,-0.08,0.8,2027,Helper,1630264.0,gillan01,8.0,34.0
+2026-27,graham ike,GSW,123.0,C,Stretch Big,0.2,0.71,0.07,0.64,2027,Anchor Big,1643633.0,ikegr01,13.0,24.0
+2026-27,amen thompson,HOU,689.0,SF,Roll + Cut Big,1.4,0.68,0.81,-0.12,2027,Point of Attack,1641708.0,thompam01,21.0,24.0
+2026-27,ben saraf,BKN,12.0,SG,Low Minute,0.0,0.68,0.22,0.46,2027,Helper,1642879.0,sarafbe01,2.0,20.0
+2026-27,reece beekman,WAS,1.0,PG,Low Minute,0.0,0.67,0.12,0.55,2027,Low Activity,1641736.0,beekmre01,1.0,25.0
 2026-27,mo bamba,UTA,324.0,C,Roll + Cut Big,0.6,0.67,-1.09,1.76,2027,Anchor Big,1628964.0,bambamo01,16.0,28.0
-2026-27,reece beekman,WAS,1.0,PG,Low Minute,0.0,0.66,0.11,0.55,2027,Low Activity,1641736.0,beekmre01,1.0,25.0
-2026-27,daniel gafford,DAL,442.0,C,Roll + Cut Big,0.9,0.66,-1.06,1.72,2027,Anchor Big,1629655.0,gaffoda01,20.0,28.0
-2026-27,jaden mcdaniels,MIN,736.0,PF,Shot Creator,1.4,0.63,-0.77,1.4,2027,Point of Attack,1630183.0,mcdanja02,22.0,26.0
-2026-27,jonas aidoo,UTA,1.0,C,Low Minute,0.0,0.63,0.23,0.4,2027,Mobile Big,1643265.0,aidoojo01,1.0,24.0
-2026-27,harrison ingram,UTA,1.0,SF,Low Minute,0.0,0.63,0.23,0.4,2027,Low Activity,1631127.0,ingraha01,1.0,24.0
-2026-27,kobe bufkin,UTA,1.0,SG,Low Minute,0.0,0.63,0.23,0.4,2027,Helper,1641723.0,bufkiko01,1.0,23.0
-2026-27,julian champagnie,SAS,609.0,SF,Movement Shooter,1.2,0.62,0.23,0.39,2027,Low Activity,1630577.0,champju02,22.0,25.0
-2026-27,ryan kalkbrenner,CHA,324.0,C,Roll + Cut Big,0.6,0.61,-1.16,1.77,2027,Anchor Big,1641750.0,kalkbry01,18.0,25.0
-2026-27,lj cryer,GSW,160.0,PG,Off Screen Shooter,0.3,0.59,1.45,-0.86,2027,Point of Attack,1643018.0,cryerlj01,15.0,25.0
-2026-27,ben sheppard,IND,12.0,SG,Low Minute,0.0,0.59,0.01,0.57,2027,Point of Attack,1641767.0,sheppbe01,1.0,25.0
-2026-27,braden smith,IND,198.0,PG,Shot Creator,0.4,0.57,-0.56,1.13,2027,Chaser,1643552.0,smithbr01,13.0,23.0
-2026-27,cam thomas,UTA,16.0,SG,Low Minute,0.0,0.56,0.12,0.44,2027,,1630560.0,thomaca02,1.0,25.0
-2026-27,jabari smith jr.,HOU,712.0,PF,Movement Shooter,1.3,0.55,0.33,0.22,2027,Helper,1631095.0,smithja05,22.0,23.0
-2026-27,reed sheppard,HOU,371.0,PG,Movement Shooter,0.7,0.55,1.3,-0.76,2027,Chaser,1642263.0,sheppre01,19.0,22.0
-2026-27,leaky black,SAC,275.0,SF,Stationary Shooter,0.5,0.53,-1.43,1.95,2027,Helper,1641778.0,blackle01,16.0,27.0
-2026-27,anthony davis,WAS,616.0,PF,Post Scorer,1.1,0.49,0.81,-0.32,2027,Anchor Big,203076.0,davisan02,18.0,33.0
-2026-27,kyle filipowski,UTA,154.0,C,Stationary Shooter,0.3,0.49,0.03,0.46,2027,Helper,1642271.0,filipky01,15.0,23.0
-2026-27,scottie barnes,TOR,524.0,PF,Shot Creator,1.0,0.49,0.84,-0.36,2027,Helper,1630567.0,barnesc01,15.0,25.0
-2026-27,josh hart,NYK,499.0,SF,Stationary Shooter,0.9,0.48,-0.51,1.0,2027,Wing Stopper,1628404.0,hartjo01,16.0,31.0
-2026-27,matisse thybulle,LAL,517.0,SF,Movement Shooter,1.0,0.48,-1.77,2.25,2027,Point of Attack,1629680.0,thybuma01,21.0,29.0
-2026-27,jordan poole,NOP,360.0,SG,Primary Ball Handler,0.7,0.48,1.05,-0.57,2027,Chaser,1629673.0,poolejo01,16.0,27.0
-2026-27,isaiah jackson,LAC,318.0,C,Roll + Cut Big,0.6,0.48,-0.71,1.19,2027,Mobile Big,1630543.0,jacksis01,19.0,25.0
-2026-27,james harden,CLE,644.0,PG,Shot Creator,1.2,0.47,1.98,-1.5,2027,Helper,201935.0,hardeja01,19.0,37.0
-2026-27,goga bitadze,ORL,256.0,C,Roll + Cut Big,0.5,0.46,-1.87,2.34,2027,Anchor Big,1629048.0,bitadgo01,17.0,27.0
-2026-27,ryan dunn,PHX,299.0,SF,Stationary Shooter,0.5,0.46,-0.74,1.2,2027,Helper,1642346.0,dunnry01,20.0,24.0
-2026-27,bogoljub marković,MIL,13.0,PF,Low Minute,0.0,0.46,-0.16,0.62,2027,Mobile Big,1642881.0,markobo01,3.0,21.0
-2026-27,bryce mcgowens,NOP,125.0,SG,Stationary Shooter,0.2,0.45,-0.33,0.79,2027,Point of Attack,1631121.0,mcgowbr01,10.0,24.0
-2026-27,caris levert,MIL,66.0,SG,Low Minute,0.1,0.45,-0.37,0.82,2027,Chaser,1627747.0,leverca01,7.0,32.0
-2026-27,yves missi,NOP,224.0,C,Roll + Cut Big,0.4,0.44,-0.59,1.03,2027,Anchor Big,1642274.0,missiyv01,10.0,22.0
-2026-27,collin gillespie,PHX,495.0,PG,Primary Ball Handler,0.9,0.43,0.61,-0.18,2027,Point of Attack,1631221.0,gilleco01,20.0,27.0
-2026-27,paolo banchero,ORL,68.0,PF,Low Minute,0.1,0.42,-0.06,0.48,2027,Helper,1631094.0,banchpa01,2.0,24.0
-2026-27,kelly oubre jr.,IND,479.0,SF,Shot Creator,0.9,0.4,-0.36,0.76,2027,Wing Stopper,1626162.0,oubreke01,19.0,31.0
-2026-27,immanuel quickley,TOR,584.0,PG,Primary Ball Handler,1.0,0.39,1.74,-1.35,2027,Chaser,1630193.0,quickim01,18.0,27.0
-2026-27,leonard miller,CHI,168.0,SF,Stationary Shooter,0.3,0.38,0.28,0.1,2027,Mobile Big,1631159.0,millele01,12.0,23.0
-2026-27,jase richardson,ORL,250.0,SG,Secondary Ball Handler,0.4,0.38,-1.25,1.63,2027,Point of Attack,1642859.0,richaja02,14.0,21.0
-2026-27,daeqwon plowden,SAC,133.0,SG,Movement Shooter,0.2,0.38,-0.77,1.15,2027,Wing Stopper,1631342.0,plowdda01,13.0,28.0
-2026-27,jaylen brown,PHI,531.0,SF,Shot Creator,0.9,0.37,1.69,-1.32,2027,Wing Stopper,1627759.0,brownja02,16.0,30.0
-2026-27,alex morales,ORL,110.0,PG,Stationary Shooter,0.2,0.37,-0.83,1.2,2027,Point of Attack,1631457.0,moralal01,11.0,29.0
-2026-27,rudy gobert,MIN,619.0,C,Roll + Cut Big,1.1,0.37,-1.76,2.13,2027,Anchor Big,203497.0,goberru01,21.0,34.0
-2026-27,paul reed,DET,492.0,C,Post Scorer,0.9,0.35,-0.38,0.73,2027,Mobile Big,1630194.0,reedpa01,19.0,27.0
-2026-27,grant nelson,BKN,83.0,SF,Low Minute,0.1,0.34,-0.06,0.4,2027,Mobile Big,1641761.0,nelsogr02,5.0,24.0
-2026-27,andre drummond,NYK,246.0,C,Roll + Cut Big,0.4,0.33,-0.4,0.73,2027,Anchor Big,203083.0,drumman01,18.0,33.0
-2026-27,jaylin sellers,CHI,70.0,PG,Low Minute,0.1,0.33,0.33,-0.01,2027,Point of Attack,1643637.0,selleja01,7.0,23.0
-2026-27,tobe awaka,CHI,41.0,PF,Low Minute,0.1,0.31,0.04,0.28,2027,Anchor Big,1643591.0,awakato01,4.0,23.0
-2026-27,ousmane dieng,MIL,181.0,C,Secondary Ball Handler,0.3,0.3,-0.07,0.37,2027,Chaser,1631172.0,diengou01,12.0,23.0
-2026-27,alex karaban,SAC,86.0,SF,Low Minute,0.1,0.29,-0.86,1.15,2027,Low Activity,1642284.0,karabal01,9.0,24.0
-2026-27,sam hauser,BOS,447.0,PF,Off Screen Shooter,0.8,0.29,-0.29,0.57,2027,Helper,1630573.0,hausesa01,21.0,29.0
-2026-27,sandro mamukelashvili,LAL,463.0,C,Stationary Shooter,0.8,0.28,-0.13,0.41,2027,Helper,1630572.0,mamuksa01,21.0,27.0
-2026-27,aday mara,OKC,358.0,C,Roll + Cut Big,0.6,0.27,-0.9,1.17,2027,Anchor Big,1643530.0,maraad01,16.0,21.0
-2026-27,payton pritchard,BOS,587.0,PG,Shot Creator,1.0,0.27,0.88,-0.61,2027,Chaser,1630202.0,pritcpa01,21.0,29.0
-2026-27,tristan enaruna,CLE,30.0,SF,Low Minute,0.1,0.27,-0.03,0.3,2027,Wing Stopper,1642400.0,enarutr01,3.0,25.0
-2026-27,pat spencer,PHX,18.0,PG,Low Minute,0.0,0.26,-0.22,0.48,2027,Helper,1630311.0,spencpa01,4.0,30.0
-2026-27,baba miller,LAC,125.0,SF,Shot Creator,0.2,0.26,-0.54,0.79,2027,Helper,1642394.0,milleba01,16.0,22.0
-2026-27,josh minott,BKN,75.0,SF,Low Minute,0.1,0.25,-0.05,0.29,2027,Helper,1631169.0,minotjo01,12.0,24.0
-2026-27,kris murray,MEM,290.0,SF,Stationary Shooter,0.5,0.25,-0.93,1.17,2027,Point of Attack,1631200.0,murrakr01,18.0,26.0
-2026-27,charles bassey,GSW,324.0,C,Post Scorer,0.5,0.24,-0.81,1.05,2027,Anchor Big,1629646.0,bassech01,19.0,26.0
-2026-27,sam merrill,CLE,355.0,SG,Movement Shooter,0.6,0.24,0.68,-0.44,2027,Chaser,1630241.0,merrisa01,15.0,30.0
+2026-27,braden smith,IND,224.0,PG,Shot Creator,0.4,0.66,-0.39,1.05,2027,Chaser,1643552.0,smithbr01,14.0,23.0
+2026-27,cameron boozer,MEM,494.0,PF,Shot Creator,1.0,0.65,0.68,-0.02,2027,Helper,1643409.0,boozeca02,16.0,19.0
+2026-27,joshua jefferson,BKN,4.0,PF,Low Minute,0.0,0.64,0.21,0.43,2027,Low Activity,1643538.0,jeffejo01,1.0,23.0
+2026-27,jonas aidoo,UTA,1.0,C,Low Minute,0.0,0.63,0.24,0.4,2027,Mobile Big,1643265.0,aidoojo01,1.0,24.0
+2026-27,harrison ingram,UTA,1.0,SF,Low Minute,0.0,0.63,0.24,0.39,2027,Low Activity,1631127.0,ingraha01,1.0,24.0
+2026-27,kobe bufkin,UTA,1.0,SG,Low Minute,0.0,0.63,0.24,0.39,2027,Helper,1641723.0,bufkiko01,1.0,23.0
+2026-27,quenton jackson,IND,442.0,PG,Primary Ball Handler,0.9,0.61,-0.42,1.03,2027,Point of Attack,1631245.0,jacksqu01,21.0,28.0
+2026-27,colin castleton,ORL,13.0,C,Low Minute,0.0,0.61,-0.03,0.64,2027,Helper,1630658.0,castlco01,4.0,26.0
+2026-27,leaky black,SAC,297.0,SF,Stationary Shooter,0.6,0.6,-1.47,2.07,2027,Helper,1641778.0,blackle01,17.0,27.0
+2026-27,ben sheppard,IND,12.0,SG,Low Minute,0.0,0.59,0.07,0.53,2027,Point of Attack,1641767.0,sheppbe01,1.0,25.0
+2026-27,lj cryer,GSW,160.0,PG,Off Screen Shooter,0.3,0.58,1.45,-0.87,2027,Point of Attack,1643018.0,cryerlj01,15.0,25.0
+2026-27,julian champagnie,SAS,637.0,SF,Movement Shooter,1.2,0.58,0.21,0.37,2027,Low Activity,1630577.0,champju02,23.0,25.0
+2026-27,cam thomas,UTA,16.0,SG,Low Minute,0.0,0.57,0.13,0.44,2027,Chaser,1630560.0,thomaca02,1.0,25.0
+2026-27,vj edgecombe,PHI,749.0,SG,Shot Creator,1.4,0.54,0.45,0.1,2027,Point of Attack,1642845.0,edgecvj01,22.0,21.0
+2026-27,reed sheppard,HOU,371.0,PG,Movement Shooter,0.7,0.54,1.3,-0.76,2027,Chaser,1642263.0,sheppre01,19.0,22.0
+2026-27,jabari smith jr.,HOU,712.0,PF,Movement Shooter,1.3,0.54,0.32,0.22,2027,Helper,1631095.0,smithja05,22.0,23.0
+2026-27,anthony davis,WAS,616.0,PF,Post Scorer,1.2,0.52,0.84,-0.31,2027,Anchor Big,203076.0,davisan02,18.0,33.0
+2026-27,kyle filipowski,UTA,154.0,C,Stationary Shooter,0.3,0.51,0.04,0.46,2027,Helper,1642271.0,filipky01,15.0,23.0
+2026-27,bryce mcgowens,NOP,156.0,SG,Stationary Shooter,0.3,0.5,-0.15,0.65,2027,Point of Attack,1631121.0,mcgowbr01,11.0,24.0
+2026-27,james harden,CLE,644.0,PG,Shot Creator,1.2,0.5,2.0,-1.5,2027,Helper,201935.0,hardeja01,19.0,37.0
+2026-27,austin reaves,LAL,574.0,SG,Shot Creator,1.1,0.49,1.15,-0.66,2027,Chaser,1630559.0,reaveau01,16.0,28.0
+2026-27,aday mara,OKC,378.0,C,Roll + Cut Big,0.7,0.47,-0.59,1.07,2027,Anchor Big,1643530.0,maraad01,17.0,21.0
+2026-27,jaden mcdaniels,MIN,773.0,PF,Shot Creator,1.4,0.47,-0.92,1.4,2027,Point of Attack,1630183.0,mcdanja02,23.0,26.0
+2026-27,collin gillespie,PHX,524.0,PG,Primary Ball Handler,1.0,0.47,0.51,-0.05,2027,Point of Attack,1631221.0,gilleco01,21.0,27.0
+2026-27,sam hauser,BOS,466.0,PF,Off Screen Shooter,0.9,0.46,-0.21,0.68,2027,Helper,1630573.0,hausesa01,22.0,29.0
+2026-27,bogoljub marković,MIL,13.0,PF,Low Minute,0.0,0.43,-0.2,0.63,2027,Mobile Big,1642881.0,markobo01,3.0,21.0
+2026-27,jaylen brown,PHI,531.0,SF,Shot Creator,1.0,0.42,1.68,-1.25,2027,Wing Stopper,1627759.0,brownja02,16.0,30.0
+2026-27,caris levert,MIL,66.0,SG,Low Minute,0.1,0.42,-0.42,0.84,2027,Chaser,1627747.0,leverca01,7.0,32.0
+2026-27,moussa diabate,CHA,519.0,C,Roll + Cut Big,0.9,0.41,-0.49,0.9,2027,Anchor Big,1631217.0,diabamo01,17.0,25.0
+2026-27,paul reed,DET,517.0,C,Post Scorer,0.9,0.41,-0.57,0.98,2027,Mobile Big,1630194.0,reedpa01,20.0,27.0
+2026-27,leonard miller,CHI,168.0,SF,Stationary Shooter,0.3,0.4,0.31,0.09,2027,Mobile Big,1631159.0,millele01,12.0,23.0
+2026-27,ivica zubac,IND,423.0,C,Post Scorer,0.8,0.38,-0.2,0.58,2027,Anchor Big,1627826.0,zubaciv01,17.0,29.0
+2026-27,kevin porter jr.,ORL,13.0,SG,Low Minute,0.0,0.36,-0.02,0.38,2027,,1629645.0,porteke02,1.0,26.0
+2026-27,scottie barnes,TOR,524.0,PF,Shot Creator,0.9,0.35,0.75,-0.4,2027,Helper,1630567.0,barnesc01,15.0,25.0
+2026-27,daniel gafford,DAL,474.0,C,Roll + Cut Big,0.8,0.35,-1.3,1.65,2027,Anchor Big,1629655.0,gaffoda01,21.0,28.0
+2026-27,jalen brunson,NYK,765.0,PG,Shot Creator,1.3,0.34,2.34,-2.0,2027,Chaser,1628973.0,brunsja01,22.0,30.0
+2026-27,matisse thybulle,LAL,528.0,SF,Movement Shooter,0.9,0.34,-1.83,2.17,2027,Point of Attack,1629680.0,thybuma01,22.0,29.0
+2026-27,jaylin sellers,CHI,70.0,PG,Low Minute,0.1,0.33,0.33,-0.0,2027,Point of Attack,1643637.0,selleja01,7.0,23.0
+2026-27,daeqwon plowden,SAC,152.0,SG,Movement Shooter,0.3,0.33,-0.79,1.12,2027,Wing Stopper,1631342.0,plowdda01,14.0,28.0
+2026-27,tobe awaka,CHI,41.0,PF,Low Minute,0.1,0.32,0.05,0.27,2027,Anchor Big,1643591.0,awakato01,4.0,23.0
+2026-27,rudy gobert,MIN,619.0,C,Roll + Cut Big,1.1,0.32,-1.71,2.03,2027,Anchor Big,203497.0,goberru01,21.0,34.0
+2026-27,paolo banchero,ORL,68.0,PF,Low Minute,0.1,0.31,-0.11,0.42,2027,Wing Stopper,1631094.0,banchpa01,2.0,24.0
+2026-27,josh hart,NYK,534.0,SF,Stationary Shooter,0.9,0.31,-0.67,0.98,2027,Wing Stopper,1628404.0,hartjo01,17.0,31.0
+2026-27,ronald holland ii,DET,292.0,SF,Stationary Shooter,0.5,0.31,-0.36,0.67,2027,Helper,1641842.0,hollaro01,18.0,21.0
+2026-27,baba miller,LAC,143.0,SF,Shot Creator,0.2,0.31,-0.75,1.05,2027,Helper,1642394.0,milleba01,17.0,22.0
+2026-27,sandro mamukelashvili,LAL,480.0,C,Stationary Shooter,0.8,0.3,-0.08,0.38,2027,Helper,1630572.0,mamuksa01,22.0,27.0
+2026-27,alex morales,ORL,110.0,PG,Stationary Shooter,0.2,0.29,-0.85,1.14,2027,Point of Attack,1631457.0,moralal01,11.0,29.0
+2026-27,payton pritchard,BOS,613.0,PG,Shot Creator,1.1,0.29,0.9,-0.61,2027,Chaser,1630202.0,pritcpa01,22.0,29.0
+2026-27,yves missi,NOP,241.0,C,Roll + Cut Big,0.4,0.28,-0.51,0.78,2027,Anchor Big,1642274.0,missiyv01,11.0,22.0
+2026-27,jase richardson,ORL,250.0,SG,Secondary Ball Handler,0.4,0.27,-1.34,1.61,2027,Point of Attack,1642859.0,richaja02,14.0,21.0
+2026-27,alex karaban,SAC,86.0,SF,Low Minute,0.1,0.27,-0.84,1.11,2027,Low Activity,1642284.0,karabal01,9.0,24.0
+2026-27,tristan enaruna,CLE,30.0,SF,Low Minute,0.1,0.26,-0.04,0.3,2027,Wing Stopper,1642400.0,enarutr01,3.0,25.0
+2026-27,charles bassey,GSW,324.0,C,Post Scorer,0.6,0.25,-0.81,1.06,2027,Anchor Big,1629646.0,bassech01,19.0,26.0
+2026-27,jalen pickett,LAC,27.0,SG,Low Minute,0.0,0.25,-0.32,0.57,2027,Chaser,1629618.0,pickeja02,6.0,27.0
+2026-27,caleb wilson,CHI,308.0,PF,Shot Creator,0.5,0.25,0.77,-0.52,2027,Wing Stopper,1643410.0,wilsoca01,10.0,20.0
+2026-27,andre drummond,NYK,246.0,C,Roll + Cut Big,0.4,0.24,-0.48,0.72,2027,Anchor Big,203083.0,drumman01,18.0,33.0
 2026-27,tony bradley,UTA,84.0,C,Low Minute,0.1,0.24,-0.52,0.76,2027,Anchor Big,1628396.0,bradlto01,9.0,29.0
-2026-27,ronald holland ii,DET,279.0,SF,Stationary Shooter,0.5,0.23,-0.27,0.51,2027,Helper,1641842.0,hollaro01,17.0,21.0
-2026-27,jaxson hayes,UTA,426.0,C,Roll + Cut Big,0.7,0.23,-2.06,2.29,2027,Anchor Big,1629637.0,hayesja02,18.0,26.0
-2026-27,jalen pickett,LAC,27.0,SG,Low Minute,0.0,0.22,-0.36,0.57,2027,Chaser,1629618.0,pickeja02,6.0,27.0
-2026-27,domantas sabonis,SAC,616.0,C,Roll + Cut Big,1.0,0.21,-0.3,0.51,2027,Anchor Big,1627734.0,sabondo01,19.0,30.0
-2026-27,norchad omier,CLE,86.0,PF,Low Minute,0.1,0.21,-0.12,0.33,2027,Helper,1641807.0,omierno01,7.0,25.0
-2026-27,blake wesley,LAC,9.0,SG,Low Minute,0.0,0.2,-0.14,0.34,2027,Chaser,1631104.0,weslebl01,2.0,23.0
-2026-27,caleb wilson,CHI,308.0,PF,Shot Creator,0.5,0.2,0.72,-0.52,2027,Wing Stopper,1643410.0,wilsoca01,10.0,20.0
-2026-27,wendell carter jr.,ORL,616.0,C,Stationary Shooter,1.0,0.19,-1.55,1.74,2027,Anchor Big,1628976.0,cartewe01,19.0,27.0
-2026-27,jay huff,IND,241.0,C,Stretch Big,0.4,0.18,-0.82,1.0,2027,Anchor Big,1630643.0,huffja01,16.0,29.0
-2026-27,drake powell,BKN,36.0,SG,Low Minute,0.1,0.15,-0.07,0.22,2027,Point of Attack,1642962.0,poweldr01,5.0,21.0
-2026-27,luka garza,BOS,273.0,C,Stretch Big,0.4,0.15,0.32,-0.17,2027,Anchor Big,1630568.0,garzalu01,21.0,28.0
-2026-27,jonathan kuminga,MIN,664.0,SF,Movement Shooter,1.1,0.15,-0.63,0.78,2027,Helper,1630228.0,kuminjo01,21.0,24.0
-2026-27,noa essengue,CHI,238.0,PF,Stationary Shooter,0.4,0.15,-0.2,0.34,2027,Point of Attack,1642855.0,essenno01,19.0,20.0
-2026-27,moussa diabate,CHA,488.0,C,Roll + Cut Big,0.8,0.14,-0.63,0.78,2027,Anchor Big,1631217.0,diabamo01,16.0,25.0
-2026-27,quenton jackson,IND,427.0,PG,Primary Ball Handler,0.7,0.14,-0.78,0.93,2027,Point of Attack,1631245.0,jacksqu01,20.0,28.0
-2026-27,dylan cardwell,SAC,201.0,C,Roll + Cut Big,0.3,0.14,-1.65,1.78,2027,Anchor Big,1642928.0,cardwdy01,13.0,25.0
-2026-27,jevon carter,ORL,224.0,PG,Movement Shooter,0.4,0.12,-0.51,0.64,2027,Point of Attack,1628975.0,carteje01,15.0,31.0
-2026-27,elijah harkless,DET,91.0,SG,Low Minute,0.1,0.12,0.48,-0.36,2027,Point of Attack,1641989.0,harklej01,8.0,26.0
-2026-27,collin sexton,LAL,363.0,SG,Shot Creator,0.6,0.11,1.6,-1.49,2027,Chaser,1629012.0,sextoco01,20.0,28.0
-2026-27,pete nance,MIL,88.0,PF,Low Minute,0.1,0.1,-0.4,0.5,2027,Mobile Big,1631250.0,nancepe01,5.0,26.0
+2026-27,blake wesley,LAC,9.0,SG,Low Minute,0.0,0.24,-0.1,0.34,2027,Chaser,1631104.0,weslebl01,2.0,23.0
+2026-27,jabari walker,PHI,297.0,PF,Stretch Big,0.5,0.23,0.33,-0.1,2027,Helper,1631133.0,walkeja01,19.0,24.0
+2026-27,sam merrill,CLE,355.0,SG,Movement Shooter,0.6,0.23,0.67,-0.44,2027,Chaser,1630241.0,merrisa01,15.0,30.0
+2026-27,jaxson hayes,UTA,426.0,C,Roll + Cut Big,0.7,0.22,-2.06,2.28,2027,Anchor Big,1629637.0,hayesja02,18.0,26.0
+2026-27,grant nelson,BKN,92.0,SF,Low Minute,0.2,0.21,-0.19,0.4,2027,Mobile Big,1641761.0,nelsogr02,6.0,24.0
+2026-27,josh minott,BKN,75.0,SF,Low Minute,0.1,0.2,-0.08,0.28,2027,Helper,1631169.0,minotjo01,12.0,24.0
+2026-27,norchad omier,CLE,86.0,PF,Low Minute,0.1,0.2,-0.13,0.33,2027,Helper,1641807.0,omierno01,7.0,25.0
+2026-27,collin sexton,LAL,374.0,SG,Shot Creator,0.6,0.18,1.71,-1.53,2027,Chaser,1629012.0,sextoco01,21.0,28.0
+2026-27,immanuel quickley,TOR,584.0,PG,Primary Ball Handler,1.0,0.18,1.58,-1.4,2027,Chaser,1630193.0,quickim01,18.0,27.0
+2026-27,noa essengue,CHI,238.0,PF,Stationary Shooter,0.4,0.17,-0.16,0.34,2027,Point of Attack,1642855.0,essenno01,19.0,20.0
+2026-27,pat spencer,PHX,20.0,PG,Low Minute,0.0,0.16,-0.3,0.46,2027,Helper,1630311.0,spencpa01,5.0,30.0
+2026-27,wendell carter jr.,ORL,651.0,C,Stationary Shooter,1.1,0.14,-1.7,1.85,2027,Anchor Big,1628976.0,cartewe01,20.0,27.0
+2026-27,andrew nembhard,IND,589.0,SG,Shot Creator,1.0,0.14,0.41,-0.27,2027,Wing Stopper,1629614.0,nembhan01,18.0,27.0
+2026-27,domantas sabonis,SAC,650.0,C,Roll + Cut Big,1.1,0.14,-0.32,0.46,2027,Anchor Big,1627734.0,sabondo01,20.0,30.0
+2026-27,khaman maluach,PHX,393.0,C,Roll + Cut Big,0.6,0.14,-1.18,1.32,2027,Anchor Big,1642863.0,maluakh01,21.0,20.0
+2026-27,ousmane dieng,MIL,204.0,PF,Secondary Ball Handler,0.3,0.12,-0.3,0.43,2027,Chaser,1631172.0,diengou01,13.0,23.0
+2026-27,jordan poole,NOP,379.0,SG,Primary Ball Handler,0.6,0.11,0.93,-0.82,2027,Chaser,1629673.0,poolejo01,17.0,27.0
+2026-27,drake powell,BKN,36.0,SG,Low Minute,0.1,0.11,-0.09,0.2,2027,Point of Attack,1642962.0,poweldr01,5.0,21.0
+2026-27,nick martinelli,LAC,26.0,SF,Low Minute,0.0,0.11,-0.29,0.39,2027,Helper,1643568.0,martini01,6.0,22.0
+2026-27,luka garza,BOS,279.0,C,Stretch Big,0.4,0.1,0.25,-0.14,2027,Anchor Big,1630568.0,garzalu01,22.0,28.0
+2026-27,kris murray,MEM,320.0,SF,Stationary Shooter,0.5,0.1,-1.23,1.34,2027,Point of Attack,1631200.0,murrakr01,19.0,26.0
 2026-27,jarrett allen,CLE,502.0,C,Roll + Cut Big,0.8,0.1,0.07,0.03,2027,Anchor Big,1628386.0,allenja01,18.0,28.0
-2026-27,gui santos,GSW,343.0,PF,Shot Creator,0.5,0.1,-0.96,1.06,2027,Helper,1630611.0,santogu01,18.0,24.0
-2026-27,jabari walker,PHI,273.0,PF,Stretch Big,0.4,0.09,0.31,-0.22,2027,Helper,1631133.0,walkeja01,18.0,24.0
-2026-27,ivica zubac,IND,404.0,C,Post Scorer,0.6,0.09,-0.45,0.53,2027,Anchor Big,1627826.0,zubaciv01,16.0,29.0
-2026-27,pelle larsson,MIA,487.0,SG,Shot Creator,0.8,0.08,-0.89,0.97,2027,Point of Attack,1641796.0,larsspe01,17.0,25.0
-2026-27,evan mobley,CLE,384.0,PF,Shot Creator,0.6,0.08,0.79,-0.7,2027,Mobile Big,1630596.0,mobleev01,12.0,25.0
-2026-27,koa peat,PHX,42.0,PF,Low Minute,0.1,0.08,-0.33,0.4,2027,Helper,1643520.0,peatko01,10.0,20.0
-2026-27,nick martinelli,LAC,26.0,SF,Low Minute,0.0,0.07,-0.32,0.39,2027,Helper,1643568.0,martini01,6.0,22.0
-2026-27,aaron gordon,DEN,526.0,PF,Shot Creator,0.8,0.07,-0.07,0.13,2027,Helper,203932.0,gordoaa01,18.0,31.0
-2026-27,julian reese,NOP,32.0,C,Low Minute,0.0,0.07,-0.23,0.29,2027,Mobile Big,1642882.0,reeseju01,6.0,23.0
-2026-27,keldon johnson,SAS,527.0,PF,Movement Shooter,0.8,0.06,0.25,-0.18,2027,Low Activity,1629640.0,johnske04,22.0,27.0
-2026-27,cameron johnson,DEN,471.0,PF,Movement Shooter,0.7,0.06,0.53,-0.46,2027,Chaser,1629661.0,johnsca02,16.0,30.0
-2026-27,bobby portis,MIA,384.0,PF,Versatile Big,0.6,0.06,-0.25,0.31,2027,Mobile Big,1626171.0,portibo01,20.0,31.0
-2026-27,isaiah collier,UTA,249.0,PG,Shot Creator,0.4,0.06,-0.65,0.71,2027,Wing Stopper,1642268.0,colliis01,16.0,22.0
-2026-27,vj edgecombe,PHI,717.0,SG,Shot Creator,1.1,0.05,0.17,-0.12,2027,Point of Attack,1642845.0,edgecvj01,21.0,21.0
-2026-27,collin murray-boyles,TOR,430.0,PF,Roll + Cut Big,0.7,0.05,-0.8,0.85,2027,Mobile Big,1642867.0,murraco01,18.0,21.0
-2026-27,taylor hendricks,MEM,294.0,PF,Stationary Shooter,0.5,0.04,0.3,-0.27,2027,Mobile Big,1641707.0,hendrta01,17.0,23.0
-2026-27,khaman maluach,PHX,367.0,C,Roll + Cut Big,0.6,0.03,-1.23,1.26,2027,Anchor Big,1642863.0,maluakh01,20.0,20.0
-2026-27,nikola vučević,ORL,204.0,C,Versatile Big,0.3,0.01,-0.81,0.82,2027,Anchor Big,202696.0,vucevni01,16.0,36.0
-2026-27,julian strawther,DEN,59.0,SG,Low Minute,0.1,0.0,0.17,-0.17,2027,Chaser,1631124.0,strawju01,3.0,24.0
-2026-27,cam whitmore,DEN,24.0,SF,Low Minute,0.0,-0.0,-0.01,0.01,2027,Chaser,1641715.0,whitmca01,3.0,22.0
-2026-27,malik monk,SAC,300.0,SG,Secondary Ball Handler,0.5,-0.02,0.03,-0.05,2027,Chaser,1628370.0,monkma01,18.0,28.0
-2026-27,zion williamson,NOP,626.0,PF,Athletic Finisher,1.0,-0.03,1.05,-1.08,2027,Low Activity,1629627.0,willizi01,19.0,26.0
-2026-27,duncan robinson,DET,387.0,SF,Off Screen Shooter,0.6,-0.04,1.16,-1.2,2027,Helper,1629130.0,robindu01,13.0,32.0
-2026-27,ajay mitchell,OKC,548.0,SG,Shot Creator,0.8,-0.04,0.63,-0.68,2027,Point of Attack,1642349.0,mitchaj01,19.0,24.0
-2026-27,buddy hield,CHI,354.0,SG,Movement Shooter,0.5,-0.05,1.24,-1.28,2027,Chaser,1627741.0,hieldbu01,18.0,34.0
-2026-27,larry nance jr.,IND,250.0,PF,Stretch Big,0.4,-0.05,-1.11,1.07,2027,Mobile Big,1626204.0,nancela02,20.0,34.0
-2026-27,malik dia,NOP,9.0,PF,Low Minute,0.0,-0.06,-0.11,0.05,2027,Helper,1643738.0,diama01,2.0,22.0
-2026-27,christian anderson,CHA,287.0,PG,Movement Shooter,0.4,-0.06,0.02,-0.08,2027,Point of Attack,1643515.0,anderch02,18.0,20.0
-2026-27,kenrich williams,OKC,454.0,PF,Stationary Shooter,0.7,-0.07,-0.08,0.02,2027,Wing Stopper,1629026.0,willike04,21.0,32.0
-2026-27,jericho sims,MIL,111.0,C,Athletic Finisher,0.2,-0.08,-1.13,1.05,2027,Mobile Big,1630579.0,simsje01,12.0,28.0
-2026-27,jarace walker,IND,333.0,PF,Movement Shooter,0.5,-0.08,-0.9,0.82,2027,Helper,1641716.0,walkeja02,19.0,23.0
-2026-27,baylor scheierman,BOS,394.0,SF,Movement Shooter,0.6,-0.09,-0.83,0.74,2027,Chaser,1631248.0,scheiba01,21.0,26.0
-2026-27,desmond bane,ORL,618.0,SG,Movement Shooter,0.9,-0.09,-0.29,0.2,2027,Helper,1630217.0,banede01,18.0,28.0
-2026-27,duop reath,PHX,33.0,C,Low Minute,0.0,-0.09,-0.31,0.23,2027,Mobile Big,1641871.0,reathdu01,6.0,30.0
-2026-27,jamaree bouyea,PHX,35.0,PG,Low Minute,0.1,-0.1,-0.43,0.33,2027,Low Activity,1631123.0,bouyeja01,7.0,27.0
-2026-27,deandre jordan,NOP,97.0,C,Low Minute,0.1,-0.11,-0.57,0.46,2027,Anchor Big,201599.0,jordade01,7.0,38.0
-2026-27,rasheer fleming,PHX,39.0,PF,Low Minute,0.1,-0.12,-0.45,0.34,2027,Helper,1642853.0,flemira01,5.0,22.0
-2026-27,aj johnson,NOP,43.0,SG,Low Minute,0.1,-0.12,-0.27,0.16,2027,Chaser,1642358.0,johnsaj01,7.0,22.0
-2026-27,cj mccollum,ATL,369.0,PG,Shot Creator,0.5,-0.12,-0.26,0.15,2027,Low Activity,203468.0,mccolcj01,14.0,35.0
-2026-27,dailyn swain,CHI,39.0,SG,Low Minute,0.1,-0.13,-0.34,0.21,2027,Chaser,1643517.0,swainda01,5.0,21.0
-2026-27,zeke nnaji,DEN,13.0,PF,Low Minute,0.0,-0.14,-0.21,0.06,2027,Anchor Big,1630192.0,nnajize01,4.0,26.0
-2026-27,norman powell,CHI,383.0,SG,Secondary Ball Handler,0.6,-0.14,1.56,-1.71,2027,Chaser,1626181.0,powelno01,13.0,33.0
-2026-27,daron holmes ii,DEN,15.0,PF,Low Minute,0.0,-0.15,-0.18,0.03,2027,Helper,1641747.0,holmeda01,6.0,24.0
-2026-27,tim hardaway jr.,MIA,180.0,SG,Off Screen Shooter,0.3,-0.15,-0.51,0.36,2027,Chaser,203501.0,hardati02,13.0,34.0
-2026-27,malevy leons,GSW,66.0,SF,Low Minute,0.1,-0.15,-0.57,0.42,2027,Helper,1642502.0,leonsma01,12.0,27.0
-2026-27,jalen williams,OKC,95.0,SF,Low Minute,0.1,-0.16,-0.27,0.11,2027,Chaser,1631114.0,willija06,3.0,25.0
-2026-27,anthony edwards,MIN,135.0,SG,Shot Creator,0.2,-0.16,0.87,-1.03,2027,Chaser,1630162.0,edwaran01,4.0,25.0
-2026-27,olivier-maxence prosper,MEM,202.0,PF,Stretch Big,0.3,-0.17,0.59,-0.76,2027,Point of Attack,1641765.0,prospol01,16.0,24.0
-2026-27,naz reid,CHA,607.0,C,Shot Creator,0.9,-0.17,-0.1,-0.07,2027,Helper,1629675.0,reidna01,19.0,27.0
-2026-27,chet holmgren,OKC,90.0,PF,Low Minute,0.1,-0.17,-0.15,-0.02,2027,Wing Stopper,1631096.0,holmgch01,3.0,24.0
-2026-27,adou thiero,LAL,49.0,SF,Low Minute,0.1,-0.18,0.31,-0.49,2027,Helper,1642876.0,thierad01,6.0,22.0
-2026-27,luke kornet,SAS,337.0,C,Roll + Cut Big,0.5,-0.18,-0.97,0.79,2027,Anchor Big,1628436.0,kornelu01,22.0,31.0
-2026-27,jordan hawkins,CHI,167.0,SG,Off Screen Shooter,0.2,-0.18,0.52,-0.7,2027,Chaser,1641722.0,hawkijo01,12.0,24.0
-2026-27,gary payton ii,GSW,267.0,SG,Stretch Big,0.4,-0.19,-0.87,0.69,2027,Point of Attack,1627780.0,paytoga02,19.0,34.0
-2026-27,nic claxton,CHI,209.0,C,Roll + Cut Big,0.3,-0.19,-0.79,0.6,2027,Anchor Big,1629651.0,claxtni01,10.0,27.0
-2026-27,john tonje,POR,22.0,SG,Low Minute,0.0,-0.2,0.27,-0.47,2027,Point of Attack,1642910.0,tonjejo01,5.0,25.0
-2026-27,jordan clarkson,NYK,125.0,SG,Movement Shooter,0.2,-0.2,0.02,-0.22,2027,Helper,203903.0,clarkjo01,13.0,34.0
-2026-27,cam christie,LAC,43.0,SG,Low Minute,0.1,-0.2,-0.43,0.24,2027,Point of Attack,1642353.0,chrisca02,9.0,21.0
-2026-27,jaron pierre jr.,NOP,99.0,SG,Low Minute,0.1,-0.2,-0.25,0.05,2027,Point of Attack,1643555.0,pierrja01,7.0,24.0
-2026-27,nikola jović,MIA,134.0,PF,Shot Creator,0.2,-0.21,-0.68,0.47,2027,Helper,1631107.0,jovicni01,11.0,23.0
-2026-27,jahmai mashack,MEM,106.0,SG,Athletic Finisher,0.1,-0.22,-0.14,-0.08,2027,Point of Attack,1642942.0,mashaja01,11.0,24.0
-2026-27,obi toppin,IND,366.0,PF,Movement Shooter,0.5,-0.22,0.62,-0.84,2027,Low Activity,1630167.0,toppiob01,18.0,28.0
-2026-27,will riley,WAS,145.0,SF,Secondary Ball Handler,0.2,-0.22,-0.38,0.16,2027,Chaser,1642860.0,rileywi01,18.0,20.0
-2026-27,trayce jackson-davis,TOR,126.0,C,Roll + Cut Big,0.2,-0.23,-1.09,0.87,2027,Anchor Big,1631218.0,jackstr02,14.0,26.0
-2026-27,anthony black,ORL,477.0,PG,Shot Creator,0.7,-0.23,-1.5,1.27,2027,Point of Attack,1641710.0,blackan01,15.0,23.0
-2026-27,brandon miller,CHA,533.0,SF,Shot Creator,0.7,-0.24,1.02,-1.26,2027,Chaser,1641706.0,millebr02,17.0,24.0
-2026-27,meleek thomas,CLE,418.0,SG,Movement Shooter,0.6,-0.24,1.0,-1.24,2027,Chaser,1643509.0,thomame01,18.0,20.0
-2026-27,karim lopez,MEM,21.0,SF,Low Minute,0.0,-0.24,0.17,-0.42,2027,Chaser,1643510.0,lopezka01,7.0,19.0
-2026-27,kobe brown,IND,94.0,PF,Low Minute,0.1,-0.25,-0.82,0.57,2027,Helper,1641738.0,brownko01,9.0,27.0
-2026-27,chris youngblood,POR,80.0,SG,Low Minute,0.1,-0.25,-0.1,-0.15,2027,Point of Attack,1642959.0,youngch01,6.0,24.0
-2026-27,carson cooper,LAL,23.0,PF,Low Minute,0.0,-0.27,0.28,-0.55,2027,Anchor Big,1643721.0,coopeca02,3.0,22.0
-2026-27,jaden akins,NYK,2.0,SG,Low Minute,0.0,-0.28,-0.41,0.13,2027,Chaser,1643022.0,akinsja01,2.0,23.0
-2026-27,james wiseman,NYK,101.0,C,Roll + Cut Big,0.1,-0.29,-0.75,0.46,2027,Anchor Big,1630164.0,wisemja01,11.0,25.0
-2026-27,dominick barlow,PHI,91.0,C,Low Minute,0.1,-0.29,-0.38,0.09,2027,Helper,1631230.0,barlodo01,5.0,23.0
-2026-27,trey lyles,MIN,430.0,PF,Movement Shooter,0.6,-0.3,-0.55,0.25,2027,Helper,1626168.0,lylestr01,22.0,31.0
-2026-27,dru smith,MIA,56.0,SG,Low Minute,0.1,-0.31,-0.74,0.43,2027,Point of Attack,1630696.0,smithdr01,7.0,29.0
-2026-27,andrew nembhard,IND,554.0,SG,Shot Creator,0.7,-0.33,0.04,-0.36,2027,Chaser,1629614.0,nembhan01,17.0,27.0
-2026-27,zach collins,CHI,145.0,C,Stretch Big,0.2,-0.33,-0.4,0.07,2027,Anchor Big,1628380.0,colliza01,12.0,29.0
-2026-27,allen graves,TOR,373.0,PF,Stationary Shooter,0.5,-0.34,-0.65,0.31,2027,Helper,1643512.0,graveal01,20.0,20.0
-2026-27,ryan nembhard,DEN,66.0,PG,Low Minute,0.1,-0.34,-0.35,0.01,2027,Point of Attack,1642948.0,nembhry01,6.0,23.0
-2026-27,yaxel lendeborg,GSW,674.0,SF,Shot Creator,0.9,-0.35,-0.26,-0.09,2027,Helper,1642865.0,lendeya01,21.0,24.0
-2026-27,trendon watford,NOP,171.0,PF,Shot Creator,0.2,-0.35,-0.77,0.42,2027,Helper,1630570.0,watfotr01,9.0,26.0
-2026-27,dalen terry,OKC,11.0,SG,Low Minute,0.0,-0.36,-0.61,0.25,2027,Chaser,1631207.0,terryda01,2.0,24.0
-2026-27,bennett stirtz,OKC,414.0,PG,Secondary Ball Handler,0.5,-0.36,-0.51,0.15,2027,Chaser,1642892.0,stirtbe01,21.0,23.0
-2026-27,josh giddey,CHI,544.0,PG,Shot Creator,0.7,-0.37,0.85,-1.21,2027,Wing Stopper,1630581.0,giddejo01,19.0,24.0
-2026-27,jaylen wells,MEM,579.0,SG,Movement Shooter,0.8,-0.38,-0.37,-0.02,2027,Point of Attack,1642377.0,wellsja01,22.0,23.0
-2026-27,devin booker,PHX,697.0,SG,Shot Creator,0.9,-0.39,1.08,-1.47,2027,Chaser,1626164.0,bookede01,20.0,30.0
-2026-27,mohamed diawara,NYK,108.0,SF,Stationary Shooter,0.1,-0.39,-0.24,-0.15,2027,Helper,1642885.0,diawamo01,11.0,21.0
-2026-27,jett howard,DAL,29.0,SF,Low Minute,0.0,-0.39,-0.17,-0.22,2027,Chaser,1641724.0,howarje01,8.0,23.0
-2026-27,brandin podziemski,GSW,622.0,SG,Primary Ball Handler,0.8,-0.39,-1.13,0.74,2027,Chaser,1641764.0,podzibr01,19.0,23.0
-2026-27,tyler nickel,NYK,10.0,SF,Low Minute,0.0,-0.4,-0.47,0.07,2027,Chaser,1643589.0,nickety01,2.0,23.0
-2026-27,gary trent jr.,MIL,117.0,SG,Movement Shooter,0.2,-0.4,-0.58,0.18,2027,Chaser,1629018.0,trentga02,10.0,28.0
-2026-27,nolan traore,BKN,312.0,PG,Primary Ball Handler,0.4,-0.4,0.67,-1.07,2027,Chaser,1642849.0,traorno01,14.0,20.0
-2026-27,dalton knecht,NYK,32.0,SF,Low Minute,0.0,-0.4,-0.3,-0.1,2027,Helper,1642261.0,knechda01,4.0,25.0
-2026-27,jaden bradley,TOR,42.0,PG,Low Minute,0.1,-0.41,-0.61,0.2,2027,Point of Attack,1643558.0,bradlja02,9.0,23.0
-2026-27,nick richards,MIA,14.0,C,Low Minute,0.0,-0.41,-0.49,0.08,2027,Helper,1630208.0,richani01,7.0,29.0
-2026-27,malachi smith,TOR,16.0,SG,Low Minute,0.0,-0.42,-0.41,-0.0,2027,Chaser,1641869.0,smithma02,4.0,27.0
-2026-27,terance mann,BKN,122.0,SG,Primary Ball Handler,0.2,-0.42,-0.82,0.4,2027,Point of Attack,1629611.0,mannte01,11.0,30.0
-2026-27,grayson allen,CHA,405.0,SG,Primary Ball Handler,0.5,-0.43,0.03,-0.46,2027,Chaser,1628960.0,allengr01,15.0,31.0
-2026-27,brook lopez,LAC,479.0,C,Versatile Big,0.6,-0.43,-0.59,0.16,2027,Anchor Big,201572.0,lopezbr01,20.0,38.0
-2026-27,jarred vanderbilt,LAL,178.0,PF,Stationary Shooter,0.2,-0.44,-0.8,0.36,2027,Helper,1629020.0,vandeja01,16.0,27.0
-2026-27,keshad johnson,MIA,4.0,SF,Low Minute,0.0,-0.44,-0.43,-0.01,2027,Low Activity,1642352.0,johnske10,2.0,25.0
-2026-27,corey kispert,ATL,169.0,SF,Off Screen Shooter,0.2,-0.45,0.44,-0.89,2027,Low Activity,1630557.0,kispeco01,13.0,27.0
-2026-27,terrence shannon jr.,MIN,455.0,SG,Shot Creator,0.6,-0.45,0.21,-0.67,2027,Low Activity,1630545.0,shannte01,19.0,26.0
-2026-27,trey murphy iii,NOP,427.0,SF,Secondary Ball Handler,0.5,-0.46,0.72,-1.17,2027,Helper,1630530.0,murphtr02,13.0,26.0
-2026-27,jordan mclaughlin,SAS,157.0,PG,Secondary Ball Handler,0.2,-0.46,-0.64,0.18,2027,Point of Attack,1629162.0,mclaujo01,15.0,30.0
-2026-27,tobi lawal,DAL,36.0,PF,Low Minute,0.0,-0.47,-0.09,-0.38,2027,Point of Attack,1643588.0,lawalto01,8.0,23.0
-2026-27,isaiah stewart,MEM,298.0,C,Stretch Big,0.4,-0.47,-0.1,-0.37,2027,Anchor Big,1630191.0,stewais01,16.0,25.0
-2026-27,javonte green,DET,394.0,SG,Stationary Shooter,0.5,-0.47,-1.05,0.59,2027,Helper,1629750.0,greenja02,20.0,33.0
-2026-27,marvin bagley iii,DEN,237.0,PF,Roll + Cut Big,0.3,-0.48,0.08,-0.56,2027,Anchor Big,1628963.0,baglema01,19.0,27.0
-2026-27,brayden burries,MIL,517.0,SG,Shot Creator,0.6,-0.48,0.62,-1.1,2027,Point of Attack,1643415.0,burribr01,22.0,21.0
-2026-27,jose alvarado,NYK,171.0,PG,Primary Ball Handler,0.2,-0.48,-0.16,-0.32,2027,Point of Attack,1630631.0,alvarjo01,14.0,28.0
-2026-27,riley minix,CLE,55.0,SF,Low Minute,0.1,-0.49,-0.42,-0.08,2027,Helper,1642434.0,minixri01,4.0,26.0
-2026-27,brooks barnhizer,OKC,81.0,SG,Low Minute,0.1,-0.49,-0.67,0.18,2027,Helper,1642964.0,barnhbr01,13.0,24.0
-2026-27,yanic konan niederhäuser,LAC,62.0,C,Low Minute,0.1,-0.5,-0.71,0.21,2027,Anchor Big,1642949.0,konanya01,5.0,23.0
-2026-27,tre donaldson,MIA,6.0,PG,Low Minute,0.0,-0.5,-0.47,-0.03,2027,Point of Attack,1643621.0,donaltr01,3.0,23.0
-2026-27,nique clifford,OKC,226.0,SG,Movement Shooter,0.3,-0.51,-1.11,0.6,2027,Helper,1642363.0,cliffni01,19.0,24.0
-2026-27,caleb love,PHI,23.0,SG,Low Minute,0.0,-0.51,-0.5,-0.01,2027,Point of Attack,1631126.0,loveca01,4.0,25.0
-2026-27,jamal shead,TOR,455.0,PG,Primary Ball Handler,0.6,-0.52,0.18,-0.7,2027,Chaser,1642347.0,sheadja01,20.0,24.0
-2026-27,rayan rupert,PHI,35.0,SF,Low Minute,0.0,-0.53,-0.56,0.03,2027,Helper,1641712.0,ruperra01,4.0,22.0
-2026-27,tyler herro,MIL,631.0,SG,Shot Creator,0.8,-0.53,1.74,-2.27,2027,Low Activity,1629639.0,herroty01,20.0,27.0
-2026-27,kris dunn,LAC,499.0,SG,Primary Ball Handler,0.6,-0.55,-1.74,1.19,2027,Chaser,1627739.0,dunnkr01,20.0,32.0
-2026-27,aaron wiggins,ATL,502.0,SG,Movement Shooter,0.6,-0.55,-0.47,-0.08,2027,Helper,1630598.0,wiggiaa01,20.0,28.0
-2026-27,jakob poeltl,TOR,453.0,C,Roll + Cut Big,0.5,-0.55,-1.53,0.97,2027,Anchor Big,1627751.0,poeltja01,18.0,31.0
-2026-27,rayj dennis,ATL,44.0,PG,Low Minute,0.1,-0.56,-0.32,-0.24,2027,Point of Attack,1642484.0,dennira01,5.0,25.0
-2026-27,rj barrett,TOR,477.0,SF,Shot Creator,0.6,-0.56,1.07,-1.64,2027,Helper,1629628.0,barrerj01,14.0,26.0
-2026-27,precious achiuwa,SAC,401.0,C,Athletic Finisher,0.5,-0.57,-1.93,1.36,2027,Wing Stopper,1630173.0,achiupr01,17.0,27.0
-2026-27,santi aldama,DAL,148.0,PF,Movement Shooter,0.2,-0.58,-0.06,-0.52,2027,Helper,1630583.0,aldamsa01,11.0,26.0
-2026-27,cason wallace,OKC,49.0,SG,Low Minute,0.1,-0.59,-0.44,-0.15,2027,Point of Attack,1641717.0,wallaca01,3.0,23.0
-2026-27,aaron nesmith,IND,503.0,SF,Off Screen Shooter,0.6,-0.6,-1.46,0.86,2027,Wing Stopper,1630174.0,nesmiaa01,18.0,27.0
-2026-27,jaylon tyson,CLE,288.0,SF,Movement Shooter,0.3,-0.6,-0.36,-0.24,2027,Helper,1642281.0,tysonja01,12.0,24.0
-2026-27,tacko fall,PHI,38.0,C,Low Minute,0.0,-0.6,-0.77,0.16,2027,Helper,1629605.0,fallta01,7.0,31.0
-2026-27,alpha diallo,DEN,45.0,SF,Low Minute,0.1,-0.61,-0.4,-0.21,2027,Point of Attack,1643813.0,diallal01,6.0,29.0
-2026-27,naji marshall,DAL,413.0,SF,Secondary Ball Handler,0.5,-0.63,-0.3,-0.33,2027,Helper,1630230.0,marshna01,17.0,29.0
-2026-27,chris mañon,LAL,7.0,SG,Low Minute,0.0,-0.63,0.23,-0.86,2027,Point of Attack,1643024.0,manonch01,2.0,25.0
-2026-27,mario hezonja,CLE,382.0,PF,Stationary Shooter,0.4,-0.64,0.52,-1.16,2027,Helper,1626209.0,hezonma01,21.0,31.0
-2026-27,egor dëmin,BKN,325.0,PG,Primary Ball Handler,0.4,-0.64,0.51,-1.14,2027,Chaser,1642856.0,demineg01,14.0,20.0
-2026-27,derik queen,NOP,486.0,C,Shot Creator,0.6,-0.65,-1.03,0.38,2027,Anchor Big,1642852.0,queende01,22.0,22.0
-2026-27,zuby ejiofor,ATL,184.0,PF,Stationary Shooter,0.2,-0.65,-0.47,-0.19,2027,Mobile Big,1643544.0,ejiofzu01,14.0,22.0
-2026-27,kawhi leonard,TOR,52.0,SF,Low Minute,0.1,-0.66,-0.28,-0.39,2027,Helper,202695.0,leonaka01,2.0,35.0
+2026-27,evan mobley,CLE,384.0,PF,Shot Creator,0.6,0.1,0.81,-0.7,2027,Mobile Big,1630596.0,mobleev01,12.0,25.0
+2026-27,gui santos,GSW,343.0,PF,Shot Creator,0.6,0.1,-0.95,1.05,2027,Helper,1630611.0,santogu01,18.0,24.0
+2026-27,goga bitadze,ORL,274.0,C,Roll + Cut Big,0.4,0.1,-2.31,2.4,2027,Anchor Big,1629048.0,bitadgo01,18.0,27.0
+2026-27,zion williamson,NOP,661.0,PF,Athletic Finisher,1.1,0.09,1.2,-1.11,2027,Low Activity,1629627.0,willizi01,20.0,26.0
+2026-27,pelle larsson,MIA,487.0,SG,Shot Creator,0.8,0.09,-0.89,0.98,2027,Chaser,1641796.0,larsspe01,17.0,25.0
+2026-27,jay huff,IND,261.0,C,Stretch Big,0.4,0.08,-0.81,0.89,2027,Anchor Big,1630643.0,huffja01,17.0,29.0
+2026-27,julian strawther,DEN,75.0,SG,Low Minute,0.1,0.08,0.17,-0.09,2027,Chaser,1631124.0,strawju01,4.0,24.0
+2026-27,isaiah collier,UTA,249.0,PG,Shot Creator,0.4,0.07,-0.64,0.71,2027,Wing Stopper,1642268.0,colliis01,16.0,22.0
+2026-27,jevon carter,ORL,224.0,PG,Movement Shooter,0.4,0.06,-0.55,0.61,2027,Point of Attack,1628975.0,carteje01,15.0,31.0
+2026-27,bobby portis,MIA,384.0,PF,Versatile Big,0.6,0.06,-0.26,0.31,2027,Mobile Big,1626171.0,portibo01,20.0,31.0
+2026-27,cam whitmore,DEN,24.0,SF,Low Minute,0.0,0.05,0.0,0.05,2027,Chaser,1641715.0,whitmca01,3.0,22.0
+2026-27,dylan cardwell,SAC,207.0,C,Roll + Cut Big,0.3,0.02,-1.75,1.77,2027,Anchor Big,1642928.0,cardwdy01,14.0,25.0
+2026-27,kenrich williams,OKC,476.0,PF,Stationary Shooter,0.7,0.02,-0.02,0.04,2027,Wing Stopper,1629026.0,willike04,22.0,32.0
+2026-27,taylor hendricks,MEM,316.0,PF,Stationary Shooter,0.5,0.02,0.17,-0.15,2027,Mobile Big,1641707.0,hendrta01,18.0,23.0
+2026-27,keldon johnson,SAS,545.0,PF,Movement Shooter,0.8,0.0,0.29,-0.29,2027,Low Activity,1629640.0,johnske04,23.0,27.0
+2026-27,julian reese,NOP,32.0,C,Low Minute,0.0,-0.01,-0.27,0.26,2027,Mobile Big,1642882.0,reeseju01,6.0,23.0
+2026-27,koa peat,PHX,45.0,PF,Low Minute,0.1,-0.02,-0.41,0.39,2027,Helper,1643520.0,peatko01,11.0,20.0
+2026-27,jarace walker,IND,333.0,PF,Movement Shooter,0.5,-0.03,-0.81,0.78,2027,Helper,1641716.0,walkeja02,19.0,23.0
+2026-27,brayden burries,MIL,536.0,SG,Shot Creator,0.8,-0.03,0.69,-0.72,2027,Point of Attack,1643415.0,burribr01,23.0,21.0
+2026-27,pete nance,MIL,106.0,PF,Movement Shooter,0.2,-0.05,-0.52,0.47,2027,Mobile Big,1631250.0,nancepe01,6.0,26.0
+2026-27,buddy hield,CHI,354.0,SG,Movement Shooter,0.5,-0.06,1.23,-1.3,2027,Chaser,1627741.0,hieldbu01,18.0,34.0
+2026-27,brook lopez,LAC,509.0,C,Versatile Big,0.8,-0.06,-0.28,0.21,2027,Anchor Big,201572.0,lopezbr01,21.0,38.0
+2026-27,christian anderson,CHA,309.0,PG,Movement Shooter,0.5,-0.07,-0.03,-0.04,2027,Point of Attack,1643515.0,anderch02,19.0,20.0
+2026-27,malik monk,SAC,300.0,SG,Secondary Ball Handler,0.4,-0.07,-0.02,-0.05,2027,Chaser,1628370.0,monkma01,18.0,28.0
+2026-27,larry nance jr.,IND,258.0,PF,Stretch Big,0.4,-0.07,-0.96,0.88,2027,Mobile Big,1626204.0,nancela02,21.0,34.0
+2026-27,anthony edwards,MIN,135.0,SG,Shot Creator,0.2,-0.07,0.89,-0.96,2027,Wing Stopper,1630162.0,edwaran01,4.0,25.0
+2026-27,allen graves,TOR,409.0,PF,Stationary Shooter,0.6,-0.08,-0.22,0.14,2027,Helper,1643512.0,graveal01,21.0,20.0
+2026-27,obi toppin,IND,382.0,PF,Movement Shooter,0.6,-0.08,0.72,-0.8,2027,Low Activity,1630167.0,toppiob01,19.0,28.0
+2026-27,jericho sims,MIL,111.0,C,Athletic Finisher,0.2,-0.09,-1.17,1.08,2027,Mobile Big,1630579.0,simsje01,12.0,28.0
+2026-27,cj mccollum,ATL,369.0,PG,Shot Creator,0.5,-0.09,-0.17,0.08,2027,Low Activity,203468.0,mccolcj01,14.0,35.0
+2026-27,daron holmes ii,DEN,15.0,PF,Low Minute,0.0,-0.1,-0.16,0.07,2027,Helper,1641747.0,holmeda01,6.0,24.0
+2026-27,zeke nnaji,DEN,17.0,PF,Low Minute,0.0,-0.1,-0.22,0.11,2027,Anchor Big,1630192.0,nnajize01,5.0,26.0
+2026-27,collin murray-boyles,TOR,430.0,PF,Roll + Cut Big,0.6,-0.11,-0.93,0.82,2027,Helper,1642867.0,murraco01,18.0,21.0
+2026-27,devin booker,PHX,732.0,SG,Shot Creator,1.1,-0.11,1.16,-1.27,2027,Chaser,1626164.0,bookede01,21.0,30.0
+2026-27,luke kornet,SAS,350.0,C,Roll + Cut Big,0.5,-0.12,-0.83,0.72,2027,Anchor Big,1628436.0,kornelu01,23.0,31.0
+2026-27,desmond bane,ORL,654.0,SG,Movement Shooter,1.0,-0.12,-0.41,0.29,2027,Helper,1630217.0,banede01,19.0,28.0
+2026-27,dailyn swain,CHI,39.0,SG,Low Minute,0.1,-0.13,-0.33,0.2,2027,Chaser,1643517.0,swainda01,5.0,21.0
+2026-27,jonathan kuminga,MIN,698.0,SF,Movement Shooter,1.0,-0.13,-0.72,0.59,2027,Helper,1630228.0,kuminjo01,22.0,24.0
+2026-27,malik dia,NOP,9.0,PF,Low Minute,0.0,-0.14,-0.15,0.01,2027,Helper,1643738.0,diama01,2.0,22.0
+2026-27,trey lyles,MIN,450.0,PF,Off Screen Shooter,0.7,-0.14,-0.46,0.32,2027,Helper,1626168.0,lylestr01,23.0,31.0
+2026-27,jahmai mashack,MEM,122.0,SG,Athletic Finisher,0.2,-0.14,-0.2,0.05,2027,Point of Attack,1642942.0,mashaja01,12.0,24.0
+2026-27,trayce jackson-davis,TOR,131.0,C,Roll + Cut Big,0.2,-0.15,-1.04,0.89,2027,Anchor Big,1631218.0,jackstr02,15.0,26.0
+2026-27,jalen williams,OKC,95.0,SF,Low Minute,0.1,-0.16,-0.3,0.14,2027,Chaser,1631114.0,willija06,3.0,25.0
+2026-27,nic claxton,CHI,209.0,C,Roll + Cut Big,0.3,-0.16,-0.76,0.6,2027,Anchor Big,1629651.0,claxtni01,10.0,27.0
+2026-27,jordan hawkins,CHI,167.0,SG,Off Screen Shooter,0.2,-0.16,0.54,-0.71,2027,Chaser,1641722.0,hawkijo01,12.0,24.0
+2026-27,malevy leons,GSW,66.0,SF,Low Minute,0.1,-0.17,-0.59,0.42,2027,Helper,1642502.0,leonsma01,12.0,27.0
+2026-27,cam christie,LAC,43.0,SG,Low Minute,0.1,-0.17,-0.41,0.24,2027,Point of Attack,1642353.0,chrisca02,9.0,21.0
+2026-27,tim hardaway jr.,MIA,180.0,SG,Off Screen Shooter,0.3,-0.17,-0.52,0.35,2027,Chaser,203501.0,hardati02,13.0,34.0
+2026-27,chet holmgren,OKC,90.0,PF,Low Minute,0.1,-0.17,-0.18,0.01,2027,Wing Stopper,1631096.0,holmgch01,3.0,24.0
+2026-27,duop reath,PHX,36.0,C,Low Minute,0.1,-0.17,-0.38,0.21,2027,Mobile Big,1641871.0,reathdu01,7.0,30.0
+2026-27,anthony black,ORL,509.0,PG,Shot Creator,0.7,-0.17,-1.49,1.32,2027,Point of Attack,1641710.0,blackan01,16.0,23.0
+2026-27,naz reid,CHA,640.0,C,Shot Creator,0.9,-0.18,-0.21,0.03,2027,Helper,1629675.0,reidna01,20.0,27.0
+2026-27,elijah harkless,DET,105.0,SG,Primary Ball Handler,0.1,-0.18,0.26,-0.44,2027,Point of Attack,1641989.0,harklej01,9.0,26.0
+2026-27,olivier-maxence prosper,MEM,202.0,PF,Stretch Big,0.3,-0.19,0.55,-0.74,2027,Point of Attack,1641765.0,prospol01,16.0,24.0
+2026-27,aj johnson,NOP,43.0,SG,Low Minute,0.1,-0.19,-0.32,0.13,2027,Chaser,1642358.0,johnsaj01,7.0,22.0
+2026-27,rasheer fleming,PHX,41.0,PF,Low Minute,0.1,-0.2,-0.5,0.3,2027,Helper,1642853.0,flemira01,6.0,22.0
+2026-27,gary payton ii,GSW,267.0,SG,Stretch Big,0.4,-0.2,-0.89,0.68,2027,Point of Attack,1627780.0,paytoga02,19.0,34.0
+2026-27,john tonje,POR,22.0,SG,Low Minute,0.0,-0.21,0.26,-0.47,2027,Point of Attack,1642910.0,tonjejo01,5.0,25.0
+2026-27,deandre jordan,NOP,97.0,C,Low Minute,0.1,-0.21,-0.63,0.42,2027,Anchor Big,201599.0,jordade01,7.0,38.0
+2026-27,nikola jović,MIA,134.0,PF,Shot Creator,0.2,-0.22,-0.69,0.47,2027,Helper,1631107.0,jovicni01,11.0,23.0
+2026-27,aaron gordon,DEN,547.0,PF,Shot Creator,0.8,-0.22,-0.28,0.05,2027,Helper,203932.0,gordoaa01,19.0,31.0
+2026-27,norman powell,CHI,383.0,SG,Secondary Ball Handler,0.5,-0.22,1.48,-1.7,2027,Chaser,1626181.0,powelno01,13.0,33.0
+2026-27,karim lopez,MEM,21.0,SF,Low Minute,0.0,-0.22,0.16,-0.39,2027,Chaser,1643510.0,lopezka01,7.0,19.0
+2026-27,will riley,WAS,145.0,SF,Secondary Ball Handler,0.2,-0.24,-0.4,0.16,2027,Chaser,1642860.0,rileywi01,18.0,20.0
+2026-27,kobe brown,IND,94.0,PF,Low Minute,0.1,-0.25,-0.78,0.53,2027,Helper,1641738.0,brownko01,9.0,27.0
+2026-27,jamaree bouyea,PHX,38.0,PG,Low Minute,0.1,-0.25,-0.56,0.31,2027,Low Activity,1631123.0,bouyeja01,8.0,27.0
+2026-27,meleek thomas,CLE,418.0,SG,Movement Shooter,0.6,-0.25,0.99,-1.25,2027,Chaser,1643509.0,thomame01,18.0,20.0
+2026-27,grayson allen,CHA,432.0,SG,Primary Ball Handler,0.6,-0.26,0.23,-0.49,2027,Chaser,1628960.0,allengr01,16.0,31.0
+2026-27,jordan mclaughlin,SAS,169.0,PG,Secondary Ball Handler,0.2,-0.26,-0.5,0.24,2027,Point of Attack,1629162.0,mclaujo01,16.0,30.0
+2026-27,cameron johnson,DEN,502.0,PF,Movement Shooter,0.7,-0.26,0.34,-0.6,2027,Chaser,1629661.0,johnsca02,17.0,30.0
+2026-27,duncan robinson,DET,415.0,SF,Off Screen Shooter,0.6,-0.26,1.11,-1.37,2027,Helper,1629130.0,robindu01,14.0,32.0
+2026-27,jordan clarkson,NYK,125.0,SG,Movement Shooter,0.2,-0.26,-0.07,-0.19,2027,Helper,203903.0,clarkjo01,13.0,34.0
+2026-27,jamal shead,TOR,492.0,PG,Primary Ball Handler,0.7,-0.27,0.45,-0.72,2027,Chaser,1642347.0,sheadja01,21.0,24.0
+2026-27,dominick barlow,PHI,91.0,C,Low Minute,0.1,-0.28,-0.41,0.13,2027,Wing Stopper,1631230.0,barlodo01,5.0,23.0
+2026-27,chris youngblood,POR,80.0,SG,Low Minute,0.1,-0.29,-0.14,-0.15,2027,Point of Attack,1642959.0,youngch01,6.0,24.0
+2026-27,brandon miller,CHA,568.0,SF,Shot Creator,0.8,-0.3,0.89,-1.19,2027,Chaser,1641706.0,millebr02,18.0,24.0
+2026-27,jaron pierre jr.,NOP,99.0,SG,Low Minute,0.1,-0.3,-0.33,0.03,2027,Point of Attack,1643555.0,pierrja01,7.0,24.0
+2026-27,nikola vučević,ORL,220.0,C,Versatile Big,0.3,-0.31,-0.92,0.61,2027,Anchor Big,202696.0,vucevni01,17.0,36.0
+2026-27,baylor scheierman,BOS,410.0,SF,Movement Shooter,0.6,-0.31,-0.95,0.64,2027,Chaser,1631248.0,scheiba01,22.0,26.0
+2026-27,zach collins,CHI,145.0,C,Stretch Big,0.2,-0.33,-0.38,0.06,2027,Anchor Big,1628380.0,colliza01,12.0,29.0
+2026-27,dalen terry,OKC,11.0,SG,Low Minute,0.0,-0.33,-0.61,0.28,2027,Chaser,1631207.0,terryda01,2.0,24.0
+2026-27,jaden akins,NYK,2.0,SG,Low Minute,0.0,-0.33,-0.5,0.16,2027,Low Activity,1643022.0,akinsja01,2.0,23.0
+2026-27,dru smith,MIA,56.0,SG,Low Minute,0.1,-0.34,-0.77,0.43,2027,Point of Attack,1630696.0,smithdr01,7.0,29.0
+2026-27,yaxel lendeborg,GSW,674.0,SF,Shot Creator,0.9,-0.34,-0.25,-0.09,2027,Helper,1642865.0,lendeya01,21.0,24.0
+2026-27,adem bona,PHI,224.0,C,Roll + Cut Big,0.3,-0.35,-1.28,0.94,2027,Anchor Big,1641737.0,bonaad01,15.0,23.0
+2026-27,nolan traore,BKN,312.0,PG,Primary Ball Handler,0.4,-0.35,0.65,-0.99,2027,Chaser,1642849.0,traorno01,14.0,20.0
+2026-27,tyler herro,MIL,666.0,SG,Shot Creator,0.9,-0.35,1.77,-2.12,2027,Low Activity,1629639.0,herroty01,21.0,27.0
+2026-27,jett howard,DAL,29.0,SF,Low Minute,0.0,-0.35,-0.13,-0.22,2027,Chaser,1641724.0,howarje01,8.0,23.0
+2026-27,carson cooper,LAL,23.0,PF,Low Minute,0.0,-0.36,0.21,-0.57,2027,Anchor Big,1643721.0,coopeca02,3.0,22.0
+2026-27,bennett stirtz,OKC,433.0,PG,Secondary Ball Handler,0.6,-0.37,-0.57,0.2,2027,Chaser,1642892.0,stirtbe01,22.0,23.0
+2026-27,ajay mitchell,OKC,579.0,SG,Shot Creator,0.8,-0.37,0.52,-0.89,2027,Point of Attack,1642349.0,mitchaj01,20.0,24.0
+2026-27,terrence shannon jr.,MIN,485.0,SG,Shot Creator,0.6,-0.38,0.22,-0.6,2027,Low Activity,1630545.0,shannte01,20.0,26.0
+2026-27,corey kispert,ATL,184.0,SF,Off Screen Shooter,0.2,-0.39,0.55,-0.94,2027,Low Activity,1630557.0,kispeco01,14.0,27.0
+2026-27,brooks barnhizer,OKC,82.0,SG,Low Minute,0.1,-0.4,-0.67,0.27,2027,Helper,1642964.0,barnhbr01,14.0,24.0
+2026-27,adou thiero,LAL,56.0,SF,Low Minute,0.1,-0.41,0.1,-0.51,2027,Helper,1642876.0,thierad01,7.0,22.0
+2026-27,james wiseman,NYK,121.0,C,Roll + Cut Big,0.2,-0.41,-1.01,0.6,2027,Anchor Big,1630164.0,wisemja01,12.0,25.0
+2026-27,gary trent jr.,MIL,117.0,SG,Movement Shooter,0.1,-0.42,-0.62,0.2,2027,Chaser,1629018.0,trentga02,10.0,28.0
+2026-27,jaden bradley,TOR,55.0,PG,Low Minute,0.1,-0.43,-0.68,0.26,2027,Point of Attack,1643558.0,bradlja02,10.0,23.0
+2026-27,tobi lawal,DAL,36.0,PF,Low Minute,0.0,-0.43,-0.05,-0.38,2027,Point of Attack,1643588.0,lawalto01,8.0,23.0
+2026-27,nick richards,MIA,14.0,C,Low Minute,0.0,-0.44,-0.52,0.09,2027,Helper,1630208.0,richani01,7.0,29.0
+2026-27,terance mann,BKN,122.0,SG,Primary Ball Handler,0.2,-0.44,-0.83,0.39,2027,Point of Attack,1629611.0,mannte01,11.0,30.0
+2026-27,mohamed diawara,NYK,127.0,SF,Stationary Shooter,0.2,-0.45,-0.29,-0.15,2027,Helper,1642885.0,diawamo01,12.0,21.0
+2026-27,tyler nickel,NYK,10.0,SF,Low Minute,0.0,-0.45,-0.55,0.11,2027,Chaser,1643589.0,nickety01,2.0,23.0
+2026-27,brandin podziemski,GSW,622.0,SG,Primary Ball Handler,0.8,-0.45,-1.17,0.72,2027,Chaser,1641764.0,podzibr01,19.0,23.0
+2026-27,ryan nembhard,DEN,81.0,PG,Low Minute,0.1,-0.45,-0.39,-0.07,2027,Point of Attack,1642948.0,nembhry01,7.0,23.0
+2026-27,nique clifford,OKC,237.0,SG,Movement Shooter,0.3,-0.45,-1.1,0.65,2027,Helper,1642363.0,cliffni01,20.0,24.0
+2026-27,dalton knecht,NYK,32.0,SF,Low Minute,0.0,-0.46,-0.4,-0.06,2027,Helper,1642261.0,knechda01,4.0,25.0
+2026-27,keshad johnson,MIA,4.0,SF,Low Minute,0.0,-0.46,-0.46,-0.0,2027,Low Activity,1642352.0,johnske10,2.0,25.0
+2026-27,rayan rupert,PHI,38.0,SF,Low Minute,0.0,-0.47,-0.59,0.12,2027,Helper,1641712.0,ruperra01,5.0,22.0
+2026-27,yanic konan niederhäuser,LAC,62.0,C,Low Minute,0.1,-0.47,-0.69,0.22,2027,Anchor Big,1642949.0,konanya01,5.0,23.0
+2026-27,josh giddey,CHI,544.0,PG,Primary Ball Handler,0.7,-0.47,0.73,-1.21,2027,Wing Stopper,1630581.0,giddejo01,19.0,24.0
+2026-27,rayj dennis,ATL,44.0,PG,Low Minute,0.1,-0.49,-0.29,-0.2,2027,Point of Attack,1642484.0,dennira01,5.0,25.0
+2026-27,malachi smith,TOR,32.0,SG,Low Minute,0.0,-0.49,-0.45,-0.04,2027,Chaser,1641869.0,smithma02,5.0,27.0
+2026-27,tacko fall,PHI,53.0,C,Low Minute,0.1,-0.49,-0.89,0.4,2027,Helper,1629605.0,fallta01,8.0,31.0
+2026-27,caleb love,PHI,26.0,SG,Low Minute,0.0,-0.5,-0.54,0.03,2027,Point of Attack,1631126.0,loveca01,5.0,25.0
+2026-27,trendon watford,NOP,189.0,PF,Shot Creator,0.2,-0.5,-0.91,0.4,2027,Helper,1630570.0,watfotr01,10.0,26.0
+2026-27,riley minix,CLE,55.0,SF,Low Minute,0.1,-0.51,-0.43,-0.07,2027,Helper,1642434.0,minixri01,4.0,26.0
+2026-27,jakob poeltl,TOR,483.0,C,Roll + Cut Big,0.6,-0.51,-1.42,0.91,2027,Anchor Big,1627751.0,poeltja01,19.0,31.0
+2026-27,tre donaldson,MIA,6.0,PG,Low Minute,0.0,-0.52,-0.5,-0.03,2027,Point of Attack,1643621.0,donaltr01,3.0,23.0
+2026-27,santi aldama,DAL,150.0,PF,Movement Shooter,0.2,-0.53,-0.0,-0.52,2027,Helper,1630583.0,aldamsa01,12.0,26.0
+2026-27,tristan da silva,ORL,535.0,SF,Movement Shooter,0.6,-0.53,-0.07,-0.46,2027,Chaser,1641783.0,dasiltr01,18.0,25.0
+2026-27,jose alvarado,NYK,182.0,PG,Primary Ball Handler,0.2,-0.54,-0.29,-0.25,2027,Point of Attack,1630631.0,alvarjo01,15.0,28.0
+2026-27,kasparas jakučionis,MIL,316.0,SG,Shot Creator,0.4,-0.55,0.06,-0.62,2027,Point of Attack,1642857.0,jakucka01,18.0,20.0
+2026-27,mitchell robinson,BOS,284.0,C,Athletic Finisher,0.3,-0.57,-2.01,1.44,2027,Anchor Big,1629011.0,robinmi01,16.0,28.0
+2026-27,zuby ejiofor,ATL,200.0,PF,Stationary Shooter,0.2,-0.58,-0.31,-0.26,2027,Mobile Big,1643544.0,ejiofzu01,15.0,22.0
+2026-27,cason wallace,OKC,49.0,SG,Low Minute,0.1,-0.58,-0.47,-0.11,2027,Point of Attack,1641717.0,wallaca01,3.0,23.0
+2026-27,kris dunn,LAC,527.0,SG,Primary Ball Handler,0.6,-0.58,-1.84,1.26,2027,Chaser,1627739.0,dunnkr01,21.0,32.0
+2026-27,aaron wiggins,ATL,528.0,SG,Movement Shooter,0.6,-0.58,-0.29,-0.29,2027,Helper,1630598.0,wiggiaa01,21.0,28.0
+2026-27,jarred vanderbilt,LAL,188.0,PF,Stationary Shooter,0.2,-0.58,-0.88,0.29,2027,Helper,1629020.0,vandeja01,17.0,27.0
+2026-27,trey murphy iii,NOP,462.0,SF,Secondary Ball Handler,0.5,-0.59,0.78,-1.37,2027,Helper,1630530.0,murphtr02,14.0,26.0
+2026-27,derik queen,NOP,506.0,C,Shot Creator,0.6,-0.59,-0.88,0.29,2027,Anchor Big,1642852.0,queende01,23.0,22.0
+2026-27,isaiah stewart,MEM,315.0,C,Stretch Big,0.4,-0.59,-0.28,-0.31,2027,Anchor Big,1630191.0,stewais01,17.0,25.0
+2026-27,nate bittle,TOR,9.0,C,Low Minute,0.0,-0.59,-0.56,-0.03,2027,,1642927.0,bittlna01,1.0,23.0
+2026-27,jaylen wells,MEM,603.0,SG,Movement Shooter,0.7,-0.6,-0.52,-0.08,2027,Point of Attack,1642377.0,wellsja01,23.0,23.0
+2026-27,marvin bagley iii,DEN,245.0,PF,Roll + Cut Big,0.3,-0.6,-0.06,-0.55,2027,Anchor Big,1628963.0,baglema01,20.0,27.0
+2026-27,alpha diallo,DEN,54.0,SF,Low Minute,0.1,-0.61,-0.44,-0.17,2027,Point of Attack,1643813.0,diallal01,7.0,29.0
+2026-27,mario hezonja,CLE,382.0,PF,Stationary Shooter,0.4,-0.61,0.55,-1.16,2027,Helper,1626209.0,hezonma01,21.0,31.0
+2026-27,jaylon tyson,CLE,288.0,SF,Movement Shooter,0.3,-0.61,-0.37,-0.25,2027,Wing Stopper,1642281.0,tysonja01,12.0,24.0
+2026-27,kyle anderson,TOR,82.0,SF,Low Minute,0.1,-0.64,-0.89,0.25,2027,Helper,203937.0,anderky01,11.0,33.0
+2026-27,ja morant,POR,160.0,PG,Shot Creator,0.2,-0.66,0.59,-1.25,2027,Point of Attack,1629630.0,moranja01,6.0,27.0
+2026-27,clint capela,HOU,106.0,C,Roll + Cut Big,0.1,-0.66,-0.73,0.07,2027,Anchor Big,203991.0,capelca01,8.0,32.0
 2026-27,oscar tshiebwe,HOU,86.0,C,Low Minute,0.1,-0.66,-0.23,-0.43,2027,Anchor Big,1631131.0,tshieos01,12.0,27.0
-2026-27,ja morant,POR,160.0,PG,Shot Creator,0.2,-0.66,0.59,-1.26,2027,Point of Attack,1629630.0,moranja01,6.0,27.0
-2026-27,clint capela,HOU,106.0,C,Roll + Cut Big,0.1,-0.67,-0.74,0.07,2027,Anchor Big,203991.0,capelca01,8.0,32.0
-2026-27,jaden hardy,LAL,27.0,SG,Low Minute,0.0,-0.67,0.13,-0.8,2027,Chaser,1630702.0,hardyja02,8.0,24.0
-2026-27,kasparas jakučionis,MIL,316.0,SG,Shot Creator,0.4,-0.68,0.03,-0.71,2027,Point of Attack,1642857.0,jakucka01,18.0,20.0
-2026-27,mitchell robinson,BOS,266.0,C,Athletic Finisher,0.3,-0.69,-1.85,1.16,2027,Anchor Big,1629011.0,robinmi01,15.0,28.0
-2026-27,kyle anderson,TOR,72.0,SF,Low Minute,0.1,-0.7,-0.81,0.11,2027,Wing Stopper,203937.0,anderky01,10.0,33.0
-2026-27,sergio de larrea,DAL,46.0,PG,Low Minute,0.1,-0.71,-0.42,-0.3,2027,Chaser,1643547.0,delarse01,4.0,21.0
-2026-27,isaac jones,DET,15.0,PF,Low Minute,0.0,-0.73,-0.07,-0.66,2027,Helper,1642403.0,jonesis01,6.0,26.0
-2026-27,gg jackson,MEM,180.0,PF,Shot Creator,0.2,-0.73,-0.62,-0.12,2027,Point of Attack,1641713.0,jacksgg01,12.0,22.0
-2026-27,nikola topić,OKC,34.0,PG,Low Minute,0.0,-0.73,-0.9,0.17,2027,Helper,1642260.0,topicni01,3.0,21.0
-2026-27,cameron carr,LAL,48.0,SG,Low Minute,0.1,-0.74,0.03,-0.76,2027,Chaser,1643418.0,carrca01,8.0,22.0
-2026-27,ebuka okorie,DET,20.0,PG,Low Minute,0.0,-0.74,0.0,-0.74,2027,Point of Attack,1643536.0,okorieb01,5.0,19.0
-2026-27,oso ighodaro,PHX,434.0,C,Roll + Cut Big,0.5,-0.75,-2.16,1.41,2027,Anchor Big,1642345.0,ighodos01,18.0,24.0
-2026-27,dorian finney-smith,ATL,25.0,PF,Low Minute,0.0,-0.75,-0.59,-0.16,2027,Helper,1627827.0,finnedo01,6.0,33.0
-2026-27,max strus,LAC,341.0,SF,Movement Shooter,0.4,-0.75,0.09,-0.84,2027,Helper,1629622.0,strusma01,14.0,30.0
-2026-27,moussa cisse,DAL,43.0,C,Low Minute,0.0,-0.75,-0.55,-0.21,2027,Anchor Big,1630619.0,cissemo01,12.0,24.0
-2026-27,caleb martin,DAL,329.0,SG,Stationary Shooter,0.3,-0.76,-0.58,-0.17,2027,Chaser,1628997.0,martica02,15.0,31.0
-2026-27,chaney johnson,BKN,238.0,SF,Athletic Finisher,0.3,-0.76,-1.1,0.33,2027,Point of Attack,1643052.0,johnsch06,15.0,24.0
-2026-27,tyus jones,DEN,179.0,PG,Primary Ball Handler,0.2,-0.78,-0.39,-0.39,2027,Chaser,1626145.0,jonesty01,17.0,30.0
-2026-27,lawson lovering,MEM,50.0,C,Low Minute,0.1,-0.78,-0.36,-0.42,2027,Anchor Big,1643133.0,loverla01,5.0,23.0
-2026-27,tristan da silva,ORL,504.0,SF,Movement Shooter,0.5,-0.79,-0.28,-0.5,2027,Chaser,1641783.0,dasiltr01,17.0,25.0
-2026-27,myron gardner,MIA,138.0,SF,Movement Shooter,0.1,-0.8,-0.55,-0.25,2027,Chaser,1642066.0,gardnmy01,14.0,25.0
-2026-27,mike conley,BOS,83.0,PG,Low Minute,0.1,-0.81,-0.79,-0.02,2027,Point of Attack,201144.0,conlemi01,8.0,39.0
-2026-27,jae'sean tate,HOU,43.0,SF,Low Minute,0.0,-0.83,-0.28,-0.55,2027,Low Activity,1630256.0,tateja01,11.0,31.0
-2026-27,bruce thornton,HOU,47.0,PG,Low Minute,0.0,-0.84,-0.33,-0.51,2027,Point of Attack,1643570.0,thornbr01,12.0,23.0
-2026-27,jalen duren,DET,38.0,C,Low Minute,0.0,-0.84,-0.12,-0.72,2027,Anchor Big,1631105.0,durenja01,2.0,23.0
-2026-27,jayson kent,POR,123.0,SF,Stationary Shooter,0.1,-0.84,-0.63,-0.2,2027,Chaser,1643257.0,kentja01,10.0,24.0
-2026-27,bronny james,LAL,19.0,SG,Low Minute,0.0,-0.84,-0.01,-0.84,2027,Point of Attack,1642355.0,jamesbr02,7.0,22.0
-2026-27,zaccharie risacher,DAL,483.0,SF,Movement Shooter,0.5,-0.85,-1.38,0.53,2027,Point of Attack,1642258.0,risacza01,20.0,21.0
-2026-27,darryn peterson,UTA,680.0,SG,Primary Ball Handler,0.7,-0.85,-0.53,-0.33,2027,Chaser,1643408.0,peterda02,22.0,20.0
-2026-27,andrew wiggins,MIA,512.0,SF,Shot Creator,0.5,-0.86,-0.97,0.1,2027,Chaser,203952.0,wiggian01,20.0,31.0
-2026-27,vít krejčí,POR,72.0,PG,Low Minute,0.1,-0.87,-0.6,-0.27,2027,Chaser,1630249.0,krejcvi01,7.0,26.0
-2026-27,adem bona,PHI,197.0,C,Roll + Cut Big,0.2,-0.87,-1.62,0.76,2027,Anchor Big,1641737.0,bonaad01,14.0,23.0
-2026-27,simone fontecchio,MIA,99.0,SF,Low Minute,0.1,-0.88,-0.48,-0.4,2027,Chaser,1631323.0,fontesi01,11.0,31.0
-2026-27,miles mcbride,NYK,309.0,SG,Secondary Ball Handler,0.3,-0.88,-0.27,-0.61,2027,Point of Attack,1630540.0,mcbrimi01,18.0,26.0
-2026-27,steven adams,HOU,96.0,C,Low Minute,0.1,-0.89,-0.32,-0.57,2027,Anchor Big,203500.0,adamsst01,7.0,33.0
-2026-27,dennis schröder,CHA,269.0,PG,Primary Ball Handler,0.3,-0.89,-1.02,0.14,2027,Chaser,203471.0,schrode01,9.0,33.0
-2026-27,dean wade,PHI,399.0,PF,Movement Shooter,0.4,-0.89,-1.39,0.5,2027,Helper,1629731.0,wadede01,15.0,30.0
+2026-27,kawhi leonard,TOR,52.0,SF,Low Minute,0.1,-0.66,-0.35,-0.32,2027,Low Activity,202695.0,leonaka01,2.0,35.0
+2026-27,naji marshall,DAL,432.0,SF,Secondary Ball Handler,0.5,-0.67,-0.38,-0.28,2027,Helper,1630230.0,marshna01,18.0,29.0
+2026-27,dorian finney-smith,ATL,25.0,PF,Low Minute,0.0,-0.67,-0.55,-0.12,2027,Helper,1627827.0,finnedo01,6.0,33.0
+2026-27,sergio de larrea,DAL,46.0,PG,Low Minute,0.1,-0.68,-0.39,-0.29,2027,Chaser,1643547.0,delarse01,4.0,21.0
+2026-27,aaron nesmith,IND,535.0,SF,Off Screen Shooter,0.6,-0.68,-1.37,0.69,2027,Wing Stopper,1630174.0,nesmiaa01,19.0,27.0
+2026-27,rj barrett,TOR,477.0,SF,Shot Creator,0.5,-0.69,0.99,-1.68,2027,Helper,1629628.0,barrerj01,14.0,26.0
+2026-27,nikola topić,OKC,34.0,PG,Low Minute,0.0,-0.7,-0.91,0.21,2027,Helper,1642260.0,topicni01,3.0,21.0
+2026-27,javonte green,DET,401.0,SG,Stationary Shooter,0.4,-0.71,-1.26,0.55,2027,Helper,1629750.0,greenja02,21.0,33.0
+2026-27,moussa cisse,DAL,43.0,C,Low Minute,0.0,-0.71,-0.51,-0.21,2027,Anchor Big,1630619.0,cissemo01,12.0,24.0
+2026-27,chaney johnson,BKN,238.0,SF,Athletic Finisher,0.3,-0.72,-1.1,0.38,2027,Point of Attack,1643052.0,johnsch06,15.0,24.0
+2026-27,gg jackson,MEM,180.0,PF,Shot Creator,0.2,-0.72,-0.63,-0.09,2027,Point of Attack,1641713.0,jacksgg01,12.0,22.0
+2026-27,precious achiuwa,SAC,408.0,C,Athletic Finisher,0.4,-0.72,-2.04,1.31,2027,Wing Stopper,1630173.0,achiupr01,18.0,27.0
+2026-27,chris mañon,LAL,7.0,SG,Low Minute,0.0,-0.74,0.16,-0.89,2027,Point of Attack,1643024.0,manonch01,2.0,25.0
+2026-27,caleb martin,DAL,329.0,SG,Stationary Shooter,0.4,-0.75,-0.59,-0.16,2027,Chaser,1628997.0,martica02,15.0,31.0
+2026-27,tyus jones,DEN,179.0,PG,Primary Ball Handler,0.2,-0.76,-0.4,-0.36,2027,Chaser,1626145.0,jonesty01,17.0,30.0
+2026-27,jaden hardy,LAL,27.0,SG,Low Minute,0.0,-0.78,0.05,-0.83,2027,Chaser,1630702.0,hardyja02,8.0,24.0
+2026-27,isaac jones,DET,15.0,PF,Low Minute,0.0,-0.8,-0.09,-0.71,2027,Helper,1642403.0,jonesis01,6.0,26.0
+2026-27,dennis schröder,CHA,269.0,PG,Primary Ball Handler,0.3,-0.81,-1.03,0.22,2027,Chaser,203471.0,schrode01,9.0,33.0
+2026-27,ebuka okorie,DET,20.0,PG,Low Minute,0.0,-0.81,-0.01,-0.8,2027,Point of Attack,1643536.0,okorieb01,5.0,19.0
+2026-27,bryce hopkins,DEN,120.0,SF,Athletic Finisher,0.1,-0.81,-0.98,0.16,2027,Chaser,1643624.0,hopkibr01,9.0,24.0
+2026-27,oso ighodaro,PHX,453.0,C,Roll + Cut Big,0.5,-0.82,-2.24,1.42,2027,Anchor Big,1642345.0,ighodos01,19.0,24.0
+2026-27,myron gardner,MIA,138.0,SF,Movement Shooter,0.1,-0.82,-0.57,-0.25,2027,Chaser,1642066.0,gardnmy01,14.0,25.0
+2026-27,jayson kent,POR,123.0,SF,Stationary Shooter,0.1,-0.83,-0.62,-0.21,2027,Wing Stopper,1643257.0,kentja01,10.0,24.0
+2026-27,jae'sean tate,HOU,43.0,SF,Low Minute,0.0,-0.84,-0.29,-0.55,2027,Low Activity,1630256.0,tateja01,11.0,31.0
+2026-27,lawson lovering,MEM,53.0,C,Low Minute,0.1,-0.84,-0.43,-0.4,2027,Anchor Big,1643133.0,loverla01,6.0,23.0
+2026-27,miles mcbride,NYK,329.0,SG,Secondary Ball Handler,0.3,-0.84,-0.32,-0.52,2027,Point of Attack,1630540.0,mcbrimi01,19.0,26.0
+2026-27,bruce thornton,HOU,47.0,PG,Low Minute,0.0,-0.84,-0.34,-0.51,2027,Point of Attack,1643570.0,thornbr01,12.0,23.0
+2026-27,mike conley,BOS,88.0,PG,Low Minute,0.1,-0.85,-0.84,-0.01,2027,Point of Attack,201144.0,conlemi01,9.0,39.0
+2026-27,cameron carr,LAL,48.0,SG,Low Minute,0.0,-0.85,-0.06,-0.79,2027,Chaser,1643418.0,carrca01,8.0,22.0
+2026-27,johni broome,MIN,2.0,PF,Low Minute,0.0,-0.85,-0.26,-0.59,2027,Helper,1641780.0,broomjo01,1.0,24.0
+2026-27,david jones garcia,SAS,20.0,SF,Low Minute,0.0,-0.86,-0.45,-0.41,2027,Chaser,1642357.0,jonesda06,6.0,25.0
+2026-27,myles turner,MIL,498.0,C,Stretch Big,0.5,-0.86,-2.4,1.54,2027,Anchor Big,1626167.0,turnemy01,19.0,30.0
+2026-27,dean wade,PHI,399.0,PF,Movement Shooter,0.4,-0.87,-1.42,0.56,2027,Helper,1629731.0,wadede01,15.0,30.0
+2026-27,andrew wiggins,MIA,512.0,SF,Shot Creator,0.5,-0.87,-0.97,0.1,2027,Chaser,203952.0,wiggian01,20.0,31.0
+2026-27,derrick jones jr.,LAC,560.0,SF,Stationary Shooter,0.5,-0.89,-1.64,0.75,2027,Point of Attack,1627884.0,jonesde02,20.0,29.0
+2026-27,vít krejčí,POR,72.0,PG,Low Minute,0.1,-0.89,-0.62,-0.27,2027,Low Activity,1630249.0,krejcvi01,7.0,26.0
 2026-27,branden carlson,POR,129.0,C,Stretch Big,0.1,-0.89,-0.86,-0.03,2027,Helper,1642382.0,carlsbr01,15.0,27.0
-2026-27,bryce hopkins,DEN,120.0,SF,Athletic Finisher,0.1,-0.9,-1.0,0.1,2027,Chaser,1643624.0,hopkibr01,9.0,24.0
-2026-27,isaiah crawford,HOU,70.0,SF,Low Minute,0.1,-0.9,-0.18,-0.72,2027,Helper,1642384.0,crawfis01,13.0,25.0
-2026-27,david jones garcia,SAS,20.0,SF,Low Minute,0.0,-0.9,-0.53,-0.37,2027,Chaser,1642357.0,jonesda06,6.0,25.0
-2026-27,scotty pippen jr.,MEM,80.0,PG,Low Minute,0.1,-0.91,-0.57,-0.33,2027,Point of Attack,1630590.0,pippesc02,5.0,26.0
-2026-27,labaron philon,PHI,114.0,PG,Primary Ball Handler,0.1,-0.92,-0.59,-0.33,2027,Point of Attack,1642889.0,philola01,16.0,21.0
-2026-27,johni broome,MIN,2.0,PF,Low Minute,0.0,-0.92,-0.26,-0.66,2027,Helper,1641780.0,broomjo01,1.0,24.0
-2026-27,trae young,WAS,721.0,PG,Primary Ball Handler,0.7,-0.94,0.65,-1.6,2027,Low Activity,1629027.0,youngtr01,21.0,28.0
-2026-27,marcus smart,HOU,351.0,PG,Movement Shooter,0.3,-0.95,-1.37,0.43,2027,Wing Stopper,203935.0,smartma01,16.0,32.0
-2026-27,jake laravia,LAL,524.0,PF,Stationary Shooter,0.5,-0.96,-1.63,0.67,2027,Helper,1631222.0,laravja01,20.0,25.0
-2026-27,asa newell,ATL,55.0,PF,Low Minute,0.1,-0.96,-0.87,-0.09,2027,Low Activity,1642854.0,newelas01,5.0,21.0
-2026-27,taurean prince,DET,22.0,SF,Low Minute,0.0,-0.97,0.06,-1.03,2027,Helper,1627752.0,princta02,3.0,32.0
-2026-27,keyonte george,UTA,711.0,PG,Primary Ball Handler,0.7,-0.97,-0.14,-0.84,2027,Chaser,1641718.0,georgke01,21.0,23.0
-2026-27,tyrese proctor,CLE,400.0,PG,Secondary Ball Handler,0.4,-0.98,0.35,-1.33,2027,Chaser,1642878.0,proctty01,20.0,22.0
-2026-27,jaylen clark,MIN,163.0,SG,Stationary Shooter,0.2,-0.98,-0.44,-0.54,2027,Point of Attack,1641740.0,clarkja02,12.0,25.0
-2026-27,maliq brown,SAS,2.0,PF,Low Minute,0.0,-0.98,-0.6,-0.38,2027,Low Activity,1643576.0,brownma05,2.0,23.0
-2026-27,carter bryant,SAS,263.0,PF,Stationary Shooter,0.2,-0.98,-1.19,0.21,2027,Helper,1642868.0,bryanca01,21.0,21.0
-2026-27,rocco zikarsky,MIN,2.0,C,Low Minute,0.0,-0.99,-0.28,-0.71,2027,Helper,1642911.0,zikarro01,1.0,20.0
-2026-27,dillon mitchell,BOS,2.0,SF,Low Minute,0.0,-1.01,-0.65,-0.35,2027,Chaser,1641759.0,mitchdi01,1.0,23.0
-2026-27,jaylin williams,OKC,154.0,C,Stationary Shooter,0.1,-1.03,-1.03,-0.0,2027,Helper,1631119.0,willija07,9.0,24.0
-2026-27,keon ellis,BKN,372.0,SG,Movement Shooter,0.3,-1.03,-1.39,0.36,2027,Point of Attack,1631165.0,elliske01,19.0,27.0
-2026-27,devin carter,BOS,16.0,PG,Low Minute,0.0,-1.03,-0.67,-0.37,2027,Point of Attack,1642269.0,cartede02,2.0,24.0
-2026-27,myles turner,MIL,498.0,C,Stretch Big,0.4,-1.05,-2.43,1.39,2027,Anchor Big,1626167.0,turnemy01,19.0,30.0
-2026-27,hugo gonzález,BOS,304.0,SG,Stationary Shooter,0.3,-1.05,-1.87,0.82,2027,Point of Attack,1642864.0,gonzahu01,21.0,20.0
-2026-27,moritz wagner,BKN,290.0,C,Versatile Big,0.3,-1.05,-0.64,-0.42,2027,Mobile Big,1629021.0,wagnemo01,17.0,29.0
-2026-27,ja'kobi gillespie,SAS,29.0,PG,Low Minute,0.0,-1.06,-0.56,-0.5,2027,Chaser,1643551.0,gilleja02,5.0,22.0
-2026-27,zach lavine,SAC,528.0,SG,Shot Creator,0.5,-1.08,-0.69,-0.39,2027,Wing Stopper,203897.0,lavinza01,16.0,31.0
-2026-27,trevon brazile,DEN,323.0,PF,Stationary Shooter,0.3,-1.09,-1.18,0.1,2027,Helper,1642350.0,brazitr01,19.0,24.0
-2026-27,kevon looney,LAL,51.0,C,Low Minute,0.0,-1.09,-0.27,-0.83,2027,Anchor Big,1626172.0,looneke01,7.0,30.0
-2026-27,tolu smith,DET,57.0,PF,Low Minute,0.0,-1.1,-0.3,-0.79,2027,Anchor Big,1642449.0,smithto05,11.0,26.0
-2026-27,chaz lanier,DET,99.0,SG,Low Minute,0.1,-1.11,-0.5,-0.61,2027,Chaser,1642404.0,laniech01,10.0,25.0
-2026-27,tarris reed jr.,SAS,90.0,C,Low Minute,0.1,-1.11,-1.07,-0.05,2027,Anchor Big,1643542.0,reedjta01,13.0,23.0
-2026-27,khris middleton,WAS,208.0,SF,Shot Creator,0.2,-1.12,-1.45,0.33,2027,Helper,203114.0,middlkh01,13.0,35.0
-2026-27,luguentz dort,ATL,510.0,PF,Stationary Shooter,0.4,-1.13,-1.08,-0.05,2027,Wing Stopper,1629652.0,dortlu01,20.0,27.0
-2026-27,luke kennard,PHX,324.0,SG,Off Screen Shooter,0.3,-1.13,0.4,-1.53,2027,Chaser,1628379.0,kennalu01,19.0,30.0
-2026-27,jock landale,ATL,139.0,C,Stretch Big,0.1,-1.13,-0.9,-0.23,2027,Anchor Big,1629111.0,landajo01,9.0,31.0
-2026-27,micah potter,POR,99.0,C,Low Minute,0.1,-1.15,-0.84,-0.32,2027,Helper,1630695.0,pottemi01,12.0,28.0
-2026-27,draymond green,GSW,461.0,PF,Stationary Shooter,0.4,-1.16,-2.63,1.47,2027,Helper,203110.0,greendr01,18.0,36.0
-2026-27,ryan rollins,MIL,501.0,PG,Shot Creator,0.4,-1.17,-0.64,-0.53,2027,Point of Attack,1631157.0,rolliry01,20.0,24.0
-2026-27,toumani camara,POR,641.0,PF,Movement Shooter,0.5,-1.18,-0.88,-0.29,2027,Point of Attack,1641739.0,camarto01,21.0,26.0
-2026-27,mikal bridges,NYK,586.0,SF,Movement Shooter,0.5,-1.18,-1.34,0.16,2027,Point of Attack,1628969.0,bridgmi01,21.0,30.0
+2026-27,steven adams,HOU,96.0,C,Low Minute,0.1,-0.89,-0.33,-0.56,2027,Anchor Big,203500.0,adamsst01,7.0,33.0
+2026-27,asa newell,ATL,55.0,PF,Low Minute,0.1,-0.89,-0.84,-0.05,2027,Low Activity,1642854.0,newelas01,5.0,21.0
+2026-27,scotty pippen jr.,MEM,80.0,PG,Low Minute,0.1,-0.9,-0.59,-0.31,2027,Point of Attack,1630590.0,pippesc02,5.0,26.0
+2026-27,jaylen clark,MIN,163.0,SG,Stationary Shooter,0.2,-0.91,-0.42,-0.49,2027,Point of Attack,1641740.0,clarkja02,12.0,25.0
+2026-27,darryn peterson,UTA,680.0,SG,Primary Ball Handler,0.7,-0.91,-0.58,-0.33,2027,Chaser,1643408.0,peterda02,22.0,20.0
+2026-27,isaiah crawford,HOU,70.0,SF,Low Minute,0.1,-0.91,-0.2,-0.71,2027,Helper,1642384.0,crawfis01,13.0,25.0
+2026-27,jalen duren,DET,38.0,C,Low Minute,0.0,-0.91,-0.14,-0.78,2027,Anchor Big,1631105.0,durenja01,2.0,23.0
+2026-27,carter bryant,SAS,289.0,PF,Stationary Shooter,0.3,-0.92,-1.05,0.13,2027,Helper,1642868.0,bryanca01,22.0,21.0
+2026-27,simone fontecchio,MIA,99.0,SF,Low Minute,0.1,-0.92,-0.52,-0.39,2027,Chaser,1631323.0,fontesi01,11.0,31.0
+2026-27,kentavious caldwell-pope,PHI,552.0,SF,Secondary Ball Handler,0.5,-0.92,-0.65,-0.27,2027,Chaser,203484.0,caldwke01,23.0,33.0
+2026-27,rocco zikarsky,MIN,2.0,C,Low Minute,0.0,-0.92,-0.29,-0.63,2027,Helper,1642911.0,zikarro01,1.0,20.0
+2026-27,egor dëmin,BKN,343.0,PG,Primary Ball Handler,0.3,-0.93,0.34,-1.27,2027,Chaser,1642856.0,demineg01,15.0,20.0
+2026-27,keon ellis,BKN,396.0,SG,Movement Shooter,0.4,-0.93,-1.17,0.24,2027,Point of Attack,1631165.0,elliske01,20.0,27.0
+2026-27,maliq brown,SAS,2.0,PF,Low Minute,0.0,-0.93,-0.51,-0.42,2027,Low Activity,1643576.0,brownma05,2.0,23.0
+2026-27,labaron philon,PHI,130.0,PG,Primary Ball Handler,0.1,-0.94,-0.73,-0.21,2027,Point of Attack,1642889.0,philola01,17.0,21.0
+2026-27,max strus,LAC,369.0,SF,Movement Shooter,0.3,-0.94,-0.12,-0.83,2027,Helper,1629622.0,strusma01,15.0,30.0
+2026-27,moritz wagner,BKN,290.0,C,Versatile Big,0.3,-0.95,-0.59,-0.35,2027,Mobile Big,1629021.0,wagnemo01,17.0,29.0
+2026-27,bronny james,LAL,19.0,SG,Low Minute,0.0,-0.95,-0.08,-0.86,2027,Point of Attack,1642355.0,jamesbr02,7.0,22.0
+2026-27,zaccharie risacher,DAL,506.0,SF,Movement Shooter,0.5,-0.96,-1.45,0.49,2027,Point of Attack,1642258.0,risacza01,21.0,21.0
+2026-27,marcus smart,HOU,351.0,PG,Movement Shooter,0.3,-0.96,-1.38,0.42,2027,Wing Stopper,203935.0,smartma01,16.0,32.0
+2026-27,trae young,WAS,721.0,PG,Primary Ball Handler,0.7,-0.96,0.63,-1.6,2027,Low Activity,1629027.0,youngtr01,21.0,28.0
+2026-27,dillon mitchell,BOS,2.0,SF,Low Minute,0.0,-0.99,-0.63,-0.37,2027,Chaser,1641759.0,mitchdi01,1.0,23.0
+2026-27,jaylin williams,OKC,154.0,C,Stationary Shooter,0.1,-1.0,-1.03,0.03,2027,Helper,1631119.0,willija07,9.0,24.0
+2026-27,zach lavine,SAC,528.0,SG,Shot Creator,0.5,-1.01,-0.64,-0.37,2027,Wing Stopper,203897.0,lavinza01,16.0,31.0
+2026-27,ja'kobi gillespie,SAS,29.0,PG,Low Minute,0.0,-1.02,-0.48,-0.54,2027,Chaser,1643551.0,gilleja02,5.0,22.0
+2026-27,devin carter,BOS,16.0,PG,Low Minute,0.0,-1.02,-0.65,-0.38,2027,Point of Attack,1642269.0,cartede02,2.0,24.0
+2026-27,keyonte george,UTA,711.0,PG,Primary Ball Handler,0.6,-1.03,-0.19,-0.84,2027,Chaser,1641718.0,georgke01,21.0,23.0
+2026-27,hugo gonzález,BOS,313.0,SG,Stationary Shooter,0.3,-1.04,-1.99,0.95,2027,Point of Attack,1642864.0,gonzahu01,22.0,20.0
+2026-27,taurean prince,DET,22.0,SF,Low Minute,0.0,-1.04,0.04,-1.08,2027,Helper,1627752.0,princta02,3.0,32.0
+2026-27,tyrese proctor,CLE,400.0,PG,Secondary Ball Handler,0.4,-1.05,0.26,-1.31,2027,Chaser,1642878.0,proctty01,20.0,22.0
+2026-27,jock landale,ATL,139.0,C,Stretch Big,0.1,-1.06,-0.86,-0.21,2027,Anchor Big,1629111.0,landajo01,9.0,31.0
+2026-27,tarris reed jr.,SAS,90.0,C,Low Minute,0.1,-1.08,-0.99,-0.09,2027,Anchor Big,1643542.0,reedjta01,13.0,23.0
+2026-27,ziaire williams,LAL,427.0,SF,Movement Shooter,0.4,-1.08,-0.43,-0.65,2027,Chaser,1630533.0,willizi02,19.0,25.0
+2026-27,sion james,CHA,516.0,SG,Movement Shooter,0.4,-1.09,-2.11,1.02,2027,Chaser,1642883.0,jamessi01,20.0,24.0
+2026-27,khris middleton,WAS,208.0,SF,Shot Creator,0.2,-1.09,-1.42,0.33,2027,Helper,203114.0,middlkh01,13.0,35.0
+2026-27,daniss jenkins,DET,654.0,PG,Primary Ball Handler,0.5,-1.14,-0.45,-0.69,2027,Point of Attack,1642450.0,jenkida01,21.0,25.0
+2026-27,justin edwards,PHI,81.0,SF,Low Minute,0.1,-1.14,-1.0,-0.14,2027,Helper,1642348.0,edwarju01,11.0,23.0
+2026-27,p.j. washington,DAL,577.0,PF,Movement Shooter,0.5,-1.15,-1.15,-0.0,2027,Wing Stopper,1629023.0,washipj01,19.0,28.0
+2026-27,keaton wagler,LAC,447.0,SG,Shot Creator,0.4,-1.15,0.16,-1.32,2027,Chaser,1643413.0,wagleke01,21.0,19.0
+2026-27,zyon pullin,MIN,65.0,SG,Low Minute,0.1,-1.16,-0.35,-0.82,2027,Point of Attack,1642389.0,pullizy01,8.0,25.0
+2026-27,draymond green,GSW,461.0,PF,Stationary Shooter,0.4,-1.17,-2.63,1.47,2027,Helper,203110.0,greendr01,18.0,36.0
+2026-27,tolu smith,DET,57.0,PF,Low Minute,0.0,-1.17,-0.32,-0.85,2027,Anchor Big,1642449.0,smithto05,11.0,26.0
+2026-27,micah potter,POR,99.0,C,Low Minute,0.1,-1.17,-0.86,-0.31,2027,Helper,1630695.0,pottemi01,12.0,28.0
+2026-27,julius randle,BKN,708.0,PF,Shot Creator,0.6,-1.17,1.37,-2.55,2027,Wing Stopper,203944.0,randlju01,21.0,32.0
+2026-27,morez johnson,DAL,359.0,C,Roll + Cut Big,0.3,-1.18,-1.37,0.19,2027,Mobile Big,1643516.0,johnsmo01,20.0,21.0
+2026-27,royce o'neale,CHA,349.0,SF,Movement Shooter,0.3,-1.19,-1.74,0.55,2027,Helper,1626220.0,onealro01,18.0,33.0
 2026-27,craig porter jr.,CLE,161.0,PG,Secondary Ball Handler,0.1,-1.19,-1.15,-0.04,2027,Point of Attack,1641854.0,portecr01,14.0,26.0
-2026-27,brice sensabaugh,UTA,424.0,SF,Movement Shooter,0.3,-1.22,-1.04,-0.18,2027,Helper,1641729.0,sensabr01,22.0,23.0
-2026-27,landry shamet,NYK,581.0,SG,Movement Shooter,0.4,-1.22,-0.38,-0.84,2027,Chaser,1629013.0,shamela01,21.0,29.0
-2026-27,p.j. washington,DAL,533.0,PF,Movement Shooter,0.4,-1.23,-1.18,-0.05,2027,Wing Stopper,1629023.0,washipj01,18.0,28.0
-2026-27,pacôme dadiet,NYK,104.0,SG,Movement Shooter,0.1,-1.24,-0.67,-0.57,2027,Helper,1642359.0,dadiepa01,10.0,21.0
-2026-27,sion james,CHA,503.0,SG,Movement Shooter,0.4,-1.24,-2.14,0.89,2027,Chaser,1642883.0,jamessi01,19.0,24.0
-2026-27,derrick jones jr.,LAC,527.0,SF,Stationary Shooter,0.4,-1.24,-1.97,0.72,2027,Point of Attack,1627884.0,jonesde02,19.0,29.0
-2026-27,justin edwards,PHI,51.0,SF,Low Minute,0.0,-1.26,-1.01,-0.25,2027,Helper,1642348.0,edwarju01,10.0,23.0
-2026-27,kentavious caldwell-pope,PHI,518.0,SF,Secondary Ball Handler,0.4,-1.26,-0.76,-0.5,2027,Wing Stopper,203484.0,caldwke01,22.0,33.0
-2026-27,ziaire williams,LAL,403.0,SF,Movement Shooter,0.3,-1.26,-0.72,-0.54,2027,Chaser,1630533.0,willizi02,18.0,25.0
-2026-27,georges niang,GSW,378.0,PF,Stationary Shooter,0.3,-1.27,-1.49,0.22,2027,Helper,1627777.0,niangge01,21.0,33.0
-2026-27,peyton watson,CLE,472.0,SF,Movement Shooter,0.3,-1.27,-1.38,0.11,2027,Point of Attack,1631212.0,watsope01,17.0,24.0
-2026-27,daniss jenkins,DET,619.0,PG,Primary Ball Handler,0.5,-1.28,-0.6,-0.68,2027,Point of Attack,1642450.0,jenkida01,20.0,25.0
-2026-27,patrick williams,CHI,262.0,PF,Stationary Shooter,0.2,-1.28,-1.09,-0.19,2027,Wing Stopper,1630172.0,willipa01,13.0,25.0
-2026-27,zyon pullin,MIN,49.0,SG,Low Minute,0.0,-1.28,-0.34,-0.94,2027,Point of Attack,1642389.0,pullizy01,7.0,25.0
-2026-27,yang hansen,POR,92.0,C,Low Minute,0.1,-1.29,-1.24,-0.05,2027,Anchor Big,1642905.0,yangha01,11.0,21.0
-2026-27,jalen suggs,ORL,323.0,PG,Primary Ball Handler,0.2,-1.31,-1.58,0.28,2027,Point of Attack,1630591.0,suggsja01,11.0,25.0
-2026-27,royce o'neale,CHA,349.0,SF,Movement Shooter,0.2,-1.32,-1.78,0.46,2027,Helper,1626220.0,onealro01,18.0,33.0
-2026-27,kobe sanders,LAC,354.0,SG,Movement Shooter,0.2,-1.34,-0.91,-0.44,2027,Helper,1642920.0,sandeko01,19.0,24.0
-2026-27,isaiah evans,MIN,25.0,SG,Low Minute,0.0,-1.35,-0.37,-0.97,2027,Helper,1642912.0,evansis01,8.0,21.0
-2026-27,chris cenac jr.,BOS,81.0,PF,Low Minute,0.1,-1.35,-0.99,-0.36,2027,Anchor Big,1643416.0,cenacch01,10.0,20.0
-2026-27,keaton wagler,LAC,418.0,SG,Shot Creator,0.3,-1.35,-0.05,-1.3,2027,Chaser,1643413.0,wagleke01,20.0,19.0
-2026-27,ron harper jr.,BOS,103.0,SF,Movement Shooter,0.1,-1.36,-1.25,-0.11,2027,Helper,1631199.0,harpero02,13.0,26.0
-2026-27,morez johnson,DAL,344.0,C,Roll + Cut Big,0.2,-1.36,-1.51,0.14,2027,Mobile Big,1643516.0,johnsmo01,19.0,21.0
-2026-27,alex sarr,WAS,526.0,C,Stretch Big,0.4,-1.38,-1.67,0.3,2027,Anchor Big,1642259.0,sarral01,20.0,21.0
-2026-27,julius randle,BKN,671.0,PF,Shot Creator,0.4,-1.39,1.23,-2.62,2027,Wing Stopper,203944.0,randlju01,20.0,32.0
-2026-27,josh dix,OKC,173.0,SG,Stationary Shooter,0.1,-1.39,-1.4,0.01,2027,Low Activity,1643717.0,dixjo01,11.0,22.0
-2026-27,quinten post,MEM,160.0,C,Stretch Big,0.1,-1.41,-0.93,-0.48,2027,Anchor Big,1642366.0,postqu01,14.0,26.0
-2026-27,matas buzelis,CHI,575.0,SF,Movement Shooter,0.4,-1.41,-0.0,-1.41,2027,Helper,1641824.0,buzelma01,20.0,22.0
-2026-27,jordan walsh,BOS,275.0,PF,Stationary Shooter,0.2,-1.42,-2.03,0.62,2027,Point of Attack,1641775.0,walshjo01,19.0,22.0
-2026-27,rui hachimura,LAC,548.0,PF,Movement Shooter,0.3,-1.43,-1.23,-0.19,2027,Helper,1629060.0,hachiru01,18.0,28.0
-2026-27,gradey dick,LAC,241.0,SG,Movement Shooter,0.2,-1.44,-1.31,-0.13,2027,Helper,1641711.0,dickgr01,16.0,23.0
-2026-27,john collins,DET,516.0,PF,Stationary Shooter,0.3,-1.45,-1.72,0.28,2027,Anchor Big,1628381.0,collijo01,20.0,29.0
-2026-27,anfernee simons,PHI,484.0,SG,Movement Shooter,0.3,-1.46,0.71,-2.17,2027,Chaser,1629014.0,simonan01,22.0,27.0
-2026-27,walter clayton jr.,DAL,345.0,PG,Primary Ball Handler,0.2,-1.46,-0.62,-0.84,2027,Chaser,1642383.0,claytwa01,19.0,23.0
-2026-27,jaime jaquez jr.,MIL,555.0,SF,Shot Creator,0.3,-1.47,-0.1,-1.37,2027,Helper,1631170.0,jaqueja01,20.0,25.0
-2026-27,harrison barnes,SAS,281.0,PF,Movement Shooter,0.2,-1.48,-0.59,-0.89,2027,Low Activity,203084.0,barneha02,20.0,34.0
-2026-27,jared mccain,OKC,586.0,SG,Movement Shooter,0.3,-1.49,0.01,-1.5,2027,Chaser,1642272.0,mccaija01,21.0,22.0
-2026-27,ace bailey,UTA,669.0,SF,Movement Shooter,0.4,-1.49,-1.52,0.03,2027,Wing Stopper,1642846.0,baileac01,22.0,20.0
-2026-27,deandre ayton,WAS,263.0,C,Roll + Cut Big,0.2,-1.51,-1.8,0.3,2027,Anchor Big,1629028.0,aytonde01,21.0,28.0
-2026-27,marcus sasser,DAL,179.0,PG,Secondary Ball Handler,0.1,-1.52,-0.87,-0.65,2027,Chaser,1631204.0,sassema01,13.0,26.0
-2026-27,noah clowney,BKN,434.0,PF,Movement Shooter,0.2,-1.54,-0.75,-0.79,2027,Wing Stopper,1641730.0,clownno01,20.0,22.0
-2026-27,quentin grimes,LAL,538.0,SG,Movement Shooter,0.3,-1.55,-0.86,-0.69,2027,Chaser,1629656.0,grimequ01,19.0,26.0
-2026-27,svi mykhailiuk,UTA,401.0,SF,Movement Shooter,0.2,-1.55,-1.74,0.2,2027,Wing Stopper,1629004.0,mykhasv01,20.0,29.0
-2026-27,sidy cissoko,POR,539.0,SF,Stationary Shooter,0.3,-1.55,-1.58,0.03,2027,Low Activity,1631321.0,cissosi01,21.0,22.0
-2026-27,michael porter jr.,BKN,630.0,SF,Movement Shooter,0.3,-1.59,0.58,-2.17,2027,Helper,1629008.0,portemi01,19.0,28.0
-2026-27,jamal cain,ORL,235.0,SF,Movement Shooter,0.1,-1.62,-2.34,0.72,2027,Wing Stopper,1631288.0,cainja01,16.0,27.0
-2026-27,dejounte murray,NOP,282.0,PG,Shot Creator,0.1,-1.67,-0.97,-0.69,2027,Point of Attack,1627749.0,murrade01,9.0,30.0
-2026-27,jerami grant,MEM,334.0,PF,Shot Creator,0.2,-1.68,-1.2,-0.48,2027,Helper,203924.0,grantje01,15.0,32.0
-2026-27,jeremiah fears,NOP,688.0,PG,Primary Ball Handler,0.3,-1.71,-0.15,-1.56,2027,Point of Attack,1642847.0,fearsje01,22.0,20.0
-2026-27,josh okogie,UTA,377.0,SG,Stationary Shooter,0.2,-1.71,-2.53,0.82,2027,Point of Attack,1629006.0,okogijo01,21.0,28.0
-2026-27,will richard,GSW,375.0,SG,Movement Shooter,0.2,-1.73,-1.02,-0.71,2027,Point of Attack,1642954.0,richawi02,20.0,24.0
-2026-27,kyle kuzma,MIL,558.0,PF,Movement Shooter,0.2,-1.74,-0.73,-1.01,2027,Wing Stopper,1628398.0,kuzmaky01,20.0,31.0
-2026-27,demar derozan,DEN,375.0,SF,Shot Creator,0.2,-1.76,-0.56,-1.2,2027,Low Activity,201942.0,derozde01,17.0,37.0
-2026-27,jalen green,PHX,546.0,SG,Shot Creator,0.2,-1.78,-1.16,-0.62,2027,Chaser,1630224.0,greenja05,20.0,24.0
-2026-27,karlo matković,NOP,320.0,PF,Stretch Big,0.1,-1.78,-2.11,0.32,2027,Mobile Big,1631255.0,matkoka01,20.0,25.0
-2026-27,dillon brooks,PHX,585.0,SF,Shot Creator,0.2,-1.79,-0.99,-0.79,2027,Helper,1628415.0,brookdi01,20.0,31.0
-2026-27,aj dybantsa,WAS,585.0,SF,Shot Creator,0.2,-1.79,-0.57,-1.23,2027,Chaser,1643407.0,dybanaj01,17.0,20.0
-2026-27,max christie,DAL,297.0,SG,Movement Shooter,0.1,-1.79,-1.4,-0.4,2027,Chaser,1631108.0,chrisma02,17.0,23.0
-2026-27,bilal coulibaly,WAS,498.0,SF,Secondary Ball Handler,0.2,-1.81,-2.47,0.66,2027,Wing Stopper,1641731.0,coulibi01,20.0,22.0
-2026-27,bub carrington,WAS,292.0,PG,Primary Ball Handler,0.1,-1.82,-1.34,-0.47,2027,Point of Attack,1642267.0,carrica01,19.0,21.0
-2026-27,alijah martin,TOR,208.0,SG,Movement Shooter,0.1,-1.91,-1.74,-0.17,2027,Point of Attack,1642918.0,martial01,18.0,25.0
-2026-27,jamison battle,TOR,381.0,SF,Stationary Shooter,0.1,-1.92,-0.87,-1.04,2027,Low Activity,1642419.0,battlja01,20.0,25.0
-2026-27,kevin huerter,DET,514.0,SG,Movement Shooter,0.2,-1.92,-1.74,-0.18,2027,Chaser,1628989.0,huertke01,19.0,28.0
-2026-27,cody williams,MIN,51.0,SG,Low Minute,0.0,-1.95,-0.96,-0.99,2027,Low Activity,1642262.0,willico04,11.0,22.0
-2026-27,ryan conwell,MIA,340.0,SG,Movement Shooter,0.1,-1.97,-0.24,-1.72,2027,Point of Attack,1643553.0,conwery01,18.0,22.0
-2026-27,darius acuff jr.,SAC,737.0,PG,Primary Ball Handler,0.2,-1.97,0.12,-2.09,2027,Chaser,1643411.0,acuffda01,20.0,20.0
-2026-27,bogdan bogdanović,HOU,255.0,SG,Secondary Ball Handler,0.1,-2.0,-0.93,-1.07,2027,Chaser,203992.0,bogdabo01,21.0,34.0
-2026-27,micah peavy,OKC,277.0,SG,Movement Shooter,0.1,-2.02,-1.84,-0.18,2027,Point of Attack,1642877.0,peavymi01,15.0,25.0
-2026-27,spencer jones,DEN,195.0,SF,Stationary Shooter,0.0,-2.07,-1.83,-0.24,2027,Point of Attack,1642461.0,jonessp01,11.0,25.0
-2026-27,saddiq bey,NOP,666.0,SF,Shot Creator,0.2,-2.07,0.23,-2.3,2027,Helper,1630180.0,beysa01,22.0,27.0
-2026-27,darius garland,LAC,658.0,PG,Primary Ball Handler,0.1,-2.09,0.2,-2.29,2027,Chaser,1629636.0,garlada01,20.0,27.0
-2026-27,isaac okoro,CHI,500.0,SG,Stationary Shooter,0.1,-2.18,-0.97,-1.21,2027,Point of Attack,1630171.0,okorois01,20.0,26.0
-2026-27,ja'kobe walter,TOR,632.0,SG,Movement Shooter,0.1,-2.21,-1.06,-1.15,2027,Point of Attack,1642266.0,walteja01,20.0,22.0
-2026-27,danny wolf,BKN,344.0,C,Movement Shooter,0.0,-2.25,-1.44,-0.81,2027,Helper,1642874.0,wolfda01,15.0,22.0
-2026-27,aj green,MIL,314.0,SG,Movement Shooter,0.0,-2.29,-1.07,-1.22,2027,Chaser,1631260.0,greenaj01,21.0,27.0
-2026-27,kingston flemings,ATL,361.0,PG,Primary Ball Handler,0.0,-2.3,-2.46,0.16,2027,Point of Attack,1643412.0,flemiki01,16.0,20.0
-2026-27,emanuel sharp,SAC,345.0,SG,Movement Shooter,0.0,-2.32,-3.16,0.83,2027,Point of Attack,1643567.0,sharpem01,20.0,22.0
-2026-27,bennedict mathurin,NOP,189.0,SF,Shot Creator,0.0,-2.36,-1.24,-1.12,2027,Point of Attack,1631097.0,mathube01,13.0,24.0
-2026-27,josh green,UTA,398.0,SG,Stationary Shooter,-0.0,-2.45,-2.77,0.32,2027,Point of Attack,1630182.0,greenjo02,20.0,26.0
-2026-27,herbert jones,NOP,536.0,SF,Movement Shooter,-0.0,-2.49,-2.96,0.47,2027,Wing Stopper,1630529.0,joneshe01,21.0,28.0
-2026-27,tre johnson,WAS,369.0,SG,Secondary Ball Handler,-0.0,-2.6,-1.14,-1.46,2027,Chaser,1642848.0,johnstr03,19.0,20.0
-2026-27,mikel brown jr.,BKN,386.0,PG,Primary Ball Handler,-0.0,-2.6,0.03,-2.63,2027,Chaser,1643414.0,brownmi02,16.0,20.0
-2026-27,keegan murray,SAC,405.0,PF,Movement Shooter,-0.0,-2.61,-2.27,-0.34,2027,Wing Stopper,1631099.0,murrake02,13.0,26.0
-2026-27,nate ament,MIL,371.0,SF,Stationary Shooter,-0.0,-2.66,-1.97,-0.68,2027,Helper,1643417.0,amentna01,20.0,20.0
-2026-27,kyshawn george,WAS,710.0,SG,Shot Creator,-0.1,-2.67,-1.36,-1.31,2027,Chaser,1642273.0,georgky01,21.0,23.0
-2026-27,de'andre hunter,SAC,612.0,SF,Movement Shooter,-0.2,-3.01,-2.28,-0.72,2027,Wing Stopper,1629631.0,huntede01,18.0,29.0
-2026-27,scoot henderson,POR,509.0,PG,Shot Creator,-0.2,-3.16,-1.93,-1.24,2027,Point of Attack,1630703.0,hendesc01,21.0,22.0
+2026-27,kevon looney,LAL,51.0,C,Low Minute,0.0,-1.2,-0.35,-0.85,2027,Anchor Big,1626172.0,looneke01,7.0,30.0
+2026-27,toumani camara,POR,641.0,PF,Movement Shooter,0.5,-1.2,-0.91,-0.29,2027,Point of Attack,1641739.0,camarto01,21.0,26.0
+2026-27,mikal bridges,NYK,620.0,SF,Movement Shooter,0.5,-1.2,-1.39,0.19,2027,Point of Attack,1628969.0,bridgmi01,22.0,30.0
+2026-27,luke kennard,PHX,347.0,SG,Off Screen Shooter,0.3,-1.21,0.29,-1.5,2027,Chaser,1628379.0,kennalu01,20.0,30.0
+2026-27,chaz lanier,DET,99.0,SG,Low Minute,0.1,-1.22,-0.55,-0.67,2027,Chaser,1642404.0,laniech01,10.0,25.0
+2026-27,brice sensabaugh,UTA,424.0,SF,Movement Shooter,0.3,-1.24,-1.05,-0.18,2027,Helper,1641729.0,sensabr01,22.0,23.0
+2026-27,trevon brazile,DEN,340.0,PF,Stationary Shooter,0.3,-1.24,-1.35,0.11,2027,Helper,1642350.0,brazitr01,20.0,24.0
+2026-27,anfernee simons,PHI,507.0,SG,Movement Shooter,0.4,-1.24,0.85,-2.09,2027,Chaser,1629014.0,simonan01,23.0,27.0
+2026-27,jake laravia,LAL,543.0,PF,Stationary Shooter,0.4,-1.24,-1.58,0.34,2027,Helper,1631222.0,laravja01,21.0,25.0
+2026-27,patrick williams,CHI,262.0,PF,Stationary Shooter,0.2,-1.26,-1.05,-0.2,2027,Helper,1630172.0,willipa01,13.0,25.0
+2026-27,georges niang,GSW,378.0,PF,Stationary Shooter,0.3,-1.26,-1.47,0.21,2027,Helper,1627777.0,niangge01,21.0,33.0
+2026-27,ryan rollins,MIL,534.0,PG,Shot Creator,0.4,-1.26,-0.73,-0.54,2027,Point of Attack,1631157.0,rolliry01,21.0,24.0
+2026-27,isaiah evans,MIN,25.0,SG,Low Minute,0.0,-1.27,-0.38,-0.89,2027,Helper,1642912.0,evansis01,8.0,21.0
+2026-27,peyton watson,CLE,472.0,SF,Movement Shooter,0.3,-1.28,-1.38,0.1,2027,Point of Attack,1631212.0,watsope01,17.0,24.0
+2026-27,pacôme dadiet,NYK,104.0,SG,Movement Shooter,0.1,-1.3,-0.76,-0.54,2027,Helper,1642359.0,dadiepa01,10.0,21.0
+2026-27,yang hansen,POR,92.0,C,Low Minute,0.1,-1.31,-1.26,-0.05,2027,Anchor Big,1642905.0,yangha01,11.0,21.0
+2026-27,kobe sanders,LAC,384.0,SG,Movement Shooter,0.3,-1.31,-0.98,-0.33,2027,Helper,1642920.0,sandeko01,20.0,24.0
+2026-27,harrison barnes,SAS,293.0,PF,Movement Shooter,0.2,-1.32,-0.44,-0.88,2027,Low Activity,203084.0,barneha02,21.0,34.0
+2026-27,john collins,DET,538.0,PF,Stationary Shooter,0.4,-1.33,-1.64,0.32,2027,Anchor Big,1628381.0,collijo01,21.0,29.0
+2026-27,luguentz dort,ATL,534.0,PF,Stationary Shooter,0.4,-1.35,-1.13,-0.21,2027,Wing Stopper,1629652.0,dortlu01,21.0,27.0
+2026-27,ron harper jr.,BOS,103.0,SF,Movement Shooter,0.1,-1.35,-1.23,-0.12,2027,Helper,1631199.0,harpero02,13.0,26.0
+2026-27,chris cenac jr.,BOS,81.0,PF,Low Minute,0.1,-1.35,-0.98,-0.37,2027,Anchor Big,1643416.0,cenacch01,10.0,20.0
+2026-27,josh dix,OKC,173.0,SG,Stationary Shooter,0.1,-1.37,-1.39,0.03,2027,Low Activity,1643717.0,dixjo01,11.0,22.0
+2026-27,rui hachimura,LAC,548.0,PF,Movement Shooter,0.4,-1.37,-1.17,-0.2,2027,Helper,1629060.0,hachiru01,18.0,28.0
+2026-27,alex sarr,WAS,526.0,C,Stretch Big,0.4,-1.37,-1.66,0.3,2027,Anchor Big,1642259.0,sarral01,20.0,21.0
+2026-27,jaime jaquez jr.,MIL,576.0,SF,Shot Creator,0.4,-1.38,-0.1,-1.28,2027,Helper,1631170.0,jaqueja01,21.0,25.0
+2026-27,quinten post,MEM,160.0,C,Stretch Big,0.1,-1.4,-0.96,-0.45,2027,Anchor Big,1642366.0,postqu01,14.0,26.0
+2026-27,landry shamet,NYK,609.0,SG,Movement Shooter,0.4,-1.41,-0.46,-0.95,2027,Chaser,1629013.0,shamela01,22.0,29.0
+2026-27,matas buzelis,CHI,575.0,SF,Movement Shooter,0.4,-1.41,0.01,-1.42,2027,Helper,1641824.0,buzelma01,20.0,22.0
+2026-27,kyle kuzma,MIL,588.0,PF,Movement Shooter,0.4,-1.41,-0.52,-0.89,2027,Wing Stopper,1628398.0,kuzmaky01,21.0,31.0
+2026-27,deandre ayton,WAS,263.0,C,Roll + Cut Big,0.2,-1.49,-1.78,0.29,2027,Anchor Big,1629028.0,aytonde01,21.0,28.0
+2026-27,michael porter jr.,BKN,671.0,SF,Movement Shooter,0.4,-1.49,0.78,-2.28,2027,Helper,1629008.0,portemi01,20.0,28.0
+2026-27,ace bailey,UTA,669.0,SF,Movement Shooter,0.4,-1.51,-1.54,0.03,2027,Wing Stopper,1642846.0,baileac01,22.0,20.0
+2026-27,jordan walsh,BOS,293.0,PF,Stationary Shooter,0.2,-1.52,-1.98,0.46,2027,Point of Attack,1641775.0,walshjo01,20.0,22.0
+2026-27,marcus sasser,DAL,179.0,PG,Secondary Ball Handler,0.1,-1.52,-0.89,-0.63,2027,Chaser,1631204.0,sassema01,13.0,26.0
+2026-27,jeremiah fears,NOP,722.0,PG,Primary Ball Handler,0.4,-1.53,0.09,-1.62,2027,Point of Attack,1642847.0,fearsje01,23.0,20.0
+2026-27,jared mccain,OKC,613.0,SG,Movement Shooter,0.3,-1.53,0.0,-1.54,2027,Chaser,1642272.0,mccaija01,22.0,22.0
+2026-27,sidy cissoko,POR,539.0,SF,Stationary Shooter,0.3,-1.54,-1.57,0.03,2027,Low Activity,1631321.0,cissosi01,21.0,22.0
+2026-27,svi mykhailiuk,UTA,401.0,SF,Movement Shooter,0.2,-1.57,-1.76,0.19,2027,Wing Stopper,1629004.0,mykhasv01,20.0,29.0
+2026-27,jalen green,PHX,546.0,SG,Shot Creator,0.3,-1.58,-1.09,-0.49,2027,Point of Attack,1630224.0,greenja05,20.0,24.0
+2026-27,jalen suggs,ORL,346.0,PG,Primary Ball Handler,0.2,-1.6,-1.78,0.18,2027,Point of Attack,1630591.0,suggsja01,12.0,25.0
+2026-27,gradey dick,LAC,252.0,SG,Movement Shooter,0.1,-1.63,-1.5,-0.13,2027,Helper,1641711.0,dickgr01,17.0,23.0
+2026-27,noah clowney,BKN,462.0,PF,Movement Shooter,0.2,-1.66,-0.67,-0.99,2027,Helper,1641730.0,clownno01,21.0,22.0
+2026-27,jamal cain,ORL,235.0,SF,Movement Shooter,0.1,-1.68,-2.38,0.7,2027,Chaser,1631288.0,cainja01,16.0,27.0
+2026-27,walter clayton jr.,DAL,357.0,PG,Primary Ball Handler,0.2,-1.69,-0.8,-0.9,2027,Chaser,1642383.0,claytwa01,20.0,23.0
+2026-27,josh okogie,UTA,377.0,SG,Stationary Shooter,0.2,-1.7,-2.51,0.81,2027,Point of Attack,1629006.0,okogijo01,21.0,28.0
+2026-27,jerami grant,MEM,334.0,PF,Shot Creator,0.2,-1.72,-1.27,-0.45,2027,Helper,203924.0,grantje01,15.0,32.0
+2026-27,dejounte murray,NOP,282.0,PG,Shot Creator,0.1,-1.75,-1.02,-0.73,2027,Point of Attack,1627749.0,murrade01,9.0,30.0
+2026-27,will richard,GSW,375.0,SG,Movement Shooter,0.2,-1.75,-1.04,-0.71,2027,Point of Attack,1642954.0,richawi02,20.0,24.0
+2026-27,aj dybantsa,WAS,585.0,SF,Shot Creator,0.2,-1.76,-0.55,-1.22,2027,Chaser,1643407.0,dybanaj01,17.0,20.0
+2026-27,quentin grimes,LAL,570.0,SG,Movement Shooter,0.2,-1.8,-0.87,-0.92,2027,Chaser,1629656.0,grimequ01,20.0,26.0
+2026-27,dillon brooks,PHX,612.0,SF,Shot Creator,0.2,-1.81,-1.07,-0.75,2027,Helper,1628415.0,brookdi01,21.0,31.0
+2026-27,bub carrington,WAS,292.0,PG,Primary Ball Handler,0.1,-1.84,-1.35,-0.48,2027,Point of Attack,1642267.0,carrica01,19.0,21.0
+2026-27,bilal coulibaly,WAS,498.0,SF,Secondary Ball Handler,0.2,-1.84,-2.52,0.67,2027,Wing Stopper,1641731.0,coulibi01,20.0,22.0
+2026-27,max christie,DAL,313.0,SG,Movement Shooter,0.1,-1.87,-1.54,-0.33,2027,Chaser,1631108.0,chrisma02,18.0,23.0
+2026-27,karlo matković,NOP,320.0,PF,Stretch Big,0.1,-1.88,-2.16,0.29,2027,Mobile Big,1631255.0,matkoka01,20.0,25.0
+2026-27,alijah martin,TOR,240.0,SG,Movement Shooter,0.1,-1.89,-1.7,-0.18,2027,Point of Attack,1642918.0,martial01,19.0,25.0
+2026-27,darius garland,LAC,678.0,PG,Primary Ball Handler,0.2,-1.9,0.35,-2.25,2027,Chaser,1629636.0,garlada01,21.0,27.0
+2026-27,cody williams,MIN,60.0,SG,Low Minute,0.0,-1.94,-1.09,-0.85,2027,Low Activity,1642262.0,willico04,12.0,22.0
+2026-27,jamison battle,TOR,412.0,SF,Stationary Shooter,0.1,-1.94,-0.85,-1.09,2027,Low Activity,1642419.0,battlja01,21.0,25.0
+2026-27,kevin huerter,DET,541.0,SG,Movement Shooter,0.2,-1.94,-1.97,0.02,2027,Chaser,1628989.0,huertke01,20.0,28.0
+2026-27,demar derozan,DEN,385.0,SF,Shot Creator,0.1,-1.94,-0.65,-1.29,2027,Low Activity,201942.0,derozde01,18.0,37.0
+2026-27,darius acuff jr.,SAC,771.0,PG,Primary Ball Handler,0.2,-1.98,0.02,-2.0,2027,Chaser,1643411.0,acuffda01,21.0,20.0
+2026-27,ryan conwell,MIA,340.0,SG,Movement Shooter,0.1,-1.99,-0.26,-1.72,2027,Point of Attack,1643553.0,conwery01,18.0,22.0
+2026-27,danny wolf,BKN,371.0,C,Movement Shooter,0.1,-2.0,-1.34,-0.66,2027,Helper,1642874.0,wolfda01,16.0,22.0
+2026-27,spencer jones,DEN,195.0,SF,Stationary Shooter,0.1,-2.0,-1.81,-0.2,2027,Point of Attack,1642461.0,jonessp01,11.0,25.0
+2026-27,micah peavy,OKC,294.0,SG,Movement Shooter,0.1,-2.05,-1.98,-0.07,2027,Point of Attack,1642877.0,peavymi01,16.0,25.0
+2026-27,bogdan bogdanović,HOU,255.0,SG,Secondary Ball Handler,0.1,-2.06,-1.0,-1.06,2027,Chaser,203992.0,bogdabo01,21.0,34.0
+2026-27,saddiq bey,NOP,698.0,SF,Shot Creator,0.1,-2.12,0.34,-2.46,2027,Helper,1630180.0,beysa01,23.0,27.0
+2026-27,isaac okoro,CHI,500.0,SG,Stationary Shooter,0.1,-2.16,-0.94,-1.22,2027,Point of Attack,1630171.0,okorois01,20.0,26.0
+2026-27,mikel brown jr.,BKN,415.0,PG,Primary Ball Handler,0.0,-2.26,0.19,-2.45,2027,Chaser,1643414.0,brownmi02,17.0,20.0
+2026-27,aj green,MIL,335.0,SG,Movement Shooter,0.0,-2.36,-1.05,-1.31,2027,Chaser,1631260.0,greenaj01,22.0,27.0
+2026-27,kingston flemings,ATL,386.0,PG,Primary Ball Handler,0.0,-2.38,-2.41,0.03,2027,Point of Attack,1643412.0,flemiki01,17.0,20.0
+2026-27,bennedict mathurin,NOP,189.0,SF,Shot Creator,0.0,-2.41,-1.26,-1.15,2027,Point of Attack,1631097.0,mathube01,13.0,24.0
+2026-27,emanuel sharp,SAC,374.0,SG,Movement Shooter,0.0,-2.44,-3.32,0.88,2027,Point of Attack,1643567.0,sharpem01,21.0,22.0
+2026-27,josh green,UTA,398.0,SG,Stationary Shooter,-0.0,-2.45,-2.76,0.31,2027,Point of Attack,1630182.0,greenjo02,20.0,26.0
+2026-27,ja'kobe walter,TOR,652.0,SG,Movement Shooter,-0.0,-2.45,-1.22,-1.23,2027,Point of Attack,1642266.0,walteja01,21.0,22.0
+2026-27,nate ament,MIL,382.0,SF,Stationary Shooter,-0.0,-2.5,-1.99,-0.52,2027,Helper,1643417.0,amentna01,21.0,20.0
+2026-27,herbert jones,NOP,536.0,SF,Movement Shooter,-0.0,-2.57,-3.01,0.44,2027,Wing Stopper,1630529.0,joneshe01,21.0,28.0
+2026-27,keegan murray,SAC,435.0,PF,Movement Shooter,-0.0,-2.58,-2.37,-0.21,2027,Wing Stopper,1631099.0,murrake02,14.0,26.0
+2026-27,kyshawn george,WAS,710.0,SG,Shot Creator,-0.1,-2.63,-1.33,-1.3,2027,Chaser,1642273.0,georgky01,21.0,23.0
+2026-27,tre johnson,WAS,369.0,SG,Secondary Ball Handler,-0.1,-2.67,-1.23,-1.44,2027,Chaser,1642848.0,johnstr03,19.0,20.0
+2026-27,de'andre hunter,SAC,647.0,SF,Movement Shooter,-0.2,-3.06,-2.39,-0.67,2027,Wing Stopper,1629631.0,huntede01,19.0,29.0
+2026-27,scoot henderson,POR,509.0,PG,Shot Creator,-0.2,-3.15,-1.9,-1.24,2027,Point of Attack,1630703.0,hendesc01,21.0,22.0
