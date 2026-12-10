@@ -12,6 +12,7 @@ import math
 import time
 import sys
 import os # Added os to check if file exists
+import engine_source  # play-by-play season totals from the engine (engine_totals), in place of pbpstats' get-totals (2026-12-09)
 
 def passing_data(year_to_process, ps=False, update=True):
     """
@@ -23,7 +24,6 @@ def passing_data(year_to_process, ps=False, update=True):
         update (bool): Whether to read the existing CSV, remove the specified year, 
                        and append the new data.
     """
-    url = 'https://api.pbpstats.com/get-totals/nba'
     stype = 'Regular Season'
     folder = 'tracking'
     output_file = 'passing.csv'
@@ -56,38 +56,13 @@ def passing_data(year_to_process, ps=False, update=True):
     year = year_to_process 
     time.sleep(1)
     
-    # Prepare API call
+    # The engine's player season totals (every player; pbpstats' get-totals stopped at 500). A missing or bad file returns
+    # empty, so main() leaves the existing CSV untouched.
     season = f"{year - 1}-{str(year)[-2:]}"
-    print(f"Fetching {stype} data for {season}...")
-    params = {
-        "Season": season,
-        "SeasonType": stype,
-        "Type": "Player"
-    }
-    
-    # Without a timeout a dropped connection hangs forever (22 min on 2026-11-24, VPN on).
-    # On failure we return empty, so main() leaves the existing CSV untouched.
-    attempts = 3
-    for attempt in range(1, attempts + 1):
-        try:
-            response = requests.get(url, params=params, timeout=(10, 60))
-            response.raise_for_status() # Raise an exception for bad status codes
-            response_json = response.json()
-            break
-        except (requests.exceptions.RequestException, ValueError) as e:
-            print(f"API request failed (attempt {attempt}/{attempts}): {e}")
-            if attempt == attempts:
-                return pd.DataFrame() # Return empty dataframe on failure
-            time.sleep(5)
-
-    if "multi_row_table_data" not in response_json or not response_json["multi_row_table_data"]:
-        print(f"No 'multi_row_table_data' found in API response for {season}.")
-        # If we had existing data, return that, otherwise an empty DF
-        if frames:
-            return pd.concat(frames)
+    print(f"Engine player totals, {stype} {season}...")
+    df = engine_source.player_totals(year, ps=ps)
+    if df.empty:
         return pd.DataFrame()
-
-    df = pd.DataFrame(response_json["multi_row_table_data"])
     df.rename(columns={'EntityId':'PLAYER_ID'},inplace=True)
 
     # Load the unified passing and touches data from the common files
@@ -126,6 +101,7 @@ def passing_data(year_to_process, ps=False, update=True):
     merged = df.merge(df2, on='nba_id', how='left')
     merged = merged.merge(df3, on='nba_id', how='left')
 
+    # Name stays the engine's spelling, the same as shotzone.csv and poss.csv (the tracking files' PLAYER_NAME isn't used)
     # Cleaning up column names and calculating additional fields
     merged = merged.fillna(0)
     merged['Points Unassisted'] = merged['PtsUnassisted2s'] + merged['PtsUnassisted3s']
@@ -180,6 +156,11 @@ def main():
 
     type_arg = sys.argv[2].lower()
     is_playoffs = type_arg in ['playoffs', 'ps', 'p']
+    write_passing(year_arg, is_playoffs)
+
+
+def write_passing(year_arg, is_playoffs):
+    """passing[_ps].csv with season year_arg (end year) replaced."""
     season_name = "Playoffs" if is_playoffs else "Regular Season"
     output_file = 'passing_ps.csv' if is_playoffs else 'passing.csv'
 
@@ -215,30 +196,43 @@ def main():
     except Exception as e:
         print(f"Error saving data to {output_file}: {e}")
 
+def league_averages():
+    """avg_shooting.csv and team_avg.csv: Basketball Reference's league per-possession table."""
+    avg = pd.read_html('https://www.basketball-reference.com/leagues/NBA_stats_per_poss.html')[0]
+    avg.columns = avg.columns.droplevel()
+    avg = avg.dropna(subset='Season')
+    avg = avg[avg.Season!='Season']
+
+    avg = avg.dropna()
+    avg['PTS'] = avg['PTS'].astype(float)
+    avg['FGA'] = avg['FGA'].astype(float)
+    avg['FTA'] = avg['FTA'].astype(float)
+
+    #avg.head(87)
+
+
+
+    avg['TS%'] = avg['PTS']/(2*(avg['FGA']+.44*avg['FTA']))
+    #avg
+
+
+    avg.to_csv('avg_shooting.csv',index = False)
+    avg = avg[['Season','ORtg']]
+    avg.to_csv('team_avg.csv',index = False)
+
+
+def engine_rebuild(last_rs, last_ps, first=2014):
+    """Every season of passing[_ps].csv from the engine's player totals (the 2026-12-09 switch); tracking starts 2013-14."""
+    for ps, last in ((False, last_rs), (True, last_ps)):
+        for y in range(first, last + 1):
+            write_passing(y, ps)
+
+
 # This block ensures the main() function is called only when the script is executed directly
 if __name__ == "__main__":
-    main()
-
-
-
-avg = pd.read_html('https://www.basketball-reference.com/leagues/NBA_stats_per_poss.html')[0]
-avg.columns = avg.columns.droplevel()
-avg = avg.dropna(subset='Season')
-avg = avg[avg.Season!='Season']
-
-avg = avg.dropna()
-avg['PTS'] = avg['PTS'].astype(float)
-avg['FGA'] = avg['FGA'].astype(float)
-avg['FTA'] = avg['FTA'].astype(float)
-
-#avg.head(87)
-
-
-
-avg['TS%'] = avg['PTS']/(2*(avg['FGA']+.44*avg['FTA']))
-#avg
-
-
-avg.to_csv('avg_shooting.csv',index = False)
-avg = avg[['Season','ORtg']]
-avg.to_csv('team_avg.csv',index = False)
+    if '--engine-rebuild' in sys.argv:   # python passing.py --engine-rebuild <last regular season> <last playoffs> (end years)
+        i = sys.argv.index('--engine-rebuild')
+        engine_rebuild(int(sys.argv[i + 1]), int(sys.argv[i + 2]))
+    else:
+        main()
+        league_averages()

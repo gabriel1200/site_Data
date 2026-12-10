@@ -20,6 +20,7 @@ PLAYOFFS = os.environ.get("NBA_PLAYOFFS") == "1"
 import sys
 sys.path.insert(0, os.path.expanduser("~/basketball"))
 from nba_headers import NBA_HEADERS, NBA_TIMEOUT  # shared stats.nba.com headers; refresh there when requests hang
+import engine_source  # play-by-play season totals from the engine (engine_totals), in place of pbpstats' get-totals
 import pandas as pd
 import requests
 import time
@@ -787,32 +788,13 @@ def generate_and_update_playstyle(year, ps=False):
     print(f"Successfully updated {playstyle_file}.")
 
 # ------------------------------------------------------------------------------
-# 4.7. Functions from underground.py (PBPStats)
+# 4.7. Play-by-play season totals: the engine's (engine_source.py) since 2026-12-09, pbpstats' get-totals before
 # ------------------------------------------------------------------------------
 
 def team_shotzone(year, ps=False, vs=False):
-    stype = "Playoffs" if ps else "Regular Season"
-    season = str(year) + '-' + str(year + 1)[-2:]
-    dtype = "Opponent" if vs else "Team"
-    
-    print(f"Fetching pbpstats team shotzone for {season} {stype} (Type: {dtype})")
-    
-    url = "https://api.pbpstats.com/get-totals/nba"
-    params = {
-        "Season": season,
-        "SeasonType": stype,
-        "Type": dtype
-    }
-    
-    # Note: PBP stats usually doesn't need the NBA specific headers, so we pass None
-    # but we still use the retry wrapper.
-    json_data = fetch_json(url, params=params, desc="PBP Team Shotzone")
-    if not json_data: return pd.DataFrame()
-
-    player_stats = json_data["multi_row_table_data"]
-    time.sleep(1)
-
-    df = pd.DataFrame(player_stats)
+    """Team (or, with vs, opponent) season totals for the season starting in `year`, from the engine."""
+    df = engine_source.team_totals(year + 1, ps=ps, vs=vs)
+    if df.empty: return pd.DataFrame()
     data_cols= [col for col in PBP_TEAM_COLS_SHOTZONE if col in df.columns]
     shotzone = df[data_cols].reset_index(drop=True)
     shotzone['year'] = year + 1
@@ -1072,21 +1054,12 @@ def run_playtype_updates(season_end_year, ps):
     print("--- [FINISHED] Play Type Stats ---")
 
 def run_underground_updates(year_to_scrape, season_str, season_end_year, ps):
-    print("\n--- [STARTING] Underground (PBPStats) ---")
-    season_type = "Playoffs" if ps else "Regular Season"
+    print("\n--- [STARTING] Play-by-play season totals (engine) ---")
     trail = '_ps' if ps else ''
-    
-    print(f"Fetching pbpstats player totals for {season_str} {season_type}...")
-    url = "https://api.pbpstats.com/get-totals/nba"
-    params = {"Season": season_str, "SeasonType": season_type, "Type": "Player"}
-    
-    # Using fetch_json wrapper here too (no headers needed for PBP usually)
-    json_data = fetch_json(url, params=params, desc="PBP Player Totals")
-    if json_data:
-        df = pd.DataFrame(json_data["multi_row_table_data"])
-        
+    df = engine_source.player_totals(season_end_year, ps=ps)     # every player (pbpstats' get-totals stopped at 500)
+    if not df.empty:
         Path('wowy/').mkdir(parents=True, exist_ok=True)
-        # pbpstats leaves out stats nobody has recorded yet (early season), so fill them with 0
+        # keep the small file's columns even if a stat is missing
         df.reindex(columns=PBP_PLAYER_COLS_SMALL, fill_value=0).to_csv(f'wowy/player_small{trail}.csv', index=False)
         df.to_csv(f'wowy/player_large{trail}.csv', index=False)
         print(f"Saved wowy/player_small{trail}.csv and wowy/player_large{trail}.csv")
@@ -1125,7 +1098,19 @@ def run_underground_updates(year_to_scrape, season_str, season_end_year, ps):
 
     update_team(year_to_scrape, ps=ps, vs=False)
     update_team(year_to_scrape, ps=ps, vs=True)
-    print("--- [FINISHED] Underground (PBPStats) ---")
+    print("--- [FINISHED] Play-by-play season totals (engine) ---")
+
+
+def engine_rebuild(last_rs, last_ps, first=2001):
+    """Every season's shotzone / poss / team_shotzone rows from the engine (the 2026-12-09 switch). Oldest first: each season
+    replaces its own rows and drops later ones, which the next seasons put back. wowy/player_* end on the last season.
+    The files start empty, so no pbpstats-only column (the three ShotQuality averages) carries over as a blank column."""
+    for ps, last in ((False, last_rs), (True, last_ps)):
+        trail = '_ps' if ps else ''
+        for f in (f'shotzone{trail}.csv', f'team_shotzone{trail}.csv', f'team_shotzone_vs{trail}.csv'):
+            if os.path.exists(f): os.remove(f)
+        for end_year in range(first, last + 1):
+            run_underground_updates(end_year - 1, f"{end_year - 1}-{str(end_year)[-2:]}", end_year, ps)
 
 # ==============================================================================
 # SECTION 7: MAIN EXECUTION BLOCK
@@ -1151,5 +1136,10 @@ def main():
     print(f"All files updated for {SEASON_STR_NBA} {SEASON_TYPE_STR_PBP}.")
     print(f"---------------------------------")
 
+if __name__ == "__main__" and '--engine-rebuild' in sys.argv:
+    # python stat_scrape2.py --engine-rebuild <last regular season> <last playoffs>   (end years; nothing else is scraped)
+    i = sys.argv.index('--engine-rebuild')
+    engine_rebuild(int(sys.argv[i + 1]), int(sys.argv[i + 2]))
+    sys.exit(0)
 if __name__ == "__main__":
     main()
