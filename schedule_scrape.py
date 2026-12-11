@@ -53,11 +53,24 @@ def fetch_and_parse_nba_schedule():
             home_team = game.get("homeTeam", {})
             away_team = game.get("awayTeam", {})
             
+            # game_status holds the tip time ("7:00 pm ET", or "TBD") for every
+            # game, played or not: web_app's /schedule-breakdown parses it for
+            # tip and local-time stats. Once a game starts the feed's status text
+            # becomes "Final" etc., so rebuild the tip from gameTimeEst instead
+            # (that clock is ET written with a Z suffix). The feed's own text
+            # goes in status_text.
+            status_text = game.get("gameStatusText")
+            tip = status_text
+            if game.get("gameStatus") != 1:
+                t = pd.to_datetime(str(game.get("gameTimeEst") or "").rstrip("Z"), errors="coerce")
+                tip = (f"{t.hour % 12 or 12}:{t.minute:02d} {'am' if t.hour < 12 else 'pm'} ET"
+                       if pd.notna(t) and (t.hour or t.minute) else "TBD")
+
             # Flatten the dictionary for Pandas
             flat_games.append({
                 "game_id": game_id,
                 "game_date": clean_date,
-                "game_status": game.get("gameStatusText"),
+                "game_status": tip,
                 "arena": game.get("arenaName"),
                 "home_team": home_team.get("teamTricode"),
                 "home_team_id": home_team.get("teamId"),
@@ -67,6 +80,7 @@ def fetch_and_parse_nba_schedule():
                 "away_team_id": away_team.get("teamId"),
                 "away_wins": away_team.get("wins"),
                 "away_losses": away_team.get("losses"),
+                "status_text": status_text,
             })
 
     # Convert to DataFrame for easy analytical breakdown
