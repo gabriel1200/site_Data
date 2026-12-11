@@ -250,11 +250,22 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--season", default=default_season(), help="e.g. 2026-27")
     ap.add_argument("--dry-run", action="store_true", help="scrape and check, write nothing")
+    ap.add_argument("--from-json", help="read the rows saved by bbi_lebron_console.js in a browser instead of scraping "
+                    "(BBI's page has refused the headless scrape since 2026-12-10)")
     a = ap.parse_args()
     season = a.season
     year = int(season[:4]) + 1
 
-    headers, rows = asyncio.run(scrape(season))
+    if a.from_json:
+        import json
+        with open(a.from_json, encoding="utf-8") as fh:
+            saved = json.load(fh)
+        if saved.get("season") != season:
+            sys.exit(f"{a.from_json} holds season {saved.get('season')!r}, wanted {season!r}; nothing written.")
+        headers, rows = saved["ths"], saved["rows"]
+        print(f"{a.from_json}: {len(rows)} rows saved {saved.get('saved_at')}")
+    else:
+        headers, rows = asyncio.run(scrape(season))
     df = add_ids(parse(headers, rows, season), year)
     problems, unmatched = check(df, season)
     print(f"{season}: {len(df)} players scraped, {df['nba_id'].notna().sum()} with NBA IDs")
