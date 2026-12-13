@@ -18,6 +18,10 @@ python bbi_lebron_scrape.py || echo "BBI LEBRON scrape stopped; lebron.csv keeps
 python dates.py
 
 python salary2.py
+# Future draft picks (CourtSketch /picks and cap board, the bot's /picks; also copied to discord/data): Fanspo's 30 team
+# pick pages, ~1 min. Keeps yesterday's files if any team fails or shrinks. pick_summaries.csv is hand-written: new or
+# changed complex rules are listed in picks/missing_summaries.csv. Added 2026-12-13.
+python picks_scrape.py || echo "Picks scrape stopped; picks/ keeps yesterday's files."
 #python price.py
 git add --all
 git commit -m 'Daily Update'
