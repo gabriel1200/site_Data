@@ -24,7 +24,7 @@
   for (let i = 0; i < 1000; i++) {
     const g = grab(); ths = ths || g.ths;
     g.rows.forEach(r => { if (r.href) seen[r.href] = r; });
-    const before = box.scrollTop; box.scrollTop += box.clientHeight * 0.7; await sleep(250);
+    const before = box.scrollTop; box.scrollTop += box.clientHeight * 0.7; await sleep(600);
     if (box.scrollTop === before) break;
   }
   await sleep(500); grab().rows.forEach(r => { if (r.href) seen[r.href] = r; });
