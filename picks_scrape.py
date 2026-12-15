@@ -7,6 +7,9 @@ Writes picks/ (read by CourtSketch /picks and the cap board, and copied to the D
   updated.csv        when the files were last written (one row)
   missing_summaries.csv  complex rules (swaps, pools, conditions) with no line in pick_summaries.csv yet
 
+pick_rules_manual.csv (hand-written) settles groups Fanspo lists with no wording (pools of 2nds, the 2027 UTA/CLE/MIN
+and 2029 POR/MIL/BOS 1sts) from the trade records: our wording citing each trade, with roles like pick_summaries.
+
 pick_summaries.csv (hand-written, kept in git) gives a one-line plain summary per complex rule, keyed on rule_id,
 a hash of the rule's official wording. When a trade changes the wording, the old line stops matching and the rule is
 listed in missing_summaries.csv; the pages fall back to the official wording until a new line is written.
@@ -227,6 +230,7 @@ def apply_roles(df, sums):
     for c in ("up", "down", "roll"):
         df[c] = ""
     touched = {}  # (team, year, round) -> list of (rule_id, role)
+    manual_keys = set()  # touched by a rule Fanspo lists without wording: its plain own rows are that rule's
     extra_rows = []
     for rid, rr in roles.items():
         rows = df[df.rule_id == rid]
@@ -260,6 +264,8 @@ def apply_roles(df, sums):
                                        _noise=0, up="", down="", roll=""))
             if role.get("owes") or role.get("down") or role.get("up"):
                 touched.setdefault(key, []).append((rid, role, text))
+                if group:
+                    manual_keys.add(key)
     if extra_rows:
         df = pd.concat([df, pd.DataFrame(extra_rows)], ignore_index=True)
 
@@ -269,7 +275,7 @@ def apply_roles(df, sums):
         rids = {rid for rid, _, _ in items}
         owes = [t for _, role, _ in items for t in role.get("owes", [])]
         keep = df[here & ~df.rule_id.isin(rids) & ~(df._noise == 1)]
-        if owes:  # the rule decides where the pick goes; plain rows naming one recipient are part of it
+        if owes or (team, y, rd) in manual_keys:  # the rule decides where the pick goes; plain rows are part of it
             keep = keep[keep.rule_id != ""]
         keep = keep[keep.state != "kept"]
         df = df[~here]
