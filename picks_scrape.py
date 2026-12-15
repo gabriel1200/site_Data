@@ -222,6 +222,7 @@ def apply_roles(df, sums):
     """
     roles = {r.rule_id: parse_roles(r.roles) for r in sums.itertuples() if getattr(r, "roles", "")}
     summ = dict(zip(sums.rule_id, sums.summary))
+    manual = {r.rule_id: r for r in sums.itertuples() if getattr(r, "text", "")}
     df = df.copy()
     for c in ("up", "down", "roll"):
         df[c] = ""
@@ -229,9 +230,15 @@ def apply_roles(df, sums):
     extra_rows = []
     for rid, rr in roles.items():
         rows = df[df.rule_id == rid]
-        if rows.empty:  # the rule left Fanspo (traded or settled): nothing to apply
+        if rid in manual:  # a rule Fanspo lists without wording (pick_rules_manual.csv, from the trade records)
+            m = manual[rid]
+            y, rd, text = int(m.year), int(m.round), m.text
+            group = {t for t, role in rr.items()} | {x for role in rr.values() for k in ("owes", "down", "up", "extra") for x in role.get(k, [])}
+        elif rows.empty:  # the rule left Fanspo (traded or settled): nothing to apply
             continue
-        y, rd, text = int(rows.year.iloc[0]), int(rows["round"].iloc[0]), rows.text.iloc[0]
+        else:
+            y, rd, text = int(rows.year.iloc[0]), int(rows["round"].iloc[0]), rows.text.iloc[0]
+            group = None
         for team, role in rr.items():
             key = (team, y, rd)
             here = (df.team == team) & (df.year == y) & (df["round"] == rd)
@@ -241,6 +248,8 @@ def apply_roles(df, sums):
                 drop |= here & (df.side == "held") & (df.rule_id == "") & df.src.map(lambda s: bool(s) and set(s.split("|")) <= src)
             drop |= here & (df.side == "held") & (df.rule_id == "") & (df._noise == 1) & (
                 bool(role.get("owes") or role.get("down") or role.get("up")))
+            if group:  # Fanspo's unworded rows for this group are the rule's, read one page at a time
+                drop |= here & (df.side == "held") & (df.rule_id == "") & df.src.map(lambda s: bool(s) and set(s.split("|")) <= group)
             df = df[~drop]
             if role.get("extra"):
                 prot = role.get("prot") or [None, None]
@@ -395,6 +404,10 @@ def main():
             else pd.DataFrame(columns=["rule_id", "summary", "roles"]))
     if "roles" not in sums:
         sums["roles"] = ""
+    man_path = HERE / "pick_rules_manual.csv"
+    if man_path.exists():
+        man = pd.read_csv(man_path, keep_default_na=False, dtype=str)
+        sums = pd.concat([sums.assign(text=""), man[["rule_id", "summary", "roles", "text", "year", "round"]]], ignore_index=True)
     df = df.merge(sums[["rule_id", "summary"]].drop_duplicates("rule_id"), on="rule_id", how="left")
     df["summary"] = df["summary"].fillna("")
     need = df[complex_rule(df) & (df.summary == "")]
