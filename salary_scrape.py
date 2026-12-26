@@ -1,20 +1,14 @@
 """
-Spotrac NBA contract scraper — requests edition (no Selenium / Chrome).
+Spotrac NBA contract scraper.
 
-Drop-in replacement for selenium_scrape2.py. The Selenium version only ever
-used the browser to (a) GET the team page and (b) wait for a <table> to exist,
-then read element.outerHTML. But Spotrac renders the salary tables server-side:
-the real data lives in `data-sort` attributes and `pill-*` CSS classes that are
-present in the raw HTML. So a plain HTTP GET returns the same markup the parser
-needs — no headless browser required.
+Pages are loaded in a visible browser window (spotrac_page.BrowserSession; Spotrac refuses plain scripts) and parsed from
+the HTML the server sends: the data lives in `data-sort` attributes and `pill-*` CSS classes. Spotrac's redesigned page is
+rewritten into that markup first (spotrac_page.to_old_layout).
 
 The cap-hold and summary parsers also distinguish payable amounts from active
 salary-table free-agent placeholders.
 
-If Spotrac starts returning 403 / a Cloudflare challenge (the page won't contain
-'dataTable-active'), flip USE_CLOUDSCRAPER = True below, or swap in curl_cffi
-(impersonate='chrome120') the same way you do for the WNBA feed. The parser is
-agnostic to which client delivered the HTML.
+A window opens for about 3 minutes; closing it stops the scrape and keeps the CSVs on disk as they were.
 """
 import pandas as pd
 import numpy as np
@@ -23,57 +17,30 @@ import re
 import sys
 from typing import Dict, List, Tuple, Optional
 from bs4 import BeautifulSoup
-import requests
+from playwright.sync_api import Error as PlaywrightError
+from spotrac_page import BrowserSession, Refused, to_old_layout
 
-# ---------------------------------------------------------------------------
-# Fetch-layer configuration
-# ---------------------------------------------------------------------------
-USE_CLOUDSCRAPER = False   # set True if you hit Cloudflare; needs `pip install cloudscraper`
-
-DEFAULT_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Accept-Encoding": "gzip, deflate, br",
-    "Connection": "keep-alive",
-    "Upgrade-Insecure-Requests": "1",
-}
-
-
-def make_session() -> requests.Session:
-    """Build a requests Session (or cloudscraper) with browser-like headers."""
-    if USE_CLOUDSCRAPER:
-        import cloudscraper
-        sess = cloudscraper.create_scraper(
-            browser={"browser": "chrome", "platform": "windows", "mobile": False}
-        )
-    else:
-        sess = requests.Session()
-    sess.headers.update(DEFAULT_HEADERS)
-    return sess
-
-
-def fetch_html(session: requests.Session, url: str, timeout: int = 20,
+def fetch_html(session: BrowserSession, url: str, timeout: int = 20,
                retries: int = 3, backoff: float = 2.0) -> Optional[str]:
-    """GET a URL with retries. Returns HTML text, or None on persistent failure."""
+    """Load a URL with retries. Returns HTML text, or None on persistent failure. Raises Refused when Spotrac says no."""
+    status = None
     for attempt in range(1, retries + 1):
         try:
             resp = session.get(url, timeout=timeout)
-            if resp.status_code == 200:
-                # sanity-check that we got the real page, not a challenge/placeholder
-                if "dataTable-" in resp.text or "<table" in resp.text:
-                    return resp.text
-                print(f"  [warn] 200 but no tables in body (len={len(resp.text)}); "
-                      f"possible JS-gate/Cloudflare. Consider USE_CLOUDSCRAPER=True.")
-                return resp.text  # still return; parser will no-op if truly empty
-            print(f"  [warn] {url} -> HTTP {resp.status_code} (attempt {attempt}/{retries})")
-        except requests.RequestException as e:
-            print(f"  [warn] {url} -> {type(e).__name__}: {e} (attempt {attempt}/{retries})")
+            status = resp.status_code
+            if status == 200:
+                return resp.text
+            print(f"  [warn] {url} -> HTTP {status} (attempt {attempt}/{retries})")
+        except PlaywrightError as e:
+            status = None
+            print(f"  [warn] {url} -> {str(e).splitlines()[0]} (attempt {attempt}/{retries})")
+            if "has been closed" in str(e):
+                raise Refused("the browser window was closed") from None
         if attempt < retries:
             time.sleep(backoff * attempt)
+    if status in (402, 403, 429):
+        raise Refused(f"Spotrac refused the browser (HTTP {status}, Chromium {session.version}). If that version is old, "
+                      "update it: pip install -U playwright && playwright install chromium")
     print(f"  [error] giving up on {url}")
     return None
 
@@ -174,12 +141,13 @@ def get_table_and_html_by_id(page_html: str, table_id: str
     return df, table_html
 
 
-def get_team_data(session: requests.Session, url: str
+def get_team_data(session: BrowserSession, url: str
                   ) -> Dict[str, Tuple[pd.DataFrame, str]]:
     """Fetch a team page once, then extract every table id from that one HTML."""
     page_html = fetch_html(session, url)
     if not page_html:
         return {}
+    page_html = to_old_layout(page_html)
 
     # page-level name->spotrac_id map, built once, robust to per-table quirks
     id_map = _build_id_map_from_page(page_html)
@@ -601,6 +569,13 @@ def process_dead_money(df_and_html: Tuple[pd.DataFrame, str], team: str,
         df = _attach_spotrac_id(df, html, id_map=id_map)
         value_cols = [col for col in df.columns if col not in ["Player", "Team", "spotrac_id"]]
         df = _parse_table_html_for_salaries(df, html, value_cols)
+        # One contract can be split over two rows (Gary Trent Jr., MIL: RELEASED for 2026-27, VOIDED for the later years).
+        # Voided years count: the Bucks' punishment was losing the player and draft picks but keeping his cap hit
+        # (Gabriel, 2026-12-26), and Spotrac's Dead Cap includes them. The cap ledger needs one row per player and team.
+        if df["Player"].duplicated().any():
+            seasons = [col for col in value_cols if re.match(r"\d{4}-\d{2}", str(col))]
+            df[seasons] = df.groupby("Player")[seasons].transform("sum")
+            df = df.drop_duplicates("Player").reset_index(drop=True)
     df["Team"] = team
     return df
 
@@ -620,7 +595,7 @@ def process_summary(df_and_html: Tuple[pd.DataFrame, str], team: str) -> pd.Data
 # ---------------------------------------------------------------------------
 # Orchestration (session replaces driver; everything else unchanged)
 # ---------------------------------------------------------------------------
-def team_books(session: requests.Session, team: str
+def team_books(session: BrowserSession, team: str
                ) -> Tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     """Get salary, options, cap holds, dead money, and summary data for a team."""
     print(f"\n{'='*50}\nProcessing {team}...\n{'='*50}")
@@ -656,9 +631,9 @@ def team_books(session: requests.Session, team: str
 
 def scrape_all_teams(teams: List[str], delay: float = 3.0
                      ) -> Tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame]:
-    """Scrape data for all teams with rate limiting, using a requests Session."""
+    """Scrape data for all teams with rate limiting, using one browser window."""
     all_dfs = {"salary": [], "options": [], "cap_holds": [], "dead_money": [], "summary": []}
-    session = make_session()
+    session = BrowserSession()
     try:
         for i, team in enumerate(teams):
             try:
@@ -669,6 +644,8 @@ def scrape_all_teams(teams: List[str], delay: float = 3.0
                 if not ch_df.empty: all_dfs["cap_holds"].append(ch_df)
                 if not dm_df.empty: all_dfs["dead_money"].append(dm_df)
                 if not su_df.empty: all_dfs["summary"].append(su_df)
+            except Refused:
+                raise
             except Exception as e:
                 print(f"Error processing {team}: {e}")
                 import traceback
@@ -771,7 +748,7 @@ if __name__ == "__main__":
              "HOU", "IND", "LAC", "LAL", "MEM", "MIA", "MIL", "MIN", "NOP", "NYK",
              "OKC", "ORL", "PHI", "PHX", "POR", "SAC", "SAS", "TOR", "UTA", "WAS"]
 
-    print("Starting NBA salary scraping (requests edition)...")
+    print("Starting NBA salary scraping (in a browser window)...")
     salary_df, option_df, cap_holds_df, dead_money_df, summary_df = scrape_all_teams(teams)
     validate_required_scrape(salary_df, cap_holds_df, summary_df, teams)
 
