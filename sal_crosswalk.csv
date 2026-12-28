@@ -2,7 +2,6 @@ spotrac_id,spotrac_name,canonical_name,nba_id,bref_id,team,latest_year,match_key
 20233,Skal Labissiere,Skal Labissière,1627746,labissk01,WAS,2026,skal labissiere,False
 95565,Yuki Kawamura,Yuki Kawamura,1642530,kawamyu01,LAC,2026,yuki kawamura,False
 99653,Miles Kelly,Miles Kelly,1642939,kellymi02,GSW,2026,miles kelly,False
-99630,Chucky Hepburn,Chucky Hepburn,1642935,hepbuch01,TOR,2026,chucky hepburn,False
 26984,Lonnie Walker,Lonnie Walker IV,1629022,walkelo01,DEN,2025,lonnie walker,False
 101303,Kadary Richmond,Kadary Richmond,1642955,richmka01,CLE,2026,kadary richmond,False
 100540,Curtis Jones,Curtis Jones,1642938,jonescu01,CLE,2026,curtis jones,False
@@ -65,6 +64,7 @@ spotrac_id,spotrac_name,canonical_name,nba_id,bref_id,team,latest_year,match_key
 94484,Reece Beekman,Reece Beekman,1641736,beekmre01,WAS,2027,reece beekman,False
 95269,Riley Minix,Riley Minix,1642434,minixri01,CLE,2027,riley minix,False
 91763,Kevin McCullar,Kevin McCullar Jr.,1641755,mcculke01,TOR,2026,kevin mccullar,False
+82271,Kobe Bufkin,Kobe Bufkin,1641723,bufkiko01,UTA,2027,kobe bufkin,False
 23598,Jayson Tatum,Jayson Tatum,1628369,tatumja01,BOS,2027,jayson tatum,False
 17841,Devin Booker,Devin Booker,1626164,bookede01,PHX,2027,devin booker,False
 23608,Donovan Mitchell,Donovan Mitchell,1628378,mitchdo01,CLE,2027,donovan mitchell,False
@@ -598,7 +598,7 @@ spotrac_id,spotrac_name,canonical_name,nba_id,bref_id,team,latest_year,match_key
 101234,Zack Austin,Zack Austin,1643113,austiza01,CLE,2027,zack austin,False
 109941,Malik Dia,Malik Dia,1643738,diama01,NOP,2027,malik dia,False
 91775,Harrison Ingram,Harrison Ingram,1631127,ingraha01,UTA,2027,harrison ingram,False
-82271,Kobe Bufkin,Kobe Bufkin,1641723,bufkiko01,UTA,2027,kobe bufkin,False
+99630,Chucky Hepburn,Chucky Hepburn,1642935,hepbuch01,UTA,2026,chucky hepburn,False
 101308,Jonas Aidoo,Jonas Aidoo,1643265,aidoojo01,UTA,2027,jonas aidoo,False
 108566,Jaron Pierre,Jaron Pierre Jr.,1643555,pierrja01,NOP,2027,jaron pierre,False
 101322,Julian Reese,Julian Reese,1642882,reeseju01,NOP,2027,julian reese,False
